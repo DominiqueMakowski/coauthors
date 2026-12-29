@@ -13,8 +13,10 @@ Two sources, for two different questions:
     way. OpenAlex cannot be used for this: it files every CRAN release of an R
     package as a separate work, which would swamp the easystats links.
   - OpenAlex adds what the .bib cannot know: papers that two or more of those
-    co-authors wrote together WITHOUT Dominique. It never adds a person. It also
-    says where each co-author was working, which gives the dots their colour.
+    co-authors wrote together WITHOUT Dominique. It also says where each of them was
+    working, which gives the dots their colour, and their h-index. And it finds the
+    second circle: people who never wrote with Dominique, but did with several of the
+    co-authors. They are kept apart, and the page can hide them.
 
 Co-authors are matched to OpenAlex author ids through the papers they share with
 Dominique, not by searching for their name, so a namesake is not picked up. An
@@ -59,12 +61,17 @@ ROOT_OPENALEX = "A5070809891"  # https://orcid.org/0000-0001-5375-9967
 # OpenAlex by name can return a namesake.
 OPENALEX_IDS = {}
 
+# Co-authors whose OpenAlex record is mixed up with that of a namesake: a biologist in
+# Korea, an engineer in Capua. Their h-index and their own papers are not used.
+NAMESAKES = {"Hyojun Lee", "Marco Marini"}
+
 # Where somebody was, as {"First Last": ("City", "country code")}, when OpenAlex is
-# wrong or does not know. None leaves the place unknown.
+# wrong or does not know.
 PLACES = {
-    "Etienne Bacher": ("Luxembourg", "LU"),  # as printed on doi.org/10.21105/joss.04684
-    "Hyojun Lee": None,  # OpenAlex mixes them up with a biologist in Korea
-    "Marco Marini": ("Rome", "IT"),  # OpenAlex mixes them up with an engineer in Capua
+    "Etienne Bacher": ("Luxembourg", "LU"),  # on doi.org/10.21105/joss.04684; since at UCL
+    "Giulia Cabbai": ("London", "GB"),  # at UCL, according to Dominique
+    "Lucie Daudé": ("Paris", "FR"),  # according to Dominique
+    "Marco Marini": ("Rome", "IT"),
 }
 
 # Places that count as one: the Paris laboratory is in Boulogne-Billancourt.
@@ -84,6 +91,14 @@ NATIONWIDE = {
 # up to this many years before or after it.
 YEARS_AROUND = 2
 
+# The second circle: who wrote at least so many papers with at least so many of the
+# co-authors. A long author list says little about who works with whom, so papers with
+# more authors than this do not count. With 3 co-authors instead of 4, three times as
+# many people come in, and they mostly show how large a few laboratories are.
+SECOND_CIRCLE_COAUTHORS = 4
+SECOND_CIRCLE_PAPERS = 2
+SECOND_CIRCLE_MAX_AUTHORS = 20
+
 # What counts as a paper. Leaves out datasets, software, errata, peer reviews,
 # conference abstracts, registrations and the like.
 PAPER_TYPES = {
@@ -93,7 +108,7 @@ PAPER_TYPES = {
 
 API = "https://api.openalex.org/"
 PER_PAGE = 100
-IDS_PER_QUERY = 50  # institutions looked up at once
+IDS_PER_QUERY = 50  # institutions or people looked up at once
 AUTHORS_PER_QUERY = 30  # keeps each query under the 10,000 results that can be paged
 
 
@@ -186,6 +201,17 @@ def fetch_works(author_ids: list, page: int) -> dict:
     })
 
 
+def fetch_by_id(what: str, ids, fields: str) -> list:
+    """The OpenAlex records with these ids, with the given fields only."""
+    ids = sorted(set(ids))
+    queries = [ids[i : i + IDS_PER_QUERY] for i in range(0, len(ids), IDS_PER_QUERY)]
+    with ThreadPoolExecutor(8) as pool:
+        results = pool.map(lambda some: fetch(what, **{
+            "filter": "openalex:" + "|".join(some), "select": fields, "per-page": PER_PAGE,
+        }), queries)
+        return [record for result in results for record in result["results"]]
+
+
 def works_by(author_ids: list) -> list:
     """Every OpenAlex work with at least one of these authors, once each."""
     works = {}
@@ -250,10 +276,10 @@ def match_ids(papers: list, root_works: list) -> dict:
     return {name: sorted(found) for name, found in ids.items()}
 
 
-def papers_without_root(works: list, ids: dict, known_titles: set) -> list:
-    """Papers by two or more of the co-authors that Dominique is not on."""
+def without_root(works: list, ids: dict, known_titles: set, at_least: int):
+    """(work, co-authors on it) for papers by enough of the co-authors, without Dominique."""
     name_of = {i: name for name, found in ids.items() for i in found}
-    papers, seen = [], set(known_titles)
+    seen = set(known_titles)
     # Published versions first, so a preprint of the same title is the one dropped.
     for work in sorted(works, key=lambda w: (w["type"] == "preprint", w["publication_year"] or 0, w["id"])):
         key = title_key(work["title"])
@@ -263,48 +289,100 @@ def papers_without_root(works: list, ids: dict, known_titles: set) -> list:
         if any(i == ROOT_OPENALEX or is_same_person(ROOT, raw) for i, raw, _ in authors):
             continue
         members = list(dict.fromkeys(name_of[i] for i, _, _ in authors if i in name_of))
-        if len(members) < 2:
+        if len(members) >= at_least:
+            seen.add(key)
+            yield work, members
+
+
+def describe(work: dict, authors: list) -> dict:
+    """An OpenAlex work as an entry of `papers`."""
+    source = (work["primary_location"] or {}).get("source") or {}
+    return {
+        "id": short_id(work["id"]),
+        "title": " ".join(re.sub(r"<[^>]+>", "", work["title"]).split()),
+        "year": work["publication_year"],
+        "venue": source.get("display_name"),
+        "url": work["doi"] or work["id"],
+        "authors": authors,  # the co-authors on it, not the full author list
+        "with_root": False,
+    }
+
+
+def papers_without_root(works: list, ids: dict, known_titles: set) -> list:
+    """Papers by two or more of the co-authors that Dominique is not on."""
+    return [describe(work, members) for work, members in without_root(works, ids, known_titles, 2)]
+
+
+def find_second_circle(works: list, ids: dict, known_titles: set) -> tuple:
+    """(people, papers): who else several of the co-authors have written with."""
+    ids = {name: found for name, found in ids.items() if name not in NAMESAKES}
+    by_surname = defaultdict(list)
+    for name in [ROOT, *ids]:
+        by_surname[words(name)[-1]].append(name)
+
+    def is_known(name: str) -> bool:
+        """A co-author under an OpenAlex id that match_ids did not come across."""
+        return any(is_same_person(known, name) for word in words(name) for known in by_surname[word])
+
+    member_ids = {i for found in ids.values() for i in found}
+    found = defaultdict(list)  # (id, name) -> [(work, co-authors on it, authorship)]
+    for work, members in without_root(works, ids, known_titles, 1):
+        if len(work["authorships"]) > SECOND_CIRCLE_MAX_AUTHORS:
             continue
-        seen.add(key)
-        source = (work["primary_location"] or {}).get("source") or {}
-        papers.append({
-            "id": work["id"].rsplit("/", 1)[-1],
-            "title": " ".join(re.sub(r"<[^>]+>", "", work["title"]).split()),
-            "year": work["publication_year"],
-            "venue": source.get("display_name"),
-            "url": work["doi"] or work["id"],
-            "authors": members,  # the co-authors on it, not the full author list
-            "with_root": False,
-        })
-    return papers
+        for a in work["authorships"]:
+            person = short_id(a["author"]["id"]), a["author"]["display_name"]
+            if all(person) and person[0] not in member_ids:
+                found[person].append((work, members, a))
+
+    people, papers = {}, {}
+    for (author_id, name), shared in sorted(found.items()):
+        together = defaultdict(list)
+        for work, members, _ in shared:
+            for member in members:
+                together[member].append(short_id(work["id"]))
+        if (len(together) < SECOND_CIRCLE_COAUTHORS or len(shared) < SECOND_CIRCLE_PAPERS
+                or is_known(name) or name in people):
+            continue
+        people[name] = {
+            "id": name, "openalex": [author_id], "with": dict(sorted(together.items())),
+            "institutions": {short_id(work["id"]): a["institutions"] for work, _, a in shared},
+        }
+        for work, members, _ in shared:
+            papers.setdefault(work["id"], describe(work, members))
+    return list(people.values()), list(papers.values())
 
 
 # --- where the co-authors were ----------------------------------------------
 
 
-def locate(institutions: list) -> dict:
+def locate(institutions) -> dict:
     """{institution id: (city, country code)}, from OpenAlex."""
-    ids = sorted({short_id(i["id"]) for i in institutions})
-    queries = [ids[i : i + IDS_PER_QUERY] for i in range(0, len(ids), IDS_PER_QUERY)]
     where = {}
-    with ThreadPoolExecutor(8) as pool:
-        for result in pool.map(lambda some: fetch("institutions", **{
-            "filter": "openalex:" + "|".join(some), "select": "id,geo", "per-page": PER_PAGE,
-        }), queries):
-            for i in result["results"]:
-                city, country = i["geo"]["city"], i["geo"]["country_code"]
-                if city and country:
-                    where[i["id"]] = (PART_OF.get(city, city), country)
+    for i in fetch_by_id("institutions", (short_id(i["id"]) for i in institutions), "id,geo"):
+        city, country = i["geo"]["city"], i["geo"]["country_code"]
+        if city and country:
+            where[i["id"]] = (PART_OF.get(city, city), country)
     return where
 
 
-def find_places(papers: list, root_works: list, works: list, ids: dict) -> dict:
+def count_places(by_paper: dict, where: dict) -> list:
+    """[(place, papers)], most papers first and, if equal, in the order of the papers."""
+    places = Counter()
+    for _, institutions in sorted(by_paper.items()):
+        known = [i for i in institutions if i["id"] in where]
+        local = [i for i in known if i["display_name"] not in NATIONWIDE]
+        places.update(sorted({where[i["id"]] for i in local or known}))
+    return places.most_common()
+
+
+def find_places(papers: list, root_works: list, works: list, ids: dict, second_circle: list) -> dict:
     """{co-author: (source, {(city, country): papers})}: where they were at the time.
 
     Read off the papers shared with Dominique, so somebody who moved has several
     places. Those papers may not say, preprints above all. The co-author's own papers
     from the same years are used then, and only for the place that comes up most:
-    they are less certain, since OpenAlex can file a namesake's papers with them.
+    they are less certain, since OpenAlex can file a namesake's papers with them. The
+    second circle is placed the same way, by the papers that bring them in.
     """
     shared = defaultdict(lambda: defaultdict(list))  # name -> paper -> institutions
     years = defaultdict(set)
@@ -313,7 +391,8 @@ def find_places(papers: list, root_works: list, works: list, ids: dict) -> dict:
             shared[name][paper["id"]] += a["institutions"]
         # A preprint has no year in the .bib, but OpenAlex knows when it was posted.
         years[name].add(paper["year"] or work["publication_year"] or 0)
-    name_of = {i: name for name, found in ids.items() for i in found if name not in shared}
+    name_of = {i: name for name, found in ids.items() for i in found
+               if name not in shared and name not in NAMESAKES}
     own = defaultdict(lambda: defaultdict(list))
     for work in works:
         for a in work["authorships"]:
@@ -323,24 +402,25 @@ def find_places(papers: list, root_works: list, works: list, ids: dict) -> dict:
             # No year to compare with if OpenAlex has none of the shared papers: any will do.
             distance = min((abs((work["publication_year"] or 0) - year) for year in years[name]), default=0)
             if distance <= YEARS_AROUND:
-                own[name][distance, work["id"]] += a["institutions"]
+                own[name][distance, work["id"]] += a["institutions"]  # nearest in time first
+    for person in second_circle:
+        own[person["id"]] = person["institutions"]
 
-    where = locate([i for found in (shared, own) for by_paper in found.values()
-                    for institutions in by_paper.values() for i in institutions])
-
-    def count(by_paper: dict) -> list:
-        """[(place, papers)], most papers first and, if equal, nearest in time first."""
-        places = Counter()
-        for _, institutions in sorted(by_paper.items()):
-            known = [i for i in institutions if i["id"] in where]
-            local = [i for i in known if i["display_name"] not in NATIONWIDE]
-            places.update(sorted({where[i["id"]] for i in local or known}))
-        return places.most_common()
-
-    found = {name: ("shared papers", dict(count(by_paper))) for name, by_paper in shared.items()}
+    where = locate(i for found in (shared, own) for by_paper in found.values()
+                   for institutions in by_paper.values() for i in institutions)
+    found = {name: ("shared papers", dict(count_places(by_paper, where))) for name, by_paper in shared.items()}
     # Without a number of papers: these are not papers with Dominique.
-    found |= {name: ("own papers", {place: None for place, _ in count(by_paper)[:1]}) for name, by_paper in own.items()}
+    found |= {name: ("own papers", {place: None for place, _ in count_places(by_paper, where)[:1]})
+              for name, by_paper in own.items()}
     return {name: (source, places) for name, (source, places) in found.items() if places}
+
+
+def find_h_index(ids: dict) -> dict:
+    """{name: h-index}. Somebody OpenAlex has under several ids gets the highest."""
+    h_of = {short_id(a["id"]): a["summary_stats"]["h_index"]
+            for a in fetch_by_id("authors", (i for found in ids.values() for i in found), "id,summary_stats")}
+    return {name: max(h_of[i] for i in found if i in h_of) for name, found in ids.items()
+            if name not in NAMESAKES and any(i in h_of for i in found)}
 
 
 def report_missing(root_works: list, papers: list, names: set) -> None:
@@ -367,7 +447,15 @@ def report_missing(root_works: list, papers: list, names: set) -> None:
 # --- network ----------------------------------------------------------------
 
 
-def build(papers: list, ids: dict, places: dict) -> dict:
+def build(papers: list, ids: dict, places: dict, h_index: dict, second_circle: list, more_papers: list) -> dict:
+    def profile(name: str) -> dict:
+        source, found = places.get(name, (None, {}))
+        return {
+            "h_index": h_index.get(name),
+            "places_from": source,
+            "places": [{"city": city, "country": country, "papers": n} for (city, country), n in found.items()],
+        }
+
     nodes, links = {}, defaultdict(list)
     for paper in papers:
         for name in paper["authors"]:
@@ -383,10 +471,7 @@ def build(papers: list, ids: dict, places: dict) -> dict:
         years = node.pop("years")
         node["first_year"] = min(years) if years else None  # None: nothing published yet
         node["openalex"] = ids.get(name, [])
-        node["places_from"], found = places.get(name, (None, {}))
-        node["places"] = [
-            {"city": city, "country": country, "papers": n} for (city, country), n in found.items()
-        ]
+        node.update(profile(name))
 
     with_root = {p["id"] for p in papers if p["with_root"]}
     return {
@@ -404,7 +489,11 @@ def build(papers: list, ids: dict, places: dict) -> dict:
             }
             for (a, b), shared in sorted(links.items(), key=lambda kv: (-len(kv[1]), kv[0]))
         ],
-        "papers": {p["id"]: {k: v for k, v in p.items() if k != "id"} for p in papers},
+        "second_circle": [
+            {"id": p["id"], "openalex": p["openalex"], **profile(p["id"]), "with": p["with"]}
+            for p in sorted(second_circle, key=lambda p: (-len(p["with"]), p["id"]))
+        ],
+        "papers": {p["id"]: {k: v for k, v in p.items() if k != "id"} for p in papers + more_papers},
     }
 
 
@@ -415,7 +504,7 @@ def main() -> None:
     parser.add_argument("--bib-only", action="store_true", help="skip OpenAlex")
     args = parser.parse_args()
 
-    papers, ids, places = read_bib(), {}, {}
+    papers, ids, places, h_index, second_circle, more_papers = read_bib(), {}, {}, {}, [], []
     names = {n for p in papers for n in p["authors"]} - {ROOT}
     warn_name_variants(names | {ROOT})
     n_shared = len(papers)
@@ -428,17 +517,19 @@ def main() -> None:
         for name in sorted(names - set(ids)):
             print(f"  ! no OpenAlex id for {name}: only their papers with Dominique are linked (see OPENALEX_IDS)")
         works = works_by(sorted({i for found in ids.values() for i in found}))
-        places = find_places(papers, root_works, works, ids)
+        second_circle, more_papers = find_second_circle(works, ids, known_titles)
+        places = find_places(papers, root_works, works, ids, second_circle)
+        h_index = find_h_index({ROOT: [ROOT_OPENALEX], **ids, **{p["id"]: p["openalex"] for p in second_circle}})
         report_missing(root_works, papers, names)
         papers += papers_without_root(works, ids, known_titles)
 
     for name, place in PLACES.items():
-        places[name] = ("by hand", {place: None}) if place else (None, {})
-    unknown = sorted(name for name in names if not places.get(name, (None, {}))[1])
+        places[name] = ("by hand", {place: None})
+    unknown = sorted(names - set(places))
     if unknown and not args.bib_only:
         print(f"  ! no known place for {', '.join(unknown)}: an empty dot in the figure (see PLACES)")
 
-    network = build(papers, ids, places)
+    network = build(papers, ids, places, h_index, second_circle, more_papers)
     data = json.dumps(network, ensure_ascii=False, indent=1)
     OUT_JSON.write_text(data + "\n", encoding="utf-8", newline="\n")
     # `</` would end the <script> element the data is embedded in.
@@ -447,7 +538,8 @@ def main() -> None:
     OUT_HTML.write_text(page.replace("__NETWORK__", embedded), encoding="utf-8", newline="\n")
 
     print(f"\n{len(names)} co-authors, {n_shared} papers with {ROOT}, "
-          f"{len(papers) - n_shared} more between co-authors, {len(network['links'])} links")
+          f"{len(papers) - n_shared} more between co-authors, {len(network['links'])} links, "
+          f"{len(second_circle)} people in the second circle")
     print(f"Wrote {OUT_JSON.relative_to(HERE)} and {OUT_HTML.relative_to(HERE)}")
 
 

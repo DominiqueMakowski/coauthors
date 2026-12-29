@@ -1399,8 +1399,14 @@
    "openalex": [
     "A5163084609"
    ],
-   "places_from": null,
-   "places": []
+   "places_from": "by hand",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ]
   },
   {
    "id": "Lucie Rose",

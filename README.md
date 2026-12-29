@@ -28,16 +28,20 @@ Past that, the script says OpenAlex is not answering and writes nothing.
 ## What is in it
 
 **People.** Every co-author in `publications.bib`, including those on preprints and
-papers under review. Nobody else: co-authors of co-authors would add roughly 11,700
-people (December 2026; 7,600 leaving out papers with more than 20 authors). About 480
-of those have written with three or more of the co-authors here, which would be the
-place to start.
+papers under review.
+
+**The second circle.** The rings are people who have not written with me but have with
+several of my co-authors: at least 2 papers, with at least 4 of them. Untick "Show their
+other co-authors" to hide them. Papers with more than 20 authors do not count. That is 49 people in December
+2026. Everybody would be about 8,300, and asking for 3 co-authors instead of 4 would give
+168, mostly the colleagues of a few large laboratories. The three limits are at the top of
+`make_coauthors.py`.
 
 **Links.** The papers two people wrote together. Those with me come from the `.bib`.
 Those without me come from [OpenAlex](https://openalex.org), and are used only to link
-people already in the network. Co-authors are matched to OpenAlex through the papers we
-share rather than by name, which avoids namesakes. OpenAlex is not used for the main
-list because it counts every CRAN release of an R package as a separate work.
+the co-authors and to find the second circle. Co-authors are matched to OpenAlex through
+the papers we share rather than by name, which avoids namesakes. OpenAlex is not used for
+the main list because it counts every CRAN release of an R package as a separate work.
 
 **Colours.** Where each co-author worked when we wrote together, from the affiliations
 OpenAlex reads off our papers. Institutions are grouped by place, because one laboratory
@@ -47,8 +51,14 @@ colours gets a split dot, in proportion to the papers.
 A quarter of the co-authors have no affiliation on our papers, preprints above all. They
 get the place that comes up most in their own papers from the same years (two either
 side), and the page says so. That is less certain, as OpenAlex sometimes files a
-namesake's papers with them: correct it in `PLACES`, at the top of `make_coauthors.py`.
+namesake's papers with them: correct it in `PLACES`, at the top of `make_coauthors.py`,
+and list the person in `NAMESAKES` if their whole OpenAlex record is mixed up. The second
+circle is placed the same way, by the papers written with my co-authors.
 An empty dot means unknown. The colours themselves are in `GROUPS`, in `template.html`.
+
+**Sizes.** The dots show the papers written with me, or the h-index from OpenAlex. Expect
+the latter to differ from Google Scholar, which counts more citations. The larger the dot,
+the larger the name and the sooner it is shown.
 
 ## Files
 
@@ -65,8 +75,9 @@ An empty dot means unknown. The colours themselves are in `GROUPS`, in `template
 
 | Field | Content |
 |-------|---------|
-| `nodes` | `id` (the name), `papers` with me, `first_year` (null if nothing is published yet), `openalex` ids, `places` (`city`, `country`, and `papers` with me from there), `places_from` (`shared papers`, `own papers`, `by hand`, or null if unknown) |
+| `nodes` | `id` (the name), `papers` with me, `first_year` (null if nothing is published yet), `openalex` ids, `h_index` (null if unknown), `places` (`city`, `country`, and `papers` with me from there), `places_from` (`shared papers`, `own papers`, `by hand`, or null if unknown) |
 | `links` | `source`, `target`, `weight` (all papers together), `weight_with_root` (those with me), `papers` (ids) |
+| `second_circle` | as in `nodes`, without the papers with me, and `with`: the co-authors they wrote with, each with the paper ids |
 | `papers` | by id: `title`, `year`, `status` (if there is no year), `venue`, `url`, `authors`, `with_root`. For papers without me, `authors` lists only the co-authors in the network |
 
 ## The old version

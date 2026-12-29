@@ -16,7 +16,7 @@ it and what the data file holds. Read it first.
   in that file. Take first names from the paper or its DOI record: nine had been
   guessed from initials, and were corrected in December 2026.
 - **Affiliations are corrected in `PLACES`**, at the top of `make_coauthors.py`. Only
-  enter a place found on a paper or on the person's own page.
+  enter a place given by Dominique, or found on a paper or on the person's own page.
 - The colours in `template.html` were chosen as a set, so that any two can be told
   apart by colour-blind readers, in light and in dark. Do not change one on its own.
 - The script and the page have no dependencies. Keep it that way: no Python
@@ -101,4 +101,3 @@ A one-page signpost, so a link is enough, not an embedded copy.
 - Rebuild on a schedule with GitHub Actions. The script already reads
   `publications.bib` from GitHub when there is no local CV repo, so it can run there
   as it is.
-- Co-authors of co-authors. The README has the numbers.
