@@ -5,7 +5,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Co-author network - Dominique Makowski</title>
+<title>Collaboration Network - Dominique Makowski</title>
+<meta name="description" content="Who Dominique Makowski has written papers with, and who among them has written with whom.">
 <style>
 :root {
   color-scheme: light dark;
@@ -30,6 +31,11 @@ body { margin: 0; padding: 16px; background: var(--surface); color: var(--text);
 a { color: inherit; }
 button, input, select { font: inherit; color: inherit; }
 
+header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 20px; margin-bottom: 16px; }
+h1 { margin: 0; font-size: 22px; line-height: 1.3; }
+header nav { display: flex; flex-wrap: wrap; gap: 2px 20px; margin-left: auto; }
+header p { flex-basis: 100%; margin: 0; color: var(--muted); }
+
 .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; margin-bottom: 12px; }
 .bar input[type="search"] { width: 210px; padding: 6px 10px; background: var(--raised);
   border: 1px solid var(--line); border-radius: 6px; }
@@ -53,11 +59,9 @@ button, input, select { font: inherit; color: inherit; }
 .link.root, .link.second { stroke-opacity: .16; }
 .hit { stroke: transparent; stroke-width: 12; cursor: pointer; }
 .node { cursor: pointer; outline: none; }
-.node circle { stroke: var(--surface); stroke-width: 2; }
-.node .unknown { fill: var(--surface); stroke: var(--elsewhere); stroke-dasharray: 3 2; }
+.node .unknown { fill: var(--surface); stroke: var(--elsewhere); stroke-width: 2; stroke-dasharray: 3 2; }
 .node .ring { fill: var(--surface); }
-.node path { stroke: var(--surface); stroke-width: 1; vector-effect: non-scaling-stroke; }
-.node:focus-visible circle { stroke: var(--text) !important; }
+.node:focus-visible circle { stroke: var(--text) !important; stroke-width: 2; }
 .label { fill: var(--text); pointer-events: none; paint-order: stroke;
   stroke: var(--surface); stroke-width: 3.5px; stroke-linejoin: round; }
 .label.main { font-weight: 600; }
@@ -89,6 +93,7 @@ th, td { padding: 5px 10px 5px 0; border-bottom: 1px solid var(--line); text-ali
 .num { text-align: right; font-variant-numeric: tabular-nums; }
 
 @media (max-width: 860px) {
+  header nav { flex-basis: 100%; order: 1; margin: 4px 0 0; }
   .layout { grid-template-columns: minmax(0, 1fr); }
   .stage { height: 520px; }
   .panel { height: auto; max-height: 420px; }
@@ -96,11 +101,19 @@ th, td { padding: 5px 10px 5px 0; border-bottom: 1px solid var(--line); text-ali
 </style>
 </head>
 <body>
+<header>
+  <h1>Collaboration Network</h1>
+  <nav aria-label="Websites">
+    <a href="https://dominiquemakowski.com/">Dominique Makowski</a>
+    <a href="https://realitybendinglab.com/">Reality Bending Lab</a>
+  </nav>
+  <p>Who Dominique Makowski has written papers with, and who among them has written with whom.</p>
+</header>
 <div class="bar">
   <input type="search" id="search" list="names" placeholder="Find a co-author" aria-label="Find a co-author">
   <datalist id="names"></datalist>
   <label><input type="checkbox" id="others" checked> Include papers they wrote without Dominique</label>
-  <label>Dot size <select id="size"><option value="h_index">h-index</option><option value="papers">papers with Dominique</option></select></label>
+  <label>Node size <select id="size"><option value="h_index">h-index</option><option value="papers">papers with Dominique</option></select></label>
   <div class="legend" id="legend"></div>
 </div>
 <div class="layout">
@@ -349,7 +362,7 @@ function draw() {
     n.g.classList.toggle("off", !visible(n))
     n.dot.setAttribute("r", (n.second ? n.r * 0.75 : n.r).toFixed(1))
     if (n.second) n.dot.style.strokeWidth = (n.r * 0.5).toFixed(1) // a ring as wide as a dot
-    n.pie.setAttribute("transform", `scale(${(n.r - 1).toFixed(2)})`) // inside the outline
+    n.pie.setAttribute("transform", `scale(${n.r.toFixed(2)})`)
     n.sx = n.x * view.k + view.x
     n.sy = n.y * view.k + view.y
     n.g.setAttribute("transform", `translate(${n.sx.toFixed(1)} ${n.sy.toFixed(1)})`)

@@ -4,6 +4,8 @@ Explore my collaboration network: who I have written papers with, and who among
 them has written with whom. Point at a link to see the papers behind it, or click a
 person to list theirs. The colours show where people worked at the time.
 
+[![The network page: co-authors as dots, coloured by place and linked when they have written together](screenshot.png)](https://dominiquemakowski.com/coauthors/)
+
 The page is `index.html`, a single file that needs nothing else. Open it in a browser.
 
 ## Rebuild it
@@ -67,6 +69,7 @@ circle, then larger dots before smaller ones. Zoom in to see the rest.
 |------|---------|
 | `index.html` | The page. Generated, do not edit |
 | `template.html` | The page without its data. Edit this one, then run the script |
+| `screenshot.png` | The picture above, taken by hand in December 2026 |
 | `make_coauthors.py` | Builds `data/coauthors.json` and `index.html` |
 | `bibtex.py` | Reads the `.bib` |
 | `data/coauthors.json` | The data, described below |

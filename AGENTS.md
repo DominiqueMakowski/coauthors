@@ -19,82 +19,56 @@ it and what the data file holds. Read it first.
   enter a place given by Dominique, or found on a paper or on the person's own page.
 - The colours in `template.html` were chosen as a set, so that any two can be told
   apart by colour-blind readers, in light and in dark. Do not change one on its own.
+  Both websites below repeat them, and the groups of places they stand for: carry a
+  change over to them.
+- **Two websites read `data/coauthors.json` from the published page**, so do not move or
+  rename it, and change its format only together with them. They use `root`; `id`,
+  `papers`, `h_index` and `places` (`city`, `country`, `papers`) in `nodes`; and
+  `source`, `target` and `weight` in `links`. If the data does not load or does not fit,
+  they hide the figure and keep the link here.
 - The script and the page have no dependencies. Keep it that way: no Python
   packages, no JavaScript library, nothing loaded from another server.
 - `old/` is the previous version (R, Google Scholar), kept for reference. Do not
   develop it.
 
-## Plan: one page here, both websites pointing to it
+## One set of data here, both websites drawing from it
 
-**Status: the page is online (step 1), the rest is not started (29 December 2026).**
-Dominique asked for the plan to be written down and not carried out yet. Do not edit
-either website until asked.
-Update this section as steps are done.
+**Status (29 December 2026): the page and the network on both websites are online.**
+Update this section as things change.
 
-The aim is a single copy. This repo's page shows the network; the lab website and
-the personal website point to it and hold no network data of their own, so an
-update here reaches both.
+The aim is a single copy of the data. This repo builds it and shows the full network;
+the two websites fetch it from `https://dominiquemakowski.com/coauthors/` and draw a
+light version. They hold no network data of their own, so pushing an update here
+reaches both.
 
-### 1. Publish the page
+This replaces the first plan, which was an embedded frame on the lab website and only a
+link on the personal one. There is no need for an `?embed` option any more.
 
-- [x] Commit and push this repo. Pushing again is what updates the page.
-- [x] Push the CV repo after this one.
+### This page
+
+- Published by GitHub Pages from `main`, `/ (root)`. Pushing is what updates it. In
+  links, use https://dominiquemakowski.com/coauthors/, because
+  `dominiquemakowski.github.io/coauthors/` redirects to it.
+- [x] Add a title, a sentence of introduction, and links back to the two websites, which
+      both send readers here.
 - [ ] Make this repo public, if wanted. It still answered 404 to anonymous visitors on
       29 December 2026, so it appears to be private, but the page is online anyway.
-- [x] GitHub > Settings > Pages > Deploy from a branch > `main`, `/ (root)`.
-- [x] Check https://dominiquemakowski.com/coauthors/. That is the address to use
-      in links: `dominiquemakowski.github.io/coauthors/` redirects to it, because
-      the personal website has a custom domain.
 
-### 2. Prepare the page for its two uses
+### The light version
 
-It is now a bare figure, which suits neither use fully.
+The same drawing on both websites: Dominique's co-authors only, with no second circle,
+search, zoom or list of papers, and a link here for those. Dots follow the h-index,
+except Dominique's, which is as large as the largest. Pointing at somebody shows who they
+have written with. The code is copied, not shared, so a change to one is usually wanted
+in the other.
 
-- [ ] On its own: add a title, a sentence of introduction, and links back to the
-      two websites.
-- [ ] Inside another page: add an `?embed` option that hides the title and the
-      table and removes the outer margin.
-- [ ] When embedded, do not let the mouse wheel zoom until the figure has been
-      clicked. Otherwise a reader scrolling down the page gets stuck in it.
-- [ ] When embedded, let the host page choose light or dark (`?theme=dark`). The
-      page follows the visitor's own setting, which can clash with the site around it.
-
-### 3. Lab website (`RealityBending/RealityBending.github.io`)
-
-Read that repo's own `AGENTS.md` and the `docs/` file for the area first.
-
-The People > Collaborations tab already shows a network, built from the old Google
-Scholar data: 181 people, including co-authors of co-authors, and no paper titles.
-It is drawn by `collaborations/collaborations.js` into `#collaboration-network` in
-`index.html`.
-
-- [ ] Replace `#collaboration-network` with an `<iframe>` of
-      `https://dominiquemakowski.com/coauthors/?embed`, with a `title` and
-      `loading="lazy"`, and a link under it to open the full page.
-- [ ] Reword the introduction. It describes the lab's network, while this one is
-      Dominique's co-authors.
-- [ ] Remove what is then unused: `collaborations/data_graph.json`,
-      `collaborations/data_layout.json`, the network code in `collaborations.js` and
-      the `.collaboration-network*` rules in `css/09-collaborations.css`.
-- [ ] **Keep** the Close Collaborators and Consultants lists. They are in the same
-      tab, script and stylesheet, and read `collaborations_manifest.json`.
-- [ ] Check it with the tab opened from another tab. The panel is `hidden` at
-      first, so the frame starts with no size; the figure should refit when shown.
-
-### 4. Personal website (`DominiqueMakowski/DominiqueMakowski.github.io`)
-
-A one-page signpost, so a link is enough, not an embedded copy.
-
-- [ ] Add a card to `index.html`, either beside the lab in Research or in
-      Miscellaneous. Cards need an 800 x 450 px thumbnail in `img/`: a screenshot
-      of the network would do.
-- [ ] Add the address to `sitemap.xml` and `llms.txt`, as that repo's README asks.
-
-### To decide with Dominique
-
-- Lab website: embed the figure (suggested, since that tab already shows a network)
-  or only link to it?
-- Personal website: Research or Miscellaneous?
+- **Personal website** (`DominiqueMakowski/DominiqueMakowski.github.io`): the
+  Collaboration Network section at the bottom of `index.html`, drawn by `network.js`,
+  with its styles in `style.css`.
+- **Lab website** (`RealityBending/RealityBending.github.io`): the top of the People >
+  Collaborations tab, drawn by `collaborations/network.js`, with its styles in
+  `css/09-collaborations.css`. Its `docs/people.md` has the details. The Close
+  Collaborators and Consultants lists below it are separate and written by hand.
 
 ### Possible later
 
