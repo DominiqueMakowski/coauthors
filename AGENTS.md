@@ -15,6 +15,10 @@ it and what the data file holds. Read it first.
   (`DominiqueMakowski/CV`), never here. A wrong name in the figure is a wrong name
   in that file. Take first names from the paper or its DOI record: nine had been
   guessed from initials, and were corrected in December 2026.
+- **Affiliations are corrected in `PLACES`**, at the top of `make_coauthors.py`. Only
+  enter a place found on a paper or on the person's own page.
+- The colours in `template.html` were chosen as a set, so that any two can be told
+  apart by colour-blind readers, in light and in dark. Do not change one on its own.
 - The script and the page have no dependencies. Keep it that way: no Python
   packages, no JavaScript library, nothing loaded from another server.
 - `old/` is the previous version (R, Google Scholar), kept for reference. Do not
@@ -22,8 +26,9 @@ it and what the data file holds. Read it first.
 
 ## Plan: one page here, both websites pointing to it
 
-**Status: not started (29 December 2026).** Dominique asked for the plan to be
-written down and not carried out yet. Do not edit either website until asked.
+**Status: the page is online (step 1), the rest is not started (29 December 2026).**
+Dominique asked for the plan to be written down and not carried out yet. Do not edit
+either website until asked.
 Update this section as steps are done.
 
 The aim is a single copy. This repo's page shows the network; the lab website and
@@ -32,14 +37,12 @@ update here reaches both.
 
 ### 1. Publish the page
 
-- [ ] Commit and push this repo.
-- [ ] Push the CV repo after this one. Its README links to the page, and the
-      copy of `publications.bib` on GitHub is out of date until it is pushed.
-- [ ] Make this repo public. It answered 404 to anonymous visitors on
-      29 December 2026, so it appears to be private, and GitHub Pages on a private
-      repo needs a paid plan.
-- [ ] GitHub > Settings > Pages > Deploy from a branch > `main`, `/ (root)`.
-- [ ] Check https://dominiquemakowski.com/coauthors/. That is the address to use
+- [x] Commit and push this repo. Pushing again is what updates the page.
+- [x] Push the CV repo after this one.
+- [ ] Make this repo public, if wanted. It still answered 404 to anonymous visitors on
+      29 December 2026, so it appears to be private, but the page is online anyway.
+- [x] GitHub > Settings > Pages > Deploy from a branch > `main`, `/ (root)`.
+- [x] Check https://dominiquemakowski.com/coauthors/. That is the address to use
       in links: `dominiquemakowski.github.io/coauthors/` redirects to it, because
       the personal website has a custom domain.
 

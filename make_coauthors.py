@@ -13,7 +13,8 @@ Two sources, for two different questions:
     way. OpenAlex cannot be used for this: it files every CRAN release of an R
     package as a separate work, which would swamp the easystats links.
   - OpenAlex adds what the .bib cannot know: papers that two or more of those
-    co-authors wrote together WITHOUT Dominique. It never adds a person.
+    co-authors wrote together WITHOUT Dominique. It never adds a person. It also
+    says where each co-author was working, which gives the dots their colour.
 
 Co-authors are matched to OpenAlex author ids through the papers they share with
 Dominique, not by searching for their name, so a namesake is not picked up. An
@@ -34,7 +35,7 @@ import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
-from collections import defaultdict
+from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -58,6 +59,31 @@ ROOT_OPENALEX = "A5070809891"  # https://orcid.org/0000-0001-5375-9967
 # OpenAlex by name can return a namesake.
 OPENALEX_IDS = {}
 
+# Where somebody was, as {"First Last": ("City", "country code")}, when OpenAlex is
+# wrong or does not know. None leaves the place unknown.
+PLACES = {
+    "Etienne Bacher": ("Luxembourg", "LU"),  # as printed on doi.org/10.21105/joss.04684
+    "Hyojun Lee": None,  # OpenAlex mixes them up with a biologist in Korea
+    "Marco Marini": ("Rome", "IT"),  # OpenAlex mixes them up with an engineer in Capua
+}
+
+# Places that count as one: the Paris laboratory is in Boulogne-Billancourt.
+PART_OF = {
+    "Boulogne-Billancourt": "Paris", "Gif-sur-Yvette": "Paris", "Palaiseau": "Paris",
+    "Saint-Denis": "Paris", "Villejuif": "Paris", "Jurong West": "Singapore",
+}
+
+# Employers with a head office in the capital and laboratories everywhere. They say
+# where somebody was only when the paper names nothing else.
+NATIONWIDE = {
+    "Centre National de la Recherche Scientifique", "Inserm",
+    "Institut Universitaire de France", "National Research Council",
+}
+
+# Co-authors with no affiliation on a shared paper are placed by their own papers,
+# up to this many years before or after it.
+YEARS_AROUND = 2
+
 # What counts as a paper. Leaves out datasets, software, errata, peer reviews,
 # conference abstracts, registrations and the like.
 PAPER_TYPES = {
@@ -65,8 +91,9 @@ PAPER_TYPES = {
     "conference-paper", "letter", "editorial",
 }
 
-API = "https://api.openalex.org/works?"
+API = "https://api.openalex.org/"
 PER_PAGE = 100
+IDS_PER_QUERY = 50  # institutions looked up at once
 AUTHORS_PER_QUERY = 30  # keeps each query under the 10,000 results that can be paged
 
 
@@ -134,17 +161,11 @@ def warn_name_variants(names) -> None:
 # --- OpenAlex ---------------------------------------------------------------
 
 
-def fetch(author_ids: list, page: int) -> dict:
-    query = urllib.parse.urlencode({
-        "filter": "author.id:" + "|".join(author_ids),
-        "select": "id,doi,title,type,publication_year,primary_location,authorships",
-        "per-page": PER_PAGE,
-        # Numbered pages: `cursor=` paging needs an API key, this does not.
-        "page": page,
-    })
+def fetch(what: str, **query) -> dict:
+    url = f"{API}{what}?{urllib.parse.urlencode(query)}"
     for attempt in range(4):
         try:
-            with urllib.request.urlopen(API + query, timeout=60) as response:
+            with urllib.request.urlopen(url, timeout=60) as response:
                 return json.load(response)
         except urllib.error.HTTPError as error:
             if error.code != 429 and error.code < 500:
@@ -155,18 +176,28 @@ def fetch(author_ids: list, page: int) -> dict:
     raise SystemExit("OpenAlex is not answering. Nothing was written; try again later.")
 
 
+def fetch_works(author_ids: list, page: int) -> dict:
+    return fetch("works", **{
+        "filter": "author.id:" + "|".join(author_ids),
+        "select": "id,doi,title,type,publication_year,primary_location,authorships",
+        "per-page": PER_PAGE,
+        # Numbered pages: `cursor=` paging needs an API key, this does not.
+        "page": page,
+    })
+
+
 def works_by(author_ids: list) -> list:
     """Every OpenAlex work with at least one of these authors, once each."""
     works = {}
     with ThreadPoolExecutor(8) as pool:
         for i in range(0, len(author_ids), AUTHORS_PER_QUERY):
             ids = author_ids[i : i + AUTHORS_PER_QUERY]
-            first = fetch(ids, 1)
+            first = fetch_works(ids, 1)
             count = first["meta"]["count"]
             if count > 10_000:
                 raise SystemExit(f"{count} works in one query; lower AUTHORS_PER_QUERY")
             last_page = -(-count // PER_PAGE)
-            rest = pool.map(lambda page, ids=ids: fetch(ids, page), range(2, last_page + 1))
+            rest = pool.map(lambda page, ids=ids: fetch_works(ids, page), range(2, last_page + 1))
             for result in itertools.chain([first], rest):
                 works.update((w["id"], w) for w in result["results"])
     return list(works.values())
@@ -180,29 +211,42 @@ def is_paper(work: dict) -> bool:
 def by_author(work: dict):
     """(OpenAlex id, name on the paper, name on the profile) for each author."""
     for a in work["authorships"]:
-        author_id = (a["author"]["id"] or "").rsplit("/", 1)[-1]
-        yield author_id, a.get("raw_author_name") or "", a["author"]["display_name"] or ""
+        yield short_id(a["author"]["id"]), a.get("raw_author_name") or "", a["author"]["display_name"] or ""
 
 
-def match_ids(papers: list, root_works: list) -> dict:
-    """{co-author: [OpenAlex ids]}, read off the papers shared with Dominique."""
+def short_id(url: str) -> str:
+    return (url or "").rsplit("/", 1)[-1]
+
+
+def shared_authorships(papers: list, root_works: list):
+    """(paper, its OpenAlex work, co-author, authorship) for the papers with Dominique.
+
+    A paper can come up more than once, as OpenAlex may hold its preprint too.
+    """
     by_doi = {w["doi"].lower(): w for w in root_works if w["doi"]}
     by_title = defaultdict(list)
     for w in root_works:
         by_title[title_key(w["title"])].append(w)
 
-    ids = {name: set(known) for name, known in OPENALEX_IDS.items()}
     for paper in papers:
         works = list(by_title[title_key(paper["title"])])
         if (paper["url"] or "").lower() in by_doi:
             works.append(by_doi[paper["url"].lower()])
         for work in works:
-            for author_id, raw, display in by_author(work):
-                if not author_id or author_id == ROOT_OPENALEX:
+            for a, (author_id, raw, display) in zip(work["authorships"], by_author(work)):
+                if author_id == ROOT_OPENALEX:
                     continue
                 for name in paper["authors"]:
                     if name != ROOT and (is_same_person(name, raw) or is_same_person(name, display)):
-                        ids.setdefault(name, set()).add(author_id)
+                        yield paper, work, name, a
+
+
+def match_ids(papers: list, root_works: list) -> dict:
+    """{co-author: [OpenAlex ids]}, read off the papers shared with Dominique."""
+    ids = {name: set(known) for name, known in OPENALEX_IDS.items()}
+    for _, _, name, a in shared_authorships(papers, root_works):
+        if a["author"]["id"]:
+            ids.setdefault(name, set()).add(short_id(a["author"]["id"]))
     return {name: sorted(found) for name, found in ids.items()}
 
 
@@ -235,6 +279,70 @@ def papers_without_root(works: list, ids: dict, known_titles: set) -> list:
     return papers
 
 
+# --- where the co-authors were ----------------------------------------------
+
+
+def locate(institutions: list) -> dict:
+    """{institution id: (city, country code)}, from OpenAlex."""
+    ids = sorted({short_id(i["id"]) for i in institutions})
+    queries = [ids[i : i + IDS_PER_QUERY] for i in range(0, len(ids), IDS_PER_QUERY)]
+    where = {}
+    with ThreadPoolExecutor(8) as pool:
+        for result in pool.map(lambda some: fetch("institutions", **{
+            "filter": "openalex:" + "|".join(some), "select": "id,geo", "per-page": PER_PAGE,
+        }), queries):
+            for i in result["results"]:
+                city, country = i["geo"]["city"], i["geo"]["country_code"]
+                if city and country:
+                    where[i["id"]] = (PART_OF.get(city, city), country)
+    return where
+
+
+def find_places(papers: list, root_works: list, works: list, ids: dict) -> dict:
+    """{co-author: (source, {(city, country): papers})}: where they were at the time.
+
+    Read off the papers shared with Dominique, so somebody who moved has several
+    places. Those papers may not say, preprints above all. The co-author's own papers
+    from the same years are used then, and only for the place that comes up most:
+    they are less certain, since OpenAlex can file a namesake's papers with them.
+    """
+    shared = defaultdict(lambda: defaultdict(list))  # name -> paper -> institutions
+    years = defaultdict(set)
+    for paper, work, name, a in shared_authorships(papers, root_works):
+        if a["institutions"]:
+            shared[name][paper["id"]] += a["institutions"]
+        # A preprint has no year in the .bib, but OpenAlex knows when it was posted.
+        years[name].add(paper["year"] or work["publication_year"] or 0)
+    name_of = {i: name for name, found in ids.items() for i in found if name not in shared}
+    own = defaultdict(lambda: defaultdict(list))
+    for work in works:
+        for a in work["authorships"]:
+            name = name_of.get(short_id(a["author"]["id"]))
+            if not name or not a["institutions"]:
+                continue
+            # No year to compare with if OpenAlex has none of the shared papers: any will do.
+            distance = min((abs((work["publication_year"] or 0) - year) for year in years[name]), default=0)
+            if distance <= YEARS_AROUND:
+                own[name][distance, work["id"]] += a["institutions"]
+
+    where = locate([i for found in (shared, own) for by_paper in found.values()
+                    for institutions in by_paper.values() for i in institutions])
+
+    def count(by_paper: dict) -> list:
+        """[(place, papers)], most papers first and, if equal, nearest in time first."""
+        places = Counter()
+        for _, institutions in sorted(by_paper.items()):
+            known = [i for i in institutions if i["id"] in where]
+            local = [i for i in known if i["display_name"] not in NATIONWIDE]
+            places.update(sorted({where[i["id"]] for i in local or known}))
+        return places.most_common()
+
+    found = {name: ("shared papers", dict(count(by_paper))) for name, by_paper in shared.items()}
+    # Without a number of papers: these are not papers with Dominique.
+    found |= {name: ("own papers", {place: None for place, _ in count(by_paper)[:1]}) for name, by_paper in own.items()}
+    return {name: (source, places) for name, (source, places) in found.items() if places}
+
+
 def report_missing(root_works: list, papers: list, names: set) -> None:
     """Papers OpenAlex credits to Dominique that publications.bib does not have.
 
@@ -259,7 +367,7 @@ def report_missing(root_works: list, papers: list, names: set) -> None:
 # --- network ----------------------------------------------------------------
 
 
-def build(papers: list, ids: dict) -> dict:
+def build(papers: list, ids: dict, places: dict) -> dict:
     nodes, links = {}, defaultdict(list)
     for paper in papers:
         for name in paper["authors"]:
@@ -275,6 +383,10 @@ def build(papers: list, ids: dict) -> dict:
         years = node.pop("years")
         node["first_year"] = min(years) if years else None  # None: nothing published yet
         node["openalex"] = ids.get(name, [])
+        node["places_from"], found = places.get(name, (None, {}))
+        node["places"] = [
+            {"city": city, "country": country, "papers": n} for (city, country), n in found.items()
+        ]
 
     with_root = {p["id"] for p in papers if p["with_root"]}
     return {
@@ -303,7 +415,7 @@ def main() -> None:
     parser.add_argument("--bib-only", action="store_true", help="skip OpenAlex")
     args = parser.parse_args()
 
-    papers, ids = read_bib(), {}
+    papers, ids, places = read_bib(), {}, {}
     names = {n for p in papers for n in p["authors"]} - {ROOT}
     warn_name_variants(names | {ROOT})
     n_shared = len(papers)
@@ -316,10 +428,17 @@ def main() -> None:
         for name in sorted(names - set(ids)):
             print(f"  ! no OpenAlex id for {name}: only their papers with Dominique are linked (see OPENALEX_IDS)")
         works = works_by(sorted({i for found in ids.values() for i in found}))
+        places = find_places(papers, root_works, works, ids)
         report_missing(root_works, papers, names)
         papers += papers_without_root(works, ids, known_titles)
 
-    network = build(papers, ids)
+    for name, place in PLACES.items():
+        places[name] = ("by hand", {place: None}) if place else (None, {})
+    unknown = sorted(name for name in names if not places.get(name, (None, {}))[1])
+    if unknown and not args.bib_only:
+        print(f"  ! no known place for {', '.join(unknown)}: an empty dot in the figure (see PLACES)")
+
+    network = build(papers, ids, places)
     data = json.dumps(network, ensure_ascii=False, indent=1)
     OUT_JSON.write_text(data + "\n", encoding="utf-8", newline="\n")
     # `</` would end the <script> element the data is embedded in.

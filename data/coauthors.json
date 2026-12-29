@@ -6,7 +6,9 @@
    "id": "Dominique Makowski",
    "papers": 69,
    "first_year": 2015,
-   "openalex": []
+   "openalex": [],
+   "places_from": null,
+   "places": []
   },
   {
    "id": "Marco Sperduti",
@@ -14,6 +16,19 @@
    "first_year": 2015,
    "openalex": [
     "A5050105681"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 17
+    },
+    {
+     "city": "Rome",
+     "country": "IT",
+     "papers": 1
+    }
    ]
   },
   {
@@ -22,6 +37,14 @@
    "first_year": 2015,
    "openalex": [
     "A5012737033"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 15
+    }
    ]
   },
   {
@@ -30,6 +53,14 @@
    "first_year": 2019,
    "openalex": [
     "A5037774761"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Hamburg",
+     "country": "DE",
+     "papers": 11
+    }
    ]
   },
   {
@@ -38,6 +69,14 @@
    "first_year": 2019,
    "openalex": [
     "A5000515065"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Singapore",
+     "country": "SG",
+     "papers": 11
+    }
    ]
   },
   {
@@ -46,6 +85,14 @@
    "first_year": 2019,
    "openalex": [
     "A5018923424"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Beersheba",
+     "country": "IL",
+     "papers": 7
+    }
    ]
   },
   {
@@ -55,6 +102,14 @@
    "openalex": [
     "A5061774670",
     "A5135078105"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": 8
+    }
    ]
   },
   {
@@ -63,6 +118,14 @@
    "first_year": 2015,
    "openalex": [
     "A5064035250"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 6
+    }
    ]
   },
   {
@@ -71,6 +134,19 @@
    "first_year": 2021,
    "openalex": [
     "A5079926791"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Singapore",
+     "country": "SG",
+     "papers": 7
+    },
+    {
+     "city": "Sydney",
+     "country": "AU",
+     "papers": 1
+    }
    ]
   },
   {
@@ -79,6 +155,14 @@
    "first_year": 2021,
    "openalex": [
     "A5008749910"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Singapore",
+     "country": "SG",
+     "papers": 8
+    }
    ]
   },
   {
@@ -87,6 +171,19 @@
    "first_year": 2020,
    "openalex": [
     "A5050902528"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Berlin",
+     "country": "DE",
+     "papers": 5
+    },
+    {
+     "city": "Oberkochen",
+     "country": "DE",
+     "papers": 1
+    }
    ]
   },
   {
@@ -95,6 +192,14 @@
    "first_year": 2017,
    "openalex": [
     "A5015450475"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 7
+    }
    ]
   },
   {
@@ -103,6 +208,19 @@
    "first_year": 2022,
    "openalex": [
     "A5032174786"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Singapore",
+     "country": "SG",
+     "papers": 6
+    },
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 1
+    }
    ]
   },
   {
@@ -111,6 +229,14 @@
    "first_year": 2016,
    "openalex": [
     "A5007212385"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 5
+    }
    ]
   },
   {
@@ -119,6 +245,14 @@
    "first_year": 2016,
    "openalex": [
     "A5002450837"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 5
+    }
    ]
   },
   {
@@ -127,6 +261,14 @@
    "first_year": 2021,
    "openalex": [
     "A5005257469"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Tampa",
+     "country": "US",
+     "papers": 1
+    }
    ]
   },
   {
@@ -135,6 +277,24 @@
    "first_year": 2019,
    "openalex": [
     "A5070988819"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Chicago",
+     "country": "US",
+     "papers": 2
+    },
+    {
+     "city": "Williamsburg",
+     "country": "US",
+     "papers": 1
+    },
+    {
+     "city": "New York",
+     "country": "US",
+     "papers": 1
+    }
    ]
   },
   {
@@ -143,6 +303,14 @@
    "first_year": 2023,
    "openalex": [
     "A5009823505"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Singapore",
+     "country": "SG",
+     "papers": 4
+    }
    ]
   },
   {
@@ -151,6 +319,14 @@
    "first_year": 2024,
    "openalex": [
     "A5061684613"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": 2
+    }
    ]
   },
   {
@@ -159,6 +335,14 @@
    "first_year": 2026,
    "openalex": [
     "A5059673990"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": 1
+    }
    ]
   },
   {
@@ -167,6 +351,14 @@
    "first_year": 2024,
    "openalex": [
     "A5068168518"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": 2
+    }
    ]
   },
   {
@@ -175,6 +367,14 @@
    "first_year": 2016,
    "openalex": [
     "A5019622559"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 3
+    }
    ]
   },
   {
@@ -183,6 +383,14 @@
    "first_year": 2022,
    "openalex": [
     "A5063862663"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 3
+    }
    ]
   },
   {
@@ -191,6 +399,14 @@
    "first_year": 2023,
    "openalex": [
     "A5050814116"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Singapore",
+     "country": "SG",
+     "papers": 3
+    }
    ]
   },
   {
@@ -199,6 +415,19 @@
    "first_year": 2023,
    "openalex": [
     "A5085767292"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 1
+    },
+    {
+     "city": "Singapore",
+     "country": "SG",
+     "papers": 1
+    }
    ]
   },
   {
@@ -207,6 +436,14 @@
    "first_year": 2024,
    "openalex": [
     "A5053285278"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": 2
+    }
    ]
   },
   {
@@ -215,6 +452,14 @@
    "first_year": 2016,
    "openalex": [
     "A5012687286"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Rennes",
+     "country": "FR",
+     "papers": 3
+    }
    ]
   },
   {
@@ -223,6 +468,14 @@
    "first_year": 2016,
    "openalex": [
     "A5007219537"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 3
+    }
    ]
   },
   {
@@ -231,6 +484,14 @@
    "first_year": 2023,
    "openalex": [
     "A5085800756"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Warsaw",
+     "country": "PL",
+     "papers": 1
+    }
    ]
   },
   {
@@ -239,6 +500,14 @@
    "first_year": 2024,
    "openalex": [
     "A5055105847"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 1
+    }
    ]
   },
   {
@@ -247,6 +516,14 @@
    "first_year": null,
    "openalex": [
     "A5069963756"
+   ],
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Madrid",
+     "country": "ES",
+     "papers": null
+    }
    ]
   },
   {
@@ -255,6 +532,14 @@
    "first_year": 2025,
    "openalex": [
     "A5030417030"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Boston",
+     "country": "US",
+     "papers": 1
+    }
    ]
   },
   {
@@ -263,6 +548,14 @@
    "first_year": null,
    "openalex": [
     "A5039178009"
+   ],
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Rome",
+     "country": "IT",
+     "papers": null
+    }
    ]
   },
   {
@@ -271,6 +564,14 @@
    "first_year": 2016,
    "openalex": [
     "A5082720536"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 2
+    }
    ]
   },
   {
@@ -279,6 +580,14 @@
    "first_year": null,
    "openalex": [
     "A5019759412"
+   ],
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": null
+    }
    ]
   },
   {
@@ -287,6 +596,14 @@
    "first_year": null,
    "openalex": [
     "A5135415056"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": 2
+    }
    ]
   },
   {
@@ -295,6 +612,19 @@
    "first_year": 2024,
    "openalex": [
     "A5053912181"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "New York",
+     "country": "US",
+     "papers": 1
+    },
+    {
+     "city": "Montreal",
+     "country": "CA",
+     "papers": 1
+    }
    ]
   },
   {
@@ -303,6 +633,14 @@
    "first_year": 2019,
    "openalex": [
     "A5010941232"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 2
+    }
    ]
   },
   {
@@ -311,6 +649,14 @@
    "first_year": 2021,
    "openalex": [
     "A5033555575"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Philadelphia",
+     "country": "US",
+     "papers": 1
+    }
    ]
   },
   {
@@ -319,6 +665,14 @@
    "first_year": null,
    "openalex": [
     "A5007951504"
+   ],
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Jyväskylä",
+     "country": "FI",
+     "papers": null
+    }
    ]
   },
   {
@@ -327,6 +681,14 @@
    "first_year": 2017,
    "openalex": [
     "A5037761158"
+   ],
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
    ]
   },
   {
@@ -335,6 +697,14 @@
    "first_year": 2017,
    "openalex": [
     "A5020655941"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 1
+    }
    ]
   },
   {
@@ -343,6 +713,19 @@
    "first_year": 2022,
    "openalex": [
     "A5104250600"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Brussels",
+     "country": "BE",
+     "papers": 1
+    },
+    {
+     "city": "Caen",
+     "country": "FR",
+     "papers": 1
+    }
    ]
   },
   {
@@ -351,6 +734,14 @@
    "first_year": null,
    "openalex": [
     "A5067146589"
+   ],
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": null
+    }
    ]
   },
   {
@@ -359,6 +750,14 @@
    "first_year": 2026,
    "openalex": [
     "A5077552373"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Hamburg",
+     "country": "DE",
+     "papers": 1
+    }
    ]
   },
   {
@@ -367,6 +766,14 @@
    "first_year": null,
    "openalex": [
     "A5068827788"
+   ],
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Medellín",
+     "country": "CO",
+     "papers": null
+    }
    ]
   },
   {
@@ -375,6 +782,14 @@
    "first_year": null,
    "openalex": [
     "A5091970974"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 1
+    }
    ]
   },
   {
@@ -383,6 +798,14 @@
    "first_year": null,
    "openalex": [
     "A5005534334"
+   ],
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
    ]
   },
   {
@@ -391,6 +814,14 @@
    "first_year": null,
    "openalex": [
     "A5088219107"
+   ],
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Madrid",
+     "country": "ES",
+     "papers": null
+    }
    ]
   },
   {
@@ -399,6 +830,14 @@
    "first_year": null,
    "openalex": [
     "A5032342932"
+   ],
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
    ]
   },
   {
@@ -407,6 +846,14 @@
    "first_year": 2025,
    "openalex": [
     "A5043972700"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Sydney",
+     "country": "AU",
+     "papers": 1
+    }
    ]
   },
   {
@@ -415,6 +862,14 @@
    "first_year": 2024,
    "openalex": [
     "A5106701635"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 1
+    }
    ]
   },
   {
@@ -423,6 +878,14 @@
    "first_year": 2025,
    "openalex": [
     "A5044806902"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Tallahassee",
+     "country": "US",
+     "papers": 1
+    }
    ]
   },
   {
@@ -431,6 +894,14 @@
    "first_year": 2021,
    "openalex": [
     "A5077652604"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Giessen",
+     "country": "DE",
+     "papers": 1
+    }
    ]
   },
   {
@@ -439,6 +910,14 @@
    "first_year": 2022,
    "openalex": [
     "A5042317913"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 1
+    }
    ]
   },
   {
@@ -447,6 +926,14 @@
    "first_year": null,
    "openalex": [
     "A5004084691"
+   ],
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "London",
+     "country": "GB",
+     "papers": null
+    }
    ]
   },
   {
@@ -455,6 +942,14 @@
    "first_year": 2024,
    "openalex": [
     "A5082381585"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Singapore",
+     "country": "SG",
+     "papers": 1
+    }
    ]
   },
   {
@@ -463,13 +958,29 @@
    "first_year": 2017,
    "openalex": [
     "A5043642477"
+   ],
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Milan",
+     "country": "IT",
+     "papers": null
+    }
    ]
   },
   {
    "id": "Emma Benn",
    "papers": 1,
    "first_year": 2026,
-   "openalex": []
+   "openalex": [],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": 1
+    }
+   ]
   },
   {
    "id": "Eric Orriols",
@@ -477,6 +988,14 @@
    "first_year": 2017,
    "openalex": [
     "A5002798466"
+   ],
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
    ]
   },
   {
@@ -485,6 +1004,14 @@
    "first_year": 2025,
    "openalex": [
     "A5006227452"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Harrisburg",
+     "country": "US",
+     "papers": 1
+    }
    ]
   },
   {
@@ -493,6 +1020,14 @@
    "first_year": 2022,
    "openalex": [
     "A5003386001"
+   ],
+   "places_from": "by hand",
+   "places": [
+    {
+     "city": "Luxembourg",
+     "country": "LU",
+     "papers": null
+    }
    ]
   },
   {
@@ -501,6 +1036,14 @@
    "first_year": null,
    "openalex": [
     "A5093291984"
+   ],
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
    ]
   },
   {
@@ -509,6 +1052,14 @@
    "first_year": 2024,
    "openalex": [
     "A5011811897"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 1
+    }
    ]
   },
   {
@@ -517,6 +1068,14 @@
    "first_year": 2021,
    "openalex": [
     "A5039013876"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Montreal",
+     "country": "CA",
+     "papers": 1
+    }
    ]
   },
   {
@@ -525,6 +1084,14 @@
    "first_year": null,
    "openalex": [
     "A5088020779"
+   ],
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "London",
+     "country": "GB",
+     "papers": null
+    }
    ]
   },
   {
@@ -533,6 +1100,14 @@
    "first_year": 2017,
    "openalex": [
     "A5043804253"
+   ],
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Milan",
+     "country": "IT",
+     "papers": null
+    }
    ]
   },
   {
@@ -541,6 +1116,14 @@
    "first_year": 2023,
    "openalex": [
     "A5102876319"
+   ],
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Gold Coast",
+     "country": "AU",
+     "papers": null
+    }
    ]
   },
   {
@@ -549,6 +1132,14 @@
    "first_year": 2021,
    "openalex": [
     "A5101616947"
+   ],
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Singapore",
+     "country": "SG",
+     "papers": null
+    }
    ]
   },
   {
@@ -557,7 +1148,9 @@
    "first_year": 2024,
    "openalex": [
     "A5036282573"
-   ]
+   ],
+   "places_from": null,
+   "places": []
   },
   {
    "id": "Jamie Ward",
@@ -565,6 +1158,14 @@
    "first_year": 2026,
    "openalex": [
     "A5071993180"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": 1
+    }
    ]
   },
   {
@@ -573,6 +1174,14 @@
    "first_year": 2021,
    "openalex": [
     "A5080360925"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Nijmegen",
+     "country": "NL",
+     "papers": 1
+    }
    ]
   },
   {
@@ -581,6 +1190,14 @@
    "first_year": null,
    "openalex": [
     "A5081738167"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Zurich",
+     "country": "CH",
+     "papers": 1
+    }
    ]
   },
   {
@@ -589,6 +1206,14 @@
    "first_year": 2020,
    "openalex": [
     "A5062304776"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 1
+    }
    ]
   },
   {
@@ -597,6 +1222,14 @@
    "first_year": 2026,
    "openalex": [
     "A5025276431"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Hamburg",
+     "country": "DE",
+     "papers": 1
+    }
    ]
   },
   {
@@ -605,6 +1238,14 @@
    "first_year": 2022,
    "openalex": [
     "A5042628582"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 1
+    }
    ]
   },
   {
@@ -613,6 +1254,14 @@
    "first_year": null,
    "openalex": [
     "A5148443494"
+   ],
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Beirut",
+     "country": "LB",
+     "papers": null
+    }
    ]
   },
   {
@@ -621,6 +1270,14 @@
    "first_year": null,
    "openalex": [
     "A5054704603"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 1
+    }
    ]
   },
   {
@@ -629,6 +1286,14 @@
    "first_year": 2026,
    "openalex": [
     "A5049914689"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": 1
+    }
    ]
   },
   {
@@ -637,6 +1302,14 @@
    "first_year": 2024,
    "openalex": [
     "A5106701636"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 1
+    }
    ]
   },
   {
@@ -645,6 +1318,14 @@
    "first_year": null,
    "openalex": [
     "A5067547893"
+   ],
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": null
+    }
    ]
   },
   {
@@ -653,6 +1334,14 @@
    "first_year": 2025,
    "openalex": [
     "A5089676647"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Los Angeles",
+     "country": "US",
+     "papers": 1
+    }
    ]
   },
   {
@@ -661,6 +1350,14 @@
    "first_year": null,
    "openalex": [
     "A5041387219"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Zurich",
+     "country": "CH",
+     "papers": 1
+    }
    ]
   },
   {
@@ -669,6 +1366,14 @@
    "first_year": 2026,
    "openalex": [
     "A5000779605"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": 1
+    }
    ]
   },
   {
@@ -677,6 +1382,14 @@
    "first_year": null,
    "openalex": [
     "A5162603542"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 1
+    }
    ]
   },
   {
@@ -685,7 +1398,9 @@
    "first_year": null,
    "openalex": [
     "A5163084609"
-   ]
+   ],
+   "places_from": null,
+   "places": []
   },
   {
    "id": "Lucie Rose",
@@ -693,6 +1408,14 @@
    "first_year": 2024,
    "openalex": [
     "A5032482308"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 1
+    }
    ]
   },
   {
@@ -701,6 +1424,14 @@
    "first_year": 2017,
    "openalex": [
     "A5040702915"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 1
+    }
    ]
   },
   {
@@ -709,13 +1440,29 @@
    "first_year": null,
    "openalex": [
     "A5115394418"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": 1
+    }
    ]
   },
   {
    "id": "Maisie Bennett",
    "papers": 1,
    "first_year": 2026,
-   "openalex": []
+   "openalex": [],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": 1
+    }
+   ]
   },
   {
    "id": "Marco Marini",
@@ -723,6 +1470,14 @@
    "first_year": null,
    "openalex": [
     "A5031947493"
+   ],
+   "places_from": "by hand",
+   "places": [
+    {
+     "city": "Rome",
+     "country": "IT",
+     "papers": null
+    }
    ]
   },
   {
@@ -731,6 +1486,14 @@
    "first_year": 2020,
    "openalex": [
     "A5005492499"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 1
+    }
    ]
   },
   {
@@ -739,6 +1502,14 @@
    "first_year": 2025,
    "openalex": [
     "A5056573619"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Sydney",
+     "country": "AU",
+     "papers": 1
+    }
    ]
   },
   {
@@ -747,6 +1518,14 @@
    "first_year": 2026,
    "openalex": [
     "A5064434711"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": 1
+    }
    ]
   },
   {
@@ -755,6 +1534,14 @@
    "first_year": null,
    "openalex": [
     "A5019283213"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": 1
+    }
    ]
   },
   {
@@ -763,6 +1550,14 @@
    "first_year": 2025,
    "openalex": [
     "A5050315493"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Saratoga Springs",
+     "country": "US",
+     "papers": 1
+    }
    ]
   },
   {
@@ -771,6 +1566,14 @@
    "first_year": null,
    "openalex": [
     "A5091153050"
+   ],
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": null
+    }
    ]
   },
   {
@@ -779,6 +1582,14 @@
    "first_year": 2023,
    "openalex": [
     "A5069373152"
+   ],
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Mississauga",
+     "country": "CA",
+     "papers": null
+    }
    ]
   },
   {
@@ -787,6 +1598,14 @@
    "first_year": 2026,
    "openalex": [
     "A5117650747"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": 1
+    }
    ]
   },
   {
@@ -795,6 +1614,14 @@
    "first_year": 2024,
    "openalex": [
     "A5001634166"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 1
+    }
    ]
   },
   {
@@ -803,6 +1630,14 @@
    "first_year": 2023,
    "openalex": [
     "A5008385014"
+   ],
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Atlanta",
+     "country": "US",
+     "papers": null
+    }
    ]
   },
   {
@@ -811,6 +1646,14 @@
    "first_year": null,
    "openalex": [
     "A5119996663"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": 1
+    }
    ]
   },
   {
@@ -819,6 +1662,14 @@
    "first_year": 2017,
    "openalex": [
     "A5032501970"
+   ],
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Milan",
+     "country": "IT",
+     "papers": null
+    }
    ]
   },
   {
@@ -827,6 +1678,14 @@
    "first_year": 2015,
    "openalex": [
     "A5103386232"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 1
+    }
    ]
   },
   {
@@ -835,6 +1694,14 @@
    "first_year": 2026,
    "openalex": [
     "A5035068180"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": 1
+    }
    ]
   },
   {
@@ -843,6 +1710,14 @@
    "first_year": 2024,
    "openalex": [
     "A5000874837"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 1
+    }
    ]
   },
   {
@@ -851,6 +1726,14 @@
    "first_year": null,
    "openalex": [
     "A5024313901"
+   ],
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": null
+    }
    ]
   },
   {
@@ -859,6 +1742,14 @@
    "first_year": 2019,
    "openalex": [
     "A5068972900"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": 1
+    }
    ]
   },
   {
@@ -867,6 +1758,19 @@
    "first_year": 2021,
    "openalex": [
     "A5053816804"
+   ],
+   "places_from": "shared papers",
+   "places": [
+    {
+     "city": "Singapore",
+     "country": "SG",
+     "papers": 1
+    },
+    {
+     "city": "Sydney",
+     "country": "AU",
+     "papers": 1
+    }
    ]
   }
  ],

@@ -11,14 +11,16 @@
   color-scheme: light dark;
   --surface: #ffffff; --raised: #ffffff; --line: #d9d9d6;
   --text: #1c1c1a; --muted: #63635e;
-  --era-1: #257de0; --era-2: #f47230; --era-3: #00b894; --era-none: #a3a39d;
+  --paris: #0738c8; --singapore: #ee661a; --sussex: #0d8b74;
+  --america: #ab61fe; --germany: #895c07; --italy: #950b6c; --elsewhere: #a3a39d;
   --link: #8b8b85; --root: #1c1c1a;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --surface: #191919; --raised: #242424; --line: #3a3a38;
     --text: #efefef; --muted: #a8a8a3;
-    --era-1: #338ced; --era-2: #e76624; --era-3: #00a888; --era-none: #7c7c77;
+    --paris: #2065c5; --singapore: #ba4114; --sussex: #5db476;
+    --america: #a06fff; --germany: #d28f0e; --italy: #f25ebb; --elsewhere: #7c7c77;
     --link: #8b8b85; --root: #efefef;
   }
 }
@@ -35,6 +37,7 @@ button, input { font: inherit; color: inherit; }
 .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; color: var(--muted); }
 .legend span::before { content: ""; display: inline-block; width: 10px; height: 10px;
   margin-right: 6px; border-radius: 50%; background: var(--c); }
+.legend .unknown::before { background: none; border: 1.5px solid var(--elsewhere); }
 
 .layout { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 16px; }
 .stage { position: relative; height: 680px; overflow: hidden; border: 1px solid var(--line); border-radius: 10px; }
@@ -49,6 +52,8 @@ button, input { font: inherit; color: inherit; }
 .hit { stroke: transparent; stroke-width: 12; cursor: pointer; }
 .node { cursor: pointer; outline: none; }
 .node circle { stroke: var(--surface); stroke-width: 2; }
+.node .unknown { fill: var(--surface); stroke: var(--elsewhere); }
+.node path { stroke: var(--surface); stroke-width: 1; vector-effect: non-scaling-stroke; }
 .node:focus-visible circle { stroke: var(--text); }
 .label { fill: var(--text); font-size: 12px; pointer-events: none; paint-order: stroke;
   stroke: var(--surface); stroke-width: 3.5px; stroke-linejoin: round; }
@@ -74,7 +79,7 @@ button, input { font: inherit; color: inherit; }
 .panel small { display: block; color: var(--muted); }
 .panel button { padding: 0; background: none; border: 0; text-align: left; text-decoration: underline; cursor: pointer; }
 
-details { margin-top: 14px; }
+details { margin-top: 14px; overflow-x: auto; }
 summary { cursor: pointer; }
 table { width: 100%; margin-top: 8px; border-collapse: collapse; }
 th, td { padding: 5px 10px 5px 0; border-bottom: 1px solid var(--line); text-align: left; }
@@ -109,7 +114,7 @@ th, td { padding: 5px 10px 5px 0; border-bottom: 1px solid var(--line); text-ali
 <details>
   <summary>All co-authors as a table</summary>
   <table>
-    <thead><tr><th>Co-author</th><th class="num">Papers with Dominique</th><th class="num">First year</th><th class="num">Linked co-authors</th></tr></thead>
+    <thead><tr><th>Co-author</th><th>Affiliation</th><th class="num">Papers with Dominique</th><th class="num">First year</th><th class="num">Linked co-authors</th></tr></thead>
     <tbody id="rows"></tbody>
   </table>
 </details>
@@ -121,17 +126,22 @@ const data = JSON.parse(document.getElementById("data").textContent)
 const $ = (id) => document.getElementById(id)
 const svg = $("svg"), stage = $("stage"), tip = $("tip"), panel = $("panel")
 
-// First paper together. The breaks are the moves Paris -> Singapore -> Sussex.
-const ERAS = [
-  { label: "First paper together up to 2018", color: "var(--era-1)", has: (y) => y && y <= 2018 },
-  { label: "2019–2022", color: "var(--era-2)", has: (y) => y && y >= 2019 && y <= 2022 },
-  { label: "2023 onwards", color: "var(--era-3)", has: (y) => y && y >= 2023 },
-  { label: "Not yet published", color: "var(--era-none)", has: (y) => !y },
+// Where people were when they wrote with Dominique. The first group a place fits in
+// gives the colour. The colours were chosen together so that any two can be told
+// apart, colour-blind readers included: changing one means checking them all.
+const GROUPS = [
+  { label: "Paris", color: "var(--paris)", has: (p) => p.city === "Paris" },
+  { label: "Singapore", color: "var(--singapore)", has: (p) => p.country === "SG" },
+  { label: "Sussex", color: "var(--sussex)", has: (p) => p.city === "Brighton" },
+  { label: "North America", color: "var(--america)", has: (p) => ["US", "CA"].includes(p.country) },
+  { label: "Germany", color: "var(--germany)", has: (p) => p.country === "DE" },
+  { label: "Italy", color: "var(--italy)", has: (p) => p.country === "IT" },
+  { label: "Elsewhere", color: "var(--elsewhere)", has: () => true },
 ]
 
 // ---- small helpers ----
 function el(tag, attrs = {}, ...children) {
-  const isSvg = ["g", "line", "circle", "text"].includes(tag)
+  const isSvg = ["g", "line", "circle", "path", "text"].includes(tag)
   const node = isSvg ? document.createElementNS("http://www.w3.org/2000/svg", tag) : document.createElement(tag)
   for (const [k, v] of Object.entries(attrs)) k === "onclick" ? (node.onclick = v) : node.setAttribute(k, v)
   node.append(...children) // strings become text nodes, never markup
@@ -140,6 +150,28 @@ function el(tag, attrs = {}, ...children) {
 const dated = (p) => p.year || p.status || "no date"
 const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`
 
+const countries = new Intl.DisplayNames(["en"], { type: "region" })
+function placeName(p) {
+  const country = countries.of(p.country)
+  return p.city === country ? country : `${p.city}, ${country}`
+}
+// "Paris, France (17 papers); Rome, Italy (1 paper)"
+function affiliation(n) {
+  if (!n.places.length) return "Affiliation unknown"
+  return n.places.map((p) => placeName(p) + (n.places.length > 1 ? ` (${plural(p.papers, "paper")})` : "")).join("; ")
+    + (n.places_from === "own papers" ? " (from their own papers)" : "")
+}
+// The share of each group, largest first: [{ group, share }]
+function shares(n) {
+  const papers = new Map()
+  for (const p of n.places) {
+    const group = GROUPS.find((g) => g.has(p))
+    papers.set(group, (papers.get(group) || 0) + (p.papers || 1))
+  }
+  const total = [...papers.values()].reduce((sum, x) => sum + x, 0)
+  return [...papers].map(([group, x]) => ({ group, share: x / total })).sort((a, b) => b.share - a.share)
+}
+
 // ---- graph ----
 const nodes = data.nodes.map((n) => ({ ...n, isRoot: n.id === data.root }))
 const byId = new Map(nodes.map((n) => [n.id, n]))
@@ -147,6 +179,7 @@ const root = byId.get(data.root)
 const links = data.links.map((l) => ({ ...l, a: byId.get(l.source), b: byId.get(l.target) }))
 links.forEach((l) => { l.isRoot = l.a.isRoot || l.b.isRoot })
 nodes.forEach((n) => {
+  n.shares = shares(n)
   n.r = n.fullR = n.isRoot ? 20 : 4 + 2.4 * Math.sqrt(n.papers)
   n.links = links.filter((l) => l.a === n || l.b === n)
 })
@@ -211,11 +244,24 @@ for (const l of [...links].sort((p, q) => q.isRoot - p.isRoot)) {
   l.hit.addEventListener("pointerleave", clearHover)
   l.hit.addEventListener("click", () => select(l))
 }
+// Slices of a circle of radius 1, for somebody with papers from several groups. The
+// largest group is the dot itself, so only the others are drawn, clockwise to the top.
+function slices(n) {
+  const at = (turn) => `${Math.sin(turn * 2 * Math.PI).toFixed(4)} ${(-Math.cos(turn * 2 * Math.PI)).toFixed(4)}`
+  let from = n.shares.length ? n.shares[0].share : 0
+  return n.shares.slice(1).map(({ group, share }) => {
+    const d = `M0 0L${at(from)}A1 1 0 0 1 ${at(from + share)}Z` // never over half a turn
+    from += share
+    return el("path", { d, style: `fill: ${group.color}` })
+  })
+}
 for (const n of [...nodes].reverse()) {
-  const fill = n.isRoot ? "var(--root)" : ERAS.find((era) => era.has(n.first_year)).color
-  n.g = el("g", { class: "node", tabindex: 0, role: "button", "aria-label": n.isRoot ? n.id : `${n.id}, ${plural(n.papers, "paper")} with Dominique` },
+  const known = n.isRoot || n.shares.length
+  n.dot = el("circle", known ? { style: `fill: ${n.isRoot ? "var(--root)" : n.shares[0].group.color}` } : { class: "unknown" })
+  n.pie = el("g", {}, ...slices(n))
+  n.g = el("g", { class: "node", tabindex: 0, role: "button", "aria-label": n.isRoot ? n.id : `${n.id}, ${plural(n.papers, "paper")} with Dominique, ${affiliation(n)}` },
     el("circle", { r: Math.max(12, n.r), style: "fill: transparent; stroke: none" }), // hit area
-    el("circle", { r: n.r, style: `fill: ${fill}` }))
+    n.dot, n.pie)
   n.label = el("text", { class: "label" + (n.isRoot ? " main" : "") }, n.id)
   nodeLayer.append(n.g)
   labelLayer.append(n.label)
@@ -233,7 +279,8 @@ function draw() {
   size = Math.max(0.45, Math.min(1, view.k))
   for (const n of nodes) {
     n.r = n.fullR * size
-    n.g.lastChild.setAttribute("r", n.r.toFixed(1))
+    n.dot.setAttribute("r", n.r.toFixed(1))
+    n.pie.setAttribute("transform", `scale(${(n.r - 1).toFixed(2)})`) // inside the outline
     n.sx = n.x * view.k + view.x
     n.sy = n.y * view.k + view.y
     n.g.setAttribute("transform", `translate(${n.sx.toFixed(1)} ${n.sy.toFixed(1)})`)
@@ -319,7 +366,7 @@ function linkTip(l) {
 function nodeTip(n) {
   if (n.isRoot) return [el("strong", {}, n.id), el("p", {}, `${plural(n.papers, "paper")}, ${plural(nodes.length - 1, "co-author")}`)]
   const peers = n.links.filter((l) => !l.isRoot && shown(l)).length
-  return [el("strong", {}, n.id), el("p", {}, `${plural(n.papers, "paper")} with Dominique, linked to ${plural(peers, "other co-author")}`)]
+  return [el("strong", {}, n.id), el("p", {}, affiliation(n)), el("p", {}, `${plural(n.papers, "paper")} with Dominique, linked to ${plural(peers, "other co-author")}`)]
 }
 
 // ---- side panel ----
@@ -334,7 +381,7 @@ function renderPanel() {
   if (!s) {
     const shared = Object.values(data.papers).filter((p) => p.with_root).length
     panel.replaceChildren(el("h2", {}, `${nodes.length - 1} co-authors, ${shared} papers`),
-      el("p", {}, "Point at a link to see the papers behind it. Click a person or a link to list them all here. Thicker links mean more papers together."))
+      el("p", {}, "Point at a link to see the papers behind it. Click a person or a link to list them all here. Thicker links mean more papers together. The colour is where people worked when they wrote with Dominique; a dot is split when their papers came from more than one place."))
   } else if (!s.links) {
     const papers = papersOf(s), mine = papers.filter((p) => p.with_root), theirs = papers.filter((p) => !p.with_root)
     panel.replaceChildren(el("h2", {}, `${s.a.id} and ${s.b.id}`), el("p", {}, plural(papers.length, "paper") + " together"))
@@ -343,7 +390,7 @@ function renderPanel() {
   } else {
     const peers = s.links.filter((l) => shown(l) && (s.isRoot || !l.isRoot)).sort((p, q) => weight(q) - weight(p))
     const mine = Object.values(data.papers).filter((p) => p.with_root && p.authors.includes(s.id)).sort((p, q) => (q.year || 9999) - (p.year || 9999))
-    panel.replaceChildren(el("h2", {}, s.id), el("p", {}, s.isRoot ? plural(s.papers, "paper") : `${plural(s.papers, "paper")} with Dominique`), paperList(mine))
+    panel.replaceChildren(el("h2", {}, s.id), el("p", {}, s.isRoot ? plural(s.papers, "paper") : `${affiliation(s)}. ${plural(s.papers, "paper")} with Dominique.`), paperList(mine))
     if (peers.length) panel.append(el("h3", {}, s.isRoot ? "Co-authors" : "Other co-authors they have written with"),
       el("ul", {}, ...peers.map((l) => el("li", {}, el("button", { type: "button", onclick: () => select(l) }, other(l, s).id), ` (${weight(l)})`))))
   }
@@ -404,11 +451,14 @@ $("others").addEventListener("change", (e) => {
   renderTable()
 })
 function renderTable() {
-  $("rows").replaceChildren(...nodes.filter((n) => !n.isRoot).map((n) => el("tr", {}, el("td", {}, n.id), el("td", { class: "num" }, String(n.papers)),
+  $("rows").replaceChildren(...nodes.filter((n) => !n.isRoot).map((n) => el("tr", {}, el("td", {}, n.id), el("td", {}, affiliation(n)), el("td", { class: "num" }, String(n.papers)),
     el("td", { class: "num" }, String(n.first_year || "not yet published")), el("td", { class: "num" }, String(n.links.filter((l) => !l.isRoot && shown(l)).length)))))
 }
 $("names").append(...nodes.map((n) => el("option", { value: n.id })))
-$("legend").append(...ERAS.map((era) => el("span", { style: `--c: ${era.color}` }, era.label)))
+const coauthors = nodes.filter((n) => !n.isRoot)
+$("legend").append(...GROUPS.filter((g) => coauthors.some((n) => n.shares.some((s) => s.group === g)))
+  .map((g) => el("span", { style: `--c: ${g.color}` }, g.label)))
+if (coauthors.some((n) => !n.shares.length)) $("legend").append(el("span", { class: "unknown" }, "Unknown"))
 
 layout()
 fit()

@@ -2,7 +2,7 @@
 
 Explore my collaboration network: who I have written papers with, and who among
 them has written with whom. Point at a link to see the papers behind it, or click a
-person to list theirs.
+person to list theirs. The colours show where people worked at the time.
 
 The page is `index.html`, a single file that needs nothing else. Open it in a browser.
 
@@ -10,7 +10,7 @@ The page is `index.html`, a single file that needs nothing else. Open it in a br
 
 ```bash
 python make_coauthors.py             # about 20 seconds
-python make_coauthors.py --bib-only  # skips OpenAlex
+python make_coauthors.py --bib-only  # skips OpenAlex, so nearly no affiliations
 ```
 
 Needs Python and nothing else. Run it again after adding a paper to
@@ -19,7 +19,11 @@ The script reads the copy in a `CV` folder next to this one if there is one, and
 copy on GitHub otherwise.
 
 Read what it prints: co-authors it could not find in OpenAlex, names that may be one
-person spelled two ways, and papers OpenAlex credits to me that are not in the `.bib`.
+person spelled two ways, papers OpenAlex credits to me that are not in the `.bib`, and
+co-authors with no known affiliation.
+
+OpenAlex allows 1,000 requests a day without an account, and a rebuild uses about 100.
+Past that, the script says OpenAlex is not answering and writes nothing.
 
 ## What is in it
 
@@ -34,6 +38,17 @@ Those without me come from [OpenAlex](https://openalex.org), and are used only t
 people already in the network. Co-authors are matched to OpenAlex through the papers we
 share rather than by name, which avoids namesakes. OpenAlex is not used for the main
 list because it counts every CRAN release of an R package as a separate work.
+
+**Colours.** Where each co-author worked when we wrote together, from the affiliations
+OpenAlex reads off our papers. Institutions are grouped by place, because one laboratory
+can appear under six names. Somebody whose papers with me came from places of different
+colours gets a split dot, in proportion to the papers.
+
+A quarter of the co-authors have no affiliation on our papers, preprints above all. They
+get the place that comes up most in their own papers from the same years (two either
+side), and the page says so. That is less certain, as OpenAlex sometimes files a
+namesake's papers with them: correct it in `PLACES`, at the top of `make_coauthors.py`.
+An empty dot means unknown. The colours themselves are in `GROUPS`, in `template.html`.
 
 ## Files
 
@@ -50,7 +65,7 @@ list because it counts every CRAN release of an R package as a separate work.
 
 | Field | Content |
 |-------|---------|
-| `nodes` | `id` (the name), `papers` with me, `first_year` (null if nothing is published yet), `openalex` ids |
+| `nodes` | `id` (the name), `papers` with me, `first_year` (null if nothing is published yet), `openalex` ids, `places` (`city`, `country`, and `papers` with me from there), `places_from` (`shared papers`, `own papers`, `by hand`, or null if unknown) |
 | `links` | `source`, `target`, `weight` (all papers together), `weight_with_root` (those with me), `papers` (ids) |
 | `papers` | by id: `title`, `year`, `status` (if there is no year), `venue`, `url`, `authors`, `with_root`. For papers without me, `authors` lists only the co-authors in the network |
 
