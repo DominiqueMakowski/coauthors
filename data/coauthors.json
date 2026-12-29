@@ -7,6 +7,7 @@
    "papers": 69,
    "first_year": 2015,
    "openalex": [],
+   "h_index": 31,
    "places_from": null,
    "places": []
   },
@@ -17,6 +18,7 @@
    "openalex": [
     "A5050105681"
    ],
+   "h_index": 28,
    "places_from": "shared papers",
    "places": [
     {
@@ -38,6 +40,7 @@
    "openalex": [
     "A5012737033"
    ],
+   "h_index": 60,
    "places_from": "shared papers",
    "places": [
     {
@@ -54,6 +57,7 @@
    "openalex": [
     "A5037774761"
    ],
+   "h_index": 33,
    "places_from": "shared papers",
    "places": [
     {
@@ -70,6 +74,7 @@
    "openalex": [
     "A5000515065"
    ],
+   "h_index": 40,
    "places_from": "shared papers",
    "places": [
     {
@@ -86,6 +91,7 @@
    "openalex": [
     "A5018923424"
    ],
+   "h_index": 23,
    "places_from": "shared papers",
    "places": [
     {
@@ -103,6 +109,7 @@
     "A5061774670",
     "A5135078105"
    ],
+   "h_index": 2,
    "places_from": "shared papers",
    "places": [
     {
@@ -119,6 +126,7 @@
    "openalex": [
     "A5064035250"
    ],
+   "h_index": 31,
    "places_from": "shared papers",
    "places": [
     {
@@ -135,6 +143,7 @@
    "openalex": [
     "A5079926791"
    ],
+   "h_index": 11,
    "places_from": "shared papers",
    "places": [
     {
@@ -156,6 +165,7 @@
    "openalex": [
     "A5008749910"
    ],
+   "h_index": 8,
    "places_from": "shared papers",
    "places": [
     {
@@ -172,6 +182,7 @@
    "openalex": [
     "A5050902528"
    ],
+   "h_index": 28,
    "places_from": "shared papers",
    "places": [
     {
@@ -193,6 +204,7 @@
    "openalex": [
     "A5015450475"
    ],
+   "h_index": 11,
    "places_from": "shared papers",
    "places": [
     {
@@ -209,6 +221,7 @@
    "openalex": [
     "A5032174786"
    ],
+   "h_index": 5,
    "places_from": "shared papers",
    "places": [
     {
@@ -230,6 +243,7 @@
    "openalex": [
     "A5007212385"
    ],
+   "h_index": 27,
    "places_from": "shared papers",
    "places": [
     {
@@ -246,6 +260,7 @@
    "openalex": [
     "A5002450837"
    ],
+   "h_index": 15,
    "places_from": "shared papers",
    "places": [
     {
@@ -262,6 +277,7 @@
    "openalex": [
     "A5005257469"
    ],
+   "h_index": 42,
    "places_from": "shared papers",
    "places": [
     {
@@ -278,6 +294,7 @@
    "openalex": [
     "A5070988819"
    ],
+   "h_index": 15,
    "places_from": "shared papers",
    "places": [
     {
@@ -304,6 +321,7 @@
    "openalex": [
     "A5009823505"
    ],
+   "h_index": 5,
    "places_from": "shared papers",
    "places": [
     {
@@ -320,6 +338,7 @@
    "openalex": [
     "A5061684613"
    ],
+   "h_index": 40,
    "places_from": "shared papers",
    "places": [
     {
@@ -336,6 +355,7 @@
    "openalex": [
     "A5059673990"
    ],
+   "h_index": 27,
    "places_from": "shared papers",
    "places": [
     {
@@ -352,6 +372,7 @@
    "openalex": [
     "A5068168518"
    ],
+   "h_index": 74,
    "places_from": "shared papers",
    "places": [
     {
@@ -368,6 +389,7 @@
    "openalex": [
     "A5019622559"
    ],
+   "h_index": 9,
    "places_from": "shared papers",
    "places": [
     {
@@ -384,6 +406,7 @@
    "openalex": [
     "A5063862663"
    ],
+   "h_index": 16,
    "places_from": "shared papers",
    "places": [
     {
@@ -400,6 +423,7 @@
    "openalex": [
     "A5050814116"
    ],
+   "h_index": 3,
    "places_from": "shared papers",
    "places": [
     {
@@ -416,6 +440,7 @@
    "openalex": [
     "A5085767292"
    ],
+   "h_index": 15,
    "places_from": "shared papers",
    "places": [
     {
@@ -437,6 +462,7 @@
    "openalex": [
     "A5053285278"
    ],
+   "h_index": 3,
    "places_from": "shared papers",
    "places": [
     {
@@ -453,6 +479,7 @@
    "openalex": [
     "A5012687286"
    ],
+   "h_index": 8,
    "places_from": "shared papers",
    "places": [
     {
@@ -469,6 +496,7 @@
    "openalex": [
     "A5007219537"
    ],
+   "h_index": 37,
    "places_from": "shared papers",
    "places": [
     {
@@ -485,6 +513,7 @@
    "openalex": [
     "A5085800756"
    ],
+   "h_index": 20,
    "places_from": "shared papers",
    "places": [
     {
@@ -501,6 +530,7 @@
    "openalex": [
     "A5055105847"
    ],
+   "h_index": 5,
    "places_from": "shared papers",
    "places": [
     {
@@ -517,6 +547,7 @@
    "openalex": [
     "A5069963756"
    ],
+   "h_index": 15,
    "places_from": "own papers",
    "places": [
     {
@@ -533,6 +564,7 @@
    "openalex": [
     "A5030417030"
    ],
+   "h_index": 17,
    "places_from": "shared papers",
    "places": [
     {
@@ -549,6 +581,7 @@
    "openalex": [
     "A5039178009"
    ],
+   "h_index": 12,
    "places_from": "own papers",
    "places": [
     {
@@ -565,6 +598,7 @@
    "openalex": [
     "A5082720536"
    ],
+   "h_index": 7,
    "places_from": "shared papers",
    "places": [
     {
@@ -581,6 +615,7 @@
    "openalex": [
     "A5019759412"
    ],
+   "h_index": 17,
    "places_from": "own papers",
    "places": [
     {
@@ -597,6 +632,7 @@
    "openalex": [
     "A5135415056"
    ],
+   "h_index": 0,
    "places_from": "shared papers",
    "places": [
     {
@@ -613,6 +649,7 @@
    "openalex": [
     "A5053912181"
    ],
+   "h_index": 18,
    "places_from": "shared papers",
    "places": [
     {
@@ -634,6 +671,7 @@
    "openalex": [
     "A5010941232"
    ],
+   "h_index": 2,
    "places_from": "shared papers",
    "places": [
     {
@@ -650,6 +688,7 @@
    "openalex": [
     "A5033555575"
    ],
+   "h_index": 111,
    "places_from": "shared papers",
    "places": [
     {
@@ -666,6 +705,7 @@
    "openalex": [
     "A5007951504"
    ],
+   "h_index": 14,
    "places_from": "own papers",
    "places": [
     {
@@ -682,6 +722,7 @@
    "openalex": [
     "A5037761158"
    ],
+   "h_index": 12,
    "places_from": "own papers",
    "places": [
     {
@@ -698,6 +739,7 @@
    "openalex": [
     "A5020655941"
    ],
+   "h_index": 8,
    "places_from": "shared papers",
    "places": [
     {
@@ -714,6 +756,7 @@
    "openalex": [
     "A5104250600"
    ],
+   "h_index": 5,
    "places_from": "shared papers",
    "places": [
     {
@@ -735,6 +778,7 @@
    "openalex": [
     "A5067146589"
    ],
+   "h_index": 65,
    "places_from": "own papers",
    "places": [
     {
@@ -751,6 +795,7 @@
    "openalex": [
     "A5077552373"
    ],
+   "h_index": 15,
    "places_from": "shared papers",
    "places": [
     {
@@ -767,6 +812,7 @@
    "openalex": [
     "A5068827788"
    ],
+   "h_index": 12,
    "places_from": "own papers",
    "places": [
     {
@@ -783,6 +829,7 @@
    "openalex": [
     "A5091970974"
    ],
+   "h_index": 2,
    "places_from": "shared papers",
    "places": [
     {
@@ -799,6 +846,7 @@
    "openalex": [
     "A5005534334"
    ],
+   "h_index": 14,
    "places_from": "own papers",
    "places": [
     {
@@ -815,6 +863,7 @@
    "openalex": [
     "A5088219107"
    ],
+   "h_index": 20,
    "places_from": "own papers",
    "places": [
     {
@@ -831,6 +880,7 @@
    "openalex": [
     "A5032342932"
    ],
+   "h_index": 18,
    "places_from": "own papers",
    "places": [
     {
@@ -847,6 +897,7 @@
    "openalex": [
     "A5043972700"
    ],
+   "h_index": 40,
    "places_from": "shared papers",
    "places": [
     {
@@ -863,6 +914,7 @@
    "openalex": [
     "A5106701635"
    ],
+   "h_index": 1,
    "places_from": "shared papers",
    "places": [
     {
@@ -879,6 +931,7 @@
    "openalex": [
     "A5044806902"
    ],
+   "h_index": 11,
    "places_from": "shared papers",
    "places": [
     {
@@ -895,6 +948,7 @@
    "openalex": [
     "A5077652604"
    ],
+   "h_index": 8,
    "places_from": "shared papers",
    "places": [
     {
@@ -911,6 +965,7 @@
    "openalex": [
     "A5042317913"
    ],
+   "h_index": 1,
    "places_from": "shared papers",
    "places": [
     {
@@ -927,10 +982,11 @@
    "openalex": [
     "A5004084691"
    ],
-   "places_from": "own papers",
+   "h_index": 1,
+   "places_from": "by hand",
    "places": [
     {
-     "city": "London",
+     "city": "Brighton",
      "country": "GB",
      "papers": null
     }
@@ -943,6 +999,7 @@
    "openalex": [
     "A5082381585"
    ],
+   "h_index": 1,
    "places_from": "shared papers",
    "places": [
     {
@@ -959,6 +1016,7 @@
    "openalex": [
     "A5043642477"
    ],
+   "h_index": 21,
    "places_from": "own papers",
    "places": [
     {
@@ -973,6 +1031,7 @@
    "papers": 1,
    "first_year": 2026,
    "openalex": [],
+   "h_index": null,
    "places_from": "shared papers",
    "places": [
     {
@@ -989,6 +1048,7 @@
    "openalex": [
     "A5002798466"
    ],
+   "h_index": 16,
    "places_from": "own papers",
    "places": [
     {
@@ -1005,6 +1065,7 @@
    "openalex": [
     "A5006227452"
    ],
+   "h_index": 37,
    "places_from": "shared papers",
    "places": [
     {
@@ -1021,6 +1082,7 @@
    "openalex": [
     "A5003386001"
    ],
+   "h_index": 4,
    "places_from": "by hand",
    "places": [
     {
@@ -1037,6 +1099,7 @@
    "openalex": [
     "A5093291984"
    ],
+   "h_index": 5,
    "places_from": "own papers",
    "places": [
     {
@@ -1053,6 +1116,7 @@
    "openalex": [
     "A5011811897"
    ],
+   "h_index": 9,
    "places_from": "shared papers",
    "places": [
     {
@@ -1069,6 +1133,7 @@
    "openalex": [
     "A5039013876"
    ],
+   "h_index": 3,
    "places_from": "shared papers",
    "places": [
     {
@@ -1085,7 +1150,8 @@
    "openalex": [
     "A5088020779"
    ],
-   "places_from": "own papers",
+   "h_index": 6,
+   "places_from": "by hand",
    "places": [
     {
      "city": "London",
@@ -1101,6 +1167,7 @@
    "openalex": [
     "A5043804253"
    ],
+   "h_index": 118,
    "places_from": "own papers",
    "places": [
     {
@@ -1117,6 +1184,7 @@
    "openalex": [
     "A5102876319"
    ],
+   "h_index": 47,
    "places_from": "own papers",
    "places": [
     {
@@ -1133,6 +1201,7 @@
    "openalex": [
     "A5101616947"
    ],
+   "h_index": 9,
    "places_from": "own papers",
    "places": [
     {
@@ -1149,8 +1218,15 @@
    "openalex": [
     "A5036282573"
    ],
-   "places_from": null,
-   "places": []
+   "h_index": null,
+   "places_from": "by hand",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ]
   },
   {
    "id": "Jamie Ward",
@@ -1159,6 +1235,7 @@
    "openalex": [
     "A5071993180"
    ],
+   "h_index": 58,
    "places_from": "shared papers",
    "places": [
     {
@@ -1175,6 +1252,7 @@
    "openalex": [
     "A5080360925"
    ],
+   "h_index": 5,
    "places_from": "shared papers",
    "places": [
     {
@@ -1191,6 +1269,7 @@
    "openalex": [
     "A5081738167"
    ],
+   "h_index": 15,
    "places_from": "shared papers",
    "places": [
     {
@@ -1207,6 +1286,7 @@
    "openalex": [
     "A5062304776"
    ],
+   "h_index": 4,
    "places_from": "shared papers",
    "places": [
     {
@@ -1223,6 +1303,7 @@
    "openalex": [
     "A5025276431"
    ],
+   "h_index": 17,
    "places_from": "shared papers",
    "places": [
     {
@@ -1239,6 +1320,7 @@
    "openalex": [
     "A5042628582"
    ],
+   "h_index": 1,
    "places_from": "shared papers",
    "places": [
     {
@@ -1255,11 +1337,12 @@
    "openalex": [
     "A5148443494"
    ],
-   "places_from": "own papers",
+   "h_index": 0,
+   "places_from": "by hand",
    "places": [
     {
-     "city": "Beirut",
-     "country": "LB",
+     "city": "Paris",
+     "country": "FR",
      "papers": null
     }
    ]
@@ -1271,6 +1354,7 @@
    "openalex": [
     "A5054704603"
    ],
+   "h_index": 8,
    "places_from": "shared papers",
    "places": [
     {
@@ -1287,6 +1371,7 @@
    "openalex": [
     "A5049914689"
    ],
+   "h_index": 46,
    "places_from": "shared papers",
    "places": [
     {
@@ -1303,6 +1388,7 @@
    "openalex": [
     "A5106701636"
    ],
+   "h_index": 1,
    "places_from": "shared papers",
    "places": [
     {
@@ -1319,6 +1405,7 @@
    "openalex": [
     "A5067547893"
    ],
+   "h_index": 39,
    "places_from": "own papers",
    "places": [
     {
@@ -1335,6 +1422,7 @@
    "openalex": [
     "A5089676647"
    ],
+   "h_index": 4,
    "places_from": "shared papers",
    "places": [
     {
@@ -1351,6 +1439,7 @@
    "openalex": [
     "A5041387219"
    ],
+   "h_index": 16,
    "places_from": "shared papers",
    "places": [
     {
@@ -1367,6 +1456,7 @@
    "openalex": [
     "A5000779605"
    ],
+   "h_index": 11,
    "places_from": "shared papers",
    "places": [
     {
@@ -1381,8 +1471,10 @@
    "papers": 1,
    "first_year": null,
    "openalex": [
+    "A5009035757",
     "A5162603542"
    ],
+   "h_index": 21,
    "places_from": "shared papers",
    "places": [
     {
@@ -1399,6 +1491,7 @@
    "openalex": [
     "A5163084609"
    ],
+   "h_index": 0,
    "places_from": "by hand",
    "places": [
     {
@@ -1415,6 +1508,7 @@
    "openalex": [
     "A5032482308"
    ],
+   "h_index": 4,
    "places_from": "shared papers",
    "places": [
     {
@@ -1431,6 +1525,7 @@
    "openalex": [
     "A5040702915"
    ],
+   "h_index": 11,
    "places_from": "shared papers",
    "places": [
     {
@@ -1445,8 +1540,10 @@
    "papers": 1,
    "first_year": null,
    "openalex": [
+    "A5039282412",
     "A5115394418"
    ],
+   "h_index": 4,
    "places_from": "shared papers",
    "places": [
     {
@@ -1461,6 +1558,7 @@
    "papers": 1,
    "first_year": 2026,
    "openalex": [],
+   "h_index": null,
    "places_from": "shared papers",
    "places": [
     {
@@ -1477,6 +1575,7 @@
    "openalex": [
     "A5031947493"
    ],
+   "h_index": null,
    "places_from": "by hand",
    "places": [
     {
@@ -1493,6 +1592,7 @@
    "openalex": [
     "A5005492499"
    ],
+   "h_index": 8,
    "places_from": "shared papers",
    "places": [
     {
@@ -1509,6 +1609,7 @@
    "openalex": [
     "A5056573619"
    ],
+   "h_index": 53,
    "places_from": "shared papers",
    "places": [
     {
@@ -1525,6 +1626,7 @@
    "openalex": [
     "A5064434711"
    ],
+   "h_index": 8,
    "places_from": "shared papers",
    "places": [
     {
@@ -1541,6 +1643,7 @@
    "openalex": [
     "A5019283213"
    ],
+   "h_index": 0,
    "places_from": "shared papers",
    "places": [
     {
@@ -1557,6 +1660,7 @@
    "openalex": [
     "A5050315493"
    ],
+   "h_index": 29,
    "places_from": "shared papers",
    "places": [
     {
@@ -1573,6 +1677,7 @@
    "openalex": [
     "A5091153050"
    ],
+   "h_index": 19,
    "places_from": "own papers",
    "places": [
     {
@@ -1589,6 +1694,7 @@
    "openalex": [
     "A5069373152"
    ],
+   "h_index": 9,
    "places_from": "own papers",
    "places": [
     {
@@ -1605,6 +1711,7 @@
    "openalex": [
     "A5117650747"
    ],
+   "h_index": 2,
    "places_from": "shared papers",
    "places": [
     {
@@ -1621,6 +1728,7 @@
    "openalex": [
     "A5001634166"
    ],
+   "h_index": 5,
    "places_from": "shared papers",
    "places": [
     {
@@ -1637,6 +1745,7 @@
    "openalex": [
     "A5008385014"
    ],
+   "h_index": 105,
    "places_from": "own papers",
    "places": [
     {
@@ -1653,6 +1762,7 @@
    "openalex": [
     "A5119996663"
    ],
+   "h_index": 2,
    "places_from": "shared papers",
    "places": [
     {
@@ -1669,6 +1779,7 @@
    "openalex": [
     "A5032501970"
    ],
+   "h_index": 46,
    "places_from": "own papers",
    "places": [
     {
@@ -1685,6 +1796,7 @@
    "openalex": [
     "A5103386232"
    ],
+   "h_index": 17,
    "places_from": "shared papers",
    "places": [
     {
@@ -1701,6 +1813,7 @@
    "openalex": [
     "A5035068180"
    ],
+   "h_index": 20,
    "places_from": "shared papers",
    "places": [
     {
@@ -1717,6 +1830,7 @@
    "openalex": [
     "A5000874837"
    ],
+   "h_index": 48,
    "places_from": "shared papers",
    "places": [
     {
@@ -1733,6 +1847,7 @@
    "openalex": [
     "A5024313901"
    ],
+   "h_index": 25,
    "places_from": "own papers",
    "places": [
     {
@@ -1749,6 +1864,7 @@
    "openalex": [
     "A5068972900"
    ],
+   "h_index": 20,
    "places_from": "shared papers",
    "places": [
     {
@@ -1765,6 +1881,7 @@
    "openalex": [
     "A5053816804"
    ],
+   "h_index": 5,
    "places_from": "shared papers",
    "places": [
     {
@@ -7364,6 +7481,2331 @@
    "papers": [
     "makowski2021parametric"
    ]
+  }
+ ],
+ "second_circle": [
+  {
+   "id": "Kouloud Abichou",
+   "openalex": [
+    "A5057671813"
+   ],
+   "h_index": 8,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Alexandre Gaston-Bellegarde": [
+     "W2924163369",
+     "W3134307213",
+     "W3216925130"
+    ],
+    "Eric Orriols": [
+     "W2924163369"
+    ],
+    "Julia Ayache": [
+     "W3156382261"
+    ],
+    "Marco Sperduti": [
+     "W2008160036",
+     "W2911438135",
+     "W3134307213",
+     "W3156382261"
+    ],
+    "Pascale Piolino": [
+     "W2008160036",
+     "W2612207417",
+     "W2911438135",
+     "W2924163369",
+     "W3011697096",
+     "W3134307213",
+     "W3156382261",
+     "W3216925130"
+    ],
+    "Serge Nicolas": [
+     "W2924163369",
+     "W3011697096",
+     "W3134307213",
+     "W3216925130"
+    ],
+    "Valentina La Corte": [
+     "W2612207417",
+     "W2911438135",
+     "W2924163369",
+     "W3011697096",
+     "W3134307213",
+     "W3156382261",
+     "W3216925130"
+    ]
+   }
+  },
+  {
+   "id": "Catherine Oppenheim",
+   "openalex": [
+    "A5004410810"
+   ],
+   "h_index": 78,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Eric Orriols": [
+     "W1867182047"
+    ],
+    "Marco Sperduti": [
+     "W2075119580",
+     "W2083483351",
+     "W2039619739",
+     "W2425548898",
+     "W2509231614"
+    ],
+    "Maria Abram": [
+     "W1867182047"
+    ],
+    "Pascale Piolino": [
+     "W2075119580",
+     "W2083483351",
+     "W1867182047",
+     "W2039619739",
+     "W2425548898",
+     "W2509231614"
+    ],
+    "Sylvie Chokron": [
+     "W2121166196"
+    ],
+    "Valentina La Corte": [
+     "W2509231614"
+    ]
+   }
+  },
+  {
+   "id": "Diane Lenormand",
+   "openalex": [
+    "A5038531763"
+   ],
+   "h_index": 3,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Alexandre Gaston-Bellegarde": [
+     "W4403844194",
+     "W7134242934"
+    ],
+    "Baptiste Fauvel": [
+     "W4392200841"
+    ],
+    "Eric Orriols": [
+     "W4403844194",
+     "W7134242934"
+    ],
+    "Marco Sperduti": [
+     "W7215945566"
+    ],
+    "Pascale Piolino": [
+     "W4200311882",
+     "W4392200841",
+     "W4403844194",
+     "W7134242934",
+     "W7215945566"
+    ],
+    "Valentina La Corte": [
+     "W7215945566"
+    ]
+   }
+  },
+  {
+   "id": "Doriane Gras",
+   "openalex": [
+    "A5042367895"
+   ],
+   "h_index": 12,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Eric Orriols": [
+     "W2027493713"
+    ],
+    "Joanna Dos Reis": [
+     "W3118258483"
+    ],
+    "Klara Kovarski": [
+     "W2968277812"
+    ],
+    "Pascale Piolino": [
+     "W2626518148",
+     "W2732400408",
+     "W2065283534",
+     "W1900132448",
+     "W2027493713",
+     "W2784009927",
+     "W3091813767",
+     "W3093349612",
+     "W3096739521"
+    ],
+    "Serge Nicolas": [
+     "W1910760138",
+     "W2626518148",
+     "W2732400408",
+     "W1979151812",
+     "W2065283534",
+     "W2952400439",
+     "W2127823705",
+     "W1964695685"
+    ],
+    "Tiziana Zalla": [
+     "W2556222590",
+     "W2757827777",
+     "W2968277812"
+    ]
+   }
+  },
+  {
+   "id": "Francis Eustache",
+   "openalex": [
+    "A5015645713"
+   ],
+   "h_index": 97,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Caen",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Baptiste Fauvel": [
+     "W2166240799",
+     "W1554632080",
+     "W2067591497",
+     "W2757639342"
+    ],
+    "Eric Orriols": [
+     "W2599888785",
+     "W2606591380",
+     "W2914514583"
+    ],
+    "Maria Abram": [
+     "W2018409946"
+    ],
+    "Pascale Piolino": [
+     "W1977193158",
+     "W2243094048",
+     "W46162311",
+     "W2336686173",
+     "W2418568123",
+     "W2088676565",
+     "W2140965105",
+     "W1995540441",
+     "W2012801024",
+     "W2111327347",
+     "W1999795217",
+     "W2002796453",
+     "W2091680129",
+     "W2103092643",
+     "W2155121341",
+     "W1964643267",
+     "W2007582116",
+     "W2021185680",
+     "W2024259755",
+     "W2044462897",
+     "W2077722909",
+     "W2241334296",
+     "W91425022",
+     "W1501561290",
+     "W17108943",
+     "W1975435074",
+     "W1976000856",
+     "W1992251275",
+     "W2019435785",
+     "W2065127775",
+     "W2090248524",
+     "W2094072581",
+     "W2099028436",
+     "W2528621389",
+     "W3021171544",
+     "W1948417894",
+     "W1969745596",
+     "W1989860495",
+     "W2020587315",
+     "W2106994947",
+     "W327858790",
+     "W1220693597",
+     "W2064140709",
+     "W2086683996",
+     "W2104332735",
+     "W4312533691",
+     "W1936288272",
+     "W1973585439",
+     "W2020544196",
+     "W2050457986",
+     "W2101887423",
+     "W2005607616",
+     "W2012682269",
+     "W2060826206",
+     "W2070236755",
+     "W1998729159",
+     "W2140724579",
+     "W1975215580",
+     "W2018409946",
+     "W2098764932",
+     "W2114790940",
+     "W2599888785",
+     "W2018192901",
+     "W2029296247",
+     "W2061958213",
+     "W2012787244",
+     "W2022519218",
+     "W2125680285",
+     "W2187955440",
+     "W302648031",
+     "W2606591380",
+     "W4391104246",
+     "W2914514583"
+    ],
+    "Prany Wantzen": [
+     "W2589203146",
+     "W3160135782",
+     "W4299054945",
+     "W2960515038",
+     "W3084514252",
+     "W3136510628",
+     "W4293680923",
+     "W4307838331",
+     "W4362603233"
+    ],
+    "Sophie Blanchet": [
+     "W1991428714",
+     "W1987174580"
+    ]
+   }
+  },
+  {
+   "id": "Hugo D. Critchley",
+   "openalex": [
+    "A5021821604"
+   ],
+   "h_index": 117,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Giulia Poerio": [
+     "W7162035429"
+    ],
+    "Jamie Ward": [
+     "W2100985172",
+     "W2078795746",
+     "W2131276582",
+     "W2126356992",
+     "W2043271279",
+     "W1766181174",
+     "W2519581311",
+     "W2729574037",
+     "W2765794770",
+     "W2793557663",
+     "W2896261285",
+     "W2902663784",
+     "W3140703463",
+     "W3157639125",
+     "W3163481627",
+     "W4392789161",
+     "W4405357764",
+     "W4408387096"
+    ],
+    "Julia Simner": [
+     "W2131276582",
+     "W7162035429"
+    ],
+    "Kathryn Greenwood": [
+     "W2598454591",
+     "W2588031085",
+     "W2791517064",
+     "W4409377750",
+     "W4392640577"
+    ],
+    "Louisa J. Rinaldi": [
+     "W7162035429"
+    ],
+    "Theodoros Karapanagiotidis": [
+     "W7112578132",
+     "W7162035429"
+    ]
+   }
+  },
+  {
+   "id": "Jessica Eccles",
+   "openalex": [
+    "A5030524173"
+   ],
+   "h_index": 20,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Giulia Poerio": [
+     "W7162035429"
+    ],
+    "Harm van Marwijk": [
+     "W4366401135"
+    ],
+    "Jamie Ward": [
+     "W2043271279",
+     "W2519581311",
+     "W2896261285",
+     "W4404420462"
+    ],
+    "Julia Simner": [
+     "W4404420462",
+     "W7162035429"
+    ],
+    "Louisa J. Rinaldi": [
+     "W7162035429"
+    ],
+    "Theodoros Karapanagiotidis": [
+     "W7162035429"
+    ]
+   }
+  },
+  {
+   "id": "Antoine Bioy",
+   "openalex": [
+    "A5037423246"
+   ],
+   "h_index": 19,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Baptiste Fauvel": [
+     "W7133214771",
+     "W7204492842"
+    ],
+    "Bruno Roméo": [
+     "W7204492842"
+    ],
+    "Ewen Kervadec": [
+     "W7204492842"
+    ],
+    "Joy Zogheib": [
+     "W7204492842"
+    ],
+    "Pascale Piolino": [
+     "W7204492842"
+    ]
+   }
+  },
+  {
+   "id": "Bruno Dubois",
+   "openalex": [
+    "A5108138196"
+   ],
+   "h_index": 156,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Maria Abram": [
+     "W3193422668"
+    ],
+    "Pascale Piolino": [
+     "W3193422668",
+     "W7238770199"
+    ],
+    "Sylvie Chokron": [
+     "W2121166196"
+    ],
+    "Tiziana Zalla": [
+     "W2006903968",
+     "W2038754830",
+     "W2085035399",
+     "W1988724596",
+     "W1970913660",
+     "W2070226212"
+    ],
+    "Valentina La Corte": [
+     "W2215837664",
+     "W2535110982",
+     "W2752886695",
+     "W2897667513",
+     "W2902143031",
+     "W2954604890",
+     "W2981118203",
+     "W3193422668",
+     "W4392111168",
+     "W4401422188",
+     "W4405445951",
+     "W7238770199",
+     "W7126202850",
+     "W7169538797",
+     "W7242550385"
+    ]
+   }
+  },
+  {
+   "id": "Béatrice Desgranges",
+   "openalex": [
+    "A5069352392"
+   ],
+   "h_index": 88,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Caen",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Baptiste Fauvel": [
+     "W1983058671",
+     "W2166240799",
+     "W1554632080",
+     "W2067591497",
+     "W2757639342"
+    ],
+    "Eric Orriols": [
+     "W2599888785",
+     "W2606591380",
+     "W2914514583"
+    ],
+    "Pascale Piolino": [
+     "W1977193158",
+     "W2243094048",
+     "W46162311",
+     "W2336686173",
+     "W2418568123",
+     "W2140965105",
+     "W1995540441",
+     "W2012801024",
+     "W2111327347",
+     "W1999795217",
+     "W2002796453",
+     "W2091680129",
+     "W2103092643",
+     "W2155121341",
+     "W1964643267",
+     "W2007582116",
+     "W2021185680",
+     "W2024259755",
+     "W2044462897",
+     "W2241334296",
+     "W17108943",
+     "W1976000856",
+     "W1992251275",
+     "W2019435785",
+     "W2065127775",
+     "W2090248524",
+     "W2094072581",
+     "W2099028436",
+     "W2528621389",
+     "W3021171544",
+     "W1969745596",
+     "W1989860495",
+     "W2020587315",
+     "W2106994947",
+     "W327858790",
+     "W1220693597",
+     "W2064140709",
+     "W2086683996",
+     "W2104332735",
+     "W4312533691",
+     "W1936288272",
+     "W1973585439",
+     "W2101887423",
+     "W2005607616",
+     "W2012682269",
+     "W2060826206",
+     "W2070236755",
+     "W1998729159",
+     "W2140724579",
+     "W1975215580",
+     "W2114790940",
+     "W2599888785",
+     "W2018192901",
+     "W2029296247",
+     "W2061958213",
+     "W2012787244",
+     "W2022519218",
+     "W2125680285",
+     "W2187955440",
+     "W2606591380",
+     "W4391104246",
+     "W2914514583"
+    ],
+    "Prany Wantzen": [
+     "W3160135782",
+     "W4299054945"
+    ],
+    "Sophie Blanchet": [
+     "W1987174580"
+    ]
+   }
+  },
+  {
+   "id": "Chris Racey",
+   "openalex": [
+    "A5065009127"
+   ],
+   "h_index": 12,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Giulia Cabbai": [
+     "W4403455512"
+    ],
+    "Jamie Ward": [
+     "W4392789161",
+     "W4403455512",
+     "W4404420462",
+     "W4405357764",
+     "W7223153951"
+    ],
+    "Julia Simner": [
+     "W4403455512",
+     "W4404420462"
+    ],
+    "Sophie Forster": [
+     "W4403455512"
+    ],
+    "Theodoros Karapanagiotidis": [
+     "W7128492034"
+    ]
+   }
+  },
+  {
+   "id": "Chérine Elhssaini",
+   "openalex": [
+    "A5136932770"
+   ],
+   "h_index": 1,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Baptiste Fauvel": [
+     "W7203674465",
+     "W7204492842"
+    ],
+    "Bruno Roméo": [
+     "W7203674465",
+     "W7204492842"
+    ],
+    "Ewen Kervadec": [
+     "W7203674465",
+     "W7204492842"
+    ],
+    "Joy Zogheib": [
+     "W7204492842"
+    ],
+    "Pascale Piolino": [
+     "W7204492842"
+    ]
+   }
+  },
+  {
+   "id": "Gladys Jiamin Heng",
+   "openalex": [
+    "A5047990507"
+   ],
+   "h_index": 4,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Singapore",
+     "country": "SG",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Ana Neves": [
+     "W7170186017"
+    ],
+    "Carly J. Johnco": [
+     "W7170186017"
+    ],
+    "Miriam K. Forbes": [
+     "W7170186017"
+    ],
+    "S. H. Annabel Chen": [
+     "W2017679757",
+     "W2762396878",
+     "W4221099252",
+     "W4399851994",
+     "W4200483907",
+     "W4408081267"
+    ],
+    "Tam Pham": [
+     "W7170186017"
+    ]
+   }
+  },
+  {
+   "id": "Stéphanie Lion",
+   "openalex": [
+    "A5063444130"
+   ],
+   "h_index": 21,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Eric Orriols": [
+     "W1867182047"
+    ],
+    "Marco Sperduti": [
+     "W2075119580",
+     "W2083483351",
+     "W2039619739",
+     "W2425548898",
+     "W2509231614"
+    ],
+    "Maria Abram": [
+     "W1867182047"
+    ],
+    "Pascale Piolino": [
+     "W2075119580",
+     "W2083483351",
+     "W1867182047",
+     "W2039619739",
+     "W2425548898",
+     "W2509231614"
+    ],
+    "Valentina La Corte": [
+     "W2509231614"
+    ]
+   }
+  },
+  {
+   "id": "Amine Benyamina",
+   "openalex": [
+    "A5024836160"
+   ],
+   "h_index": 42,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Baptiste Fauvel": [
+     "W4318567248",
+     "W4381469370",
+     "W4381887933",
+     "W4388812782",
+     "W4387879962",
+     "W4393359395",
+     "W4400334025",
+     "W4407903095",
+     "W4408072192",
+     "W4409811758",
+     "W7125529536",
+     "W7163126953",
+     "W7163753311",
+     "W7203674465",
+     "W7252551265"
+    ],
+    "Bruno Roméo": [
+     "W2790755079",
+     "W2883107930",
+     "W2921580587",
+     "W3010382444",
+     "W3011587007",
+     "W3027835371",
+     "W3033672662",
+     "W3122801194",
+     "W3126267831",
+     "W3134098691",
+     "W3155064992",
+     "W4206507371",
+     "W4213118183",
+     "W4283760237",
+     "W4308995720",
+     "W4319456303",
+     "W4320920492",
+     "W4321482687",
+     "W4366751282",
+     "W4367319914",
+     "W4381469370",
+     "W4388525646",
+     "W4388812782",
+     "W4412677442",
+     "W4393359395",
+     "W4400334025",
+     "W4404043457",
+     "W7213759201",
+     "W4407903095",
+     "W4408072192",
+     "W4409811758",
+     "W4412017354",
+     "W4412597845",
+     "W7125529536",
+     "W7131263285",
+     "W7163126953",
+     "W7163753311",
+     "W7203674465",
+     "W7222826570",
+     "W7252551265"
+    ],
+    "Ewen Kervadec": [
+     "W4388812782",
+     "W4393359395",
+     "W4400334025",
+     "W7213759201",
+     "W4407903095",
+     "W4408072192",
+     "W4409811758",
+     "W7125529536",
+     "W7163126953",
+     "W7163753311",
+     "W7203674465",
+     "W7252551265"
+    ],
+    "Pascale Piolino": [
+     "W4381469370",
+     "W4388812782",
+     "W4393359395",
+     "W4400334025",
+     "W4407903095",
+     "W4408072192",
+     "W4409811758",
+     "W7125529536",
+     "W7163753311"
+    ]
+   }
+  },
+  {
+   "id": "Ammar Amirouche",
+   "openalex": [
+    "A5075628340"
+   ],
+   "h_index": 13,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Baptiste Fauvel": [
+     "W4381469370",
+     "W4381887933",
+     "W4388812782",
+     "W4393359395",
+     "W4400334025",
+     "W4407903095",
+     "W4408072192",
+     "W4409811758",
+     "W7125529536",
+     "W7163126953",
+     "W7163753311",
+     "W7203674465",
+     "W7252551265"
+    ],
+    "Bruno Roméo": [
+     "W3010382444",
+     "W4320920492",
+     "W4367319914",
+     "W4381469370",
+     "W4388525646",
+     "W4388812782",
+     "W4393359395",
+     "W4400334025",
+     "W4407903095",
+     "W4408072192",
+     "W4409811758",
+     "W7125529536",
+     "W7131263285",
+     "W7163126953",
+     "W7163753311",
+     "W7203674465",
+     "W7222826570",
+     "W7252551265"
+    ],
+    "Ewen Kervadec": [
+     "W4388812782",
+     "W4393359395",
+     "W4400334025",
+     "W4407903095",
+     "W4408072192",
+     "W4409811758",
+     "W7125529536",
+     "W7163126953",
+     "W7163753311",
+     "W7203674465",
+     "W7252551265"
+    ],
+    "Pascale Piolino": [
+     "W4381469370",
+     "W4388812782",
+     "W4393359395",
+     "W4400334025",
+     "W4407903095",
+     "W4408072192",
+     "W4409811758",
+     "W7125529536",
+     "W7163753311"
+    ]
+   }
+  },
+  {
+   "id": "Andrea Bosco",
+   "openalex": [
+    "A5060453769"
+   ],
+   "h_index": 33,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Bari",
+     "country": "IT",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Giuseppe Riva": [
+     "W2738786437",
+     "W3003181803"
+    ],
+    "Pascale Piolino": [
+     "W1546187675"
+    ],
+    "Serge Nicolas": [
+     "W1546187675"
+    ],
+    "Silvia Serino": [
+     "W2738786437",
+     "W3003181803"
+    ]
+   }
+  },
+  {
+   "id": "Ariane Cartigny",
+   "openalex": [
+    "A5081440841"
+   ],
+   "h_index": 8,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Florent Caetta": [
+     "W3085680676"
+    ],
+    "Klara Kovarski": [
+     "W3085680676",
+     "W4413772131"
+    ],
+    "Sylvie Chokron": [
+     "W3085680676"
+    ],
+    "Tiziana Zalla": [
+     "W3085680676",
+     "W4320351576"
+    ]
+   }
+  },
+  {
+   "id": "Aurore Bezo",
+   "openalex": [
+    "A5114517324"
+   ],
+   "h_index": 3,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Baptiste Fauvel": [
+     "W4408072192",
+     "W7125529536",
+     "W7163126953",
+     "W7203674465",
+     "W7252551265"
+    ],
+    "Bruno Roméo": [
+     "W4404043457",
+     "W4408072192",
+     "W7125529536",
+     "W7163126953",
+     "W7203674465",
+     "W7252551265"
+    ],
+    "Ewen Kervadec": [
+     "W4408072192",
+     "W7125529536",
+     "W7163126953",
+     "W7203674465",
+     "W7252551265"
+    ],
+    "Pascale Piolino": [
+     "W4408072192",
+     "W7125529536"
+    ]
+   }
+  },
+  {
+   "id": "Brigitte Landeau",
+   "openalex": [
+    "A5038278091"
+   ],
+   "h_index": 61,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Caen",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Anaïs Hamel": [
+     "W4409690390",
+     "W7154722481"
+    ],
+    "Baptiste Fauvel": [
+     "W2067591497"
+    ],
+    "Pascale Piolino": [
+     "W1964643267",
+     "W2007582116",
+     "W2241334296",
+     "W17108943",
+     "W1992251275",
+     "W2065127775",
+     "W2528621389",
+     "W1989860495",
+     "W2106994947",
+     "W1973585439",
+     "W2070236755",
+     "W2012787244"
+    ],
+    "Sophie Blanchet": [
+     "W1991428714"
+    ]
+   }
+  },
+  {
+   "id": "Carla Dance",
+   "openalex": [
+    "A5069883590"
+   ],
+   "h_index": 11,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Giulia Cabbai": [
+     "W4388203003",
+     "W4392185378",
+     "W4403455512"
+    ],
+    "Jamie Ward": [
+     "W3193629781",
+     "W4403455512"
+    ],
+    "Julia Simner": [
+     "W3127010054",
+     "W3193629781",
+     "W4200352128",
+     "W4229078710",
+     "W4385075969",
+     "W4386693951",
+     "W4388203003",
+     "W4392185378",
+     "W4403455512",
+     "W4413191802"
+    ],
+    "Sophie Forster": [
+     "W4388203003",
+     "W4392185378",
+     "W4403455512"
+    ]
+   }
+  },
+  {
+   "id": "Carole Peyrin",
+   "openalex": [
+    "A5032227786"
+   ],
+   "h_index": 34,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Grenoble",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Florent Caetta": [
+     "W2003535068",
+     "W3085680676"
+    ],
+    "Klara Kovarski": [
+     "W3085680676"
+    ],
+    "Sylvie Chokron": [
+     "W2130751949",
+     "W1970006415",
+     "W2131840501",
+     "W1992543941",
+     "W2115778091",
+     "W2618941070",
+     "W2045555029",
+     "W2046813818",
+     "W2191701183",
+     "W1969548688",
+     "W1995125129",
+     "W1997676542",
+     "W2003535068",
+     "W2046155915",
+     "W1499070420",
+     "W2461966313",
+     "W2558203984",
+     "W2981430313",
+     "W4297486981",
+     "W2792148539",
+     "W2793710289",
+     "W3085680676"
+    ],
+    "Tiziana Zalla": [
+     "W3085680676"
+    ]
+   }
+  },
+  {
+   "id": "Chantal Joie-La Marle",
+   "openalex": [
+    "A5007788884"
+   ],
+   "h_index": 7,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Alexandre Gaston-Bellegarde": [
+     "W2969838880",
+     "W3021548691",
+     "W3047201537",
+     "W4407264494"
+    ],
+    "Allan Armougum": [
+     "W2969838880",
+     "W3021548691",
+     "W3047201537",
+     "W4407264494"
+    ],
+    "Eric Orriols": [
+     "W2969838880"
+    ],
+    "Pascale Piolino": [
+     "W2969838880",
+     "W3021548691",
+     "W3047201537",
+     "W4407264494"
+    ]
+   }
+  },
+  {
+   "id": "Charlotte L. Rae",
+   "openalex": [
+    "A5029405731"
+   ],
+   "h_index": 26,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Jamie Ward": [
+     "W2896261285",
+     "W4392789161",
+     "W4404420462"
+    ],
+    "Julia Simner": [
+     "W4404420462"
+    ],
+    "Kathryn Greenwood": [
+     "W2588031085",
+     "W2791517064"
+    ],
+    "Theodoros Karapanagiotidis": [
+     "W7128492034"
+    ]
+   }
+  },
+  {
+   "id": "Clio Berry",
+   "openalex": [
+    "A5035947192"
+   ],
+   "h_index": 23,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Andy P. Field": [
+     "W2241930424",
+     "W2785157748"
+    ],
+    "Elizabeth Ford": [
+     "W4381325724",
+     "W4416094773"
+    ],
+    "Harm van Marwijk": [
+     "W4409599581",
+     "W7161819840"
+    ],
+    "Kathryn Greenwood": [
+     "W2241930424",
+     "W1950340648",
+     "W2785157748",
+     "W2277955389",
+     "W2733472237",
+     "W2734440427",
+     "W2754124457",
+     "W2801390820",
+     "W3014541695",
+     "W3194107902",
+     "W3215038576",
+     "W3215578493",
+     "W3215805789",
+     "W4210361151",
+     "W4311279639"
+    ]
+   }
+  },
+  {
+   "id": "Cristina Botella",
+   "openalex": [
+    "A5058337569"
+   ],
+   "h_index": 85,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Castellon",
+     "country": "ES",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Giuseppe Riva": [
+     "W2003366213",
+     "W2410784348",
+     "W1995474267",
+     "W2072484934",
+     "W1995332658",
+     "W2004802063",
+     "W893973037",
+     "W2341756679",
+     "W2525627827",
+     "W2582084852",
+     "W2972970928",
+     "W2805118124",
+     "W2895671660",
+     "W2896784841",
+     "W3044898792",
+     "W3092337931",
+     "W2953007205",
+     "W2956811774",
+     "W2957464360",
+     "W2988735385",
+     "W3034207811",
+     "W3034560777",
+     "W3175089079",
+     "W4210984666",
+     "W3166734513",
+     "W3173741797",
+     "W3196762366",
+     "W4311825934",
+     "W4404840478"
+    ],
+    "Pablo Romero Sanchiz": [
+     "W2119295496",
+     "W2511053126",
+     "W2593362540"
+    ],
+    "Raquel Nogueira-Arjona": [
+     "W2119295496",
+     "W2511053126",
+     "W2593362540",
+     "W2751422158"
+    ],
+    "Silvia Serino": [
+     "W893973037",
+     "W2957714527",
+     "W3166734513",
+     "W3173741797"
+    ]
+   }
+  },
+  {
+   "id": "Céline Perez",
+   "openalex": [
+    "A5010309072"
+   ],
+   "h_index": 12,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Florent Caetta": [
+     "W2003535068",
+     "W1652221428",
+     "W2942044468",
+     "W3014158697",
+     "W3085680676"
+    ],
+    "Klara Kovarski": [
+     "W3085680676"
+    ],
+    "Sylvie Chokron": [
+     "W1614388682",
+     "W1992543941",
+     "W2115778091",
+     "W2618941070",
+     "W2046813818",
+     "W2003535068",
+     "W2043999196",
+     "W1652221428",
+     "W2093294789",
+     "W1499070420",
+     "W2461966313",
+     "W2981430313",
+     "W4297486981",
+     "W7124421106",
+     "W2792148539",
+     "W2895933541",
+     "W2942044468",
+     "W2999933440",
+     "W3014158697",
+     "W3085680676"
+    ],
+    "Tiziana Zalla": [
+     "W3085680676"
+    ]
+   }
+  },
+  {
+   "id": "Francesca Borghesi",
+   "openalex": [
+    "A5020916790"
+   ],
+   "h_index": 13,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Turin",
+     "country": "IT",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Cosimo Tuena": [
+     "W4361857670",
+     "W7125606106"
+    ],
+    "Giuseppe Riva": [
+     "W4205752708",
+     "W4284899979",
+     "W4288447236",
+     "W4321377629",
+     "W4361857670",
+     "W4378530969",
+     "W7125606106"
+    ],
+    "Marco Viola": [
+     "W7163559337"
+    ],
+    "Silvia Serino": [
+     "W4205752708"
+    ]
+   }
+  },
+  {
+   "id": "Gaën Plancher",
+   "openalex": [
+    "A5009882567"
+   ],
+   "h_index": 20,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Eric Orriols": [
+     "W2023900097"
+    ],
+    "Pascale Piolino": [
+     "W1990054735",
+     "W2049803101",
+     "W2108706460",
+     "W2044533705",
+     "W2093017485",
+     "W2075179624",
+     "W2023900097",
+     "W3101420358",
+     "W2794406258",
+     "W3023621019"
+    ],
+    "Sara Salgues": [
+     "W3084372837",
+     "W3175534166",
+     "W4281629055",
+     "W4391708155",
+     "W4384926960"
+    ],
+    "Serge Nicolas": [
+     "W1990054735",
+     "W2049803101",
+     "W2108706460",
+     "W2044533705",
+     "W2093017485",
+     "W2075179624"
+    ]
+   }
+  },
+  {
+   "id": "Gordon Neale Dutton",
+   "openalex": [
+    "A5052855158"
+   ],
+   "h_index": 57,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Glasgow",
+     "country": "GB",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Florent Caetta": [
+     "W7252486920"
+    ],
+    "Klara Kovarski": [
+     "W3015925807",
+     "W3206581758"
+    ],
+    "Sylvie Chokron": [
+     "W2521436624",
+     "W2944134435",
+     "W3015925807",
+     "W3206581758",
+     "W4312093867",
+     "W4385496684",
+     "W7220389106",
+     "W7252486920"
+    ],
+    "Tiziana Zalla": [
+     "W3015925807"
+    ]
+   }
+  },
+  {
+   "id": "Guillaume Dezecache",
+   "openalex": [
+    "A5016764675"
+   ],
+   "h_index": 29,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Jérôme Dokic": [
+     "W2039003419",
+     "W2094585455"
+    ],
+    "Klara Kovarski": [
+     "W4302307574"
+    ],
+    "Lucie Rose": [
+     "W4302307574"
+    ],
+    "Sylvie Chokron": [
+     "W4302307574"
+    ]
+   }
+  },
+  {
+   "id": "Julie Grèzes",
+   "openalex": [
+    "A5061259049"
+   ],
+   "h_index": 45,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Amélie Jacquot": [
+     "W2226003067",
+     "W2300454061"
+    ],
+    "Jérôme Dokic": [
+     "W2039003419"
+    ],
+    "Jérôme Pelletier": [
+     "W4409455924"
+    ],
+    "Klara Kovarski": [
+     "W4401235520"
+    ]
+   }
+  },
+  {
+   "id": "Lana Strika-Bruneau",
+   "openalex": [
+    "A5010667154"
+   ],
+   "h_index": 8,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Baptiste Fauvel": [
+     "W4223562941",
+     "W3160901898",
+     "W4318567248",
+     "W4381469370",
+     "W4381887933",
+     "W4388812782",
+     "W4387879962",
+     "W4393359395",
+     "W4400334025",
+     "W4407903095",
+     "W4408072192",
+     "W4409811758",
+     "W7125529536",
+     "W7163126953",
+     "W7163753311",
+     "W7203674465",
+     "W7252551265"
+    ],
+    "Bruno Roméo": [
+     "W4223562941",
+     "W4381469370",
+     "W4388812782",
+     "W4393359395",
+     "W4400334025",
+     "W4404043457",
+     "W4407903095",
+     "W4408072192",
+     "W4409811758",
+     "W7125529536",
+     "W7163126953",
+     "W7163753311",
+     "W7203674465",
+     "W7252551265"
+    ],
+    "Ewen Kervadec": [
+     "W4388812782",
+     "W4393359395",
+     "W4400334025",
+     "W4407903095",
+     "W4408072192",
+     "W4409811758",
+     "W7125529536",
+     "W7163126953",
+     "W7163753311",
+     "W7203674465",
+     "W7252551265"
+    ],
+    "Pascale Piolino": [
+     "W4223562941",
+     "W3160901898",
+     "W4381469370",
+     "W4388812782",
+     "W4393359395",
+     "W4400334025",
+     "W4407903095",
+     "W4408072192",
+     "W4409811758",
+     "W7125529536",
+     "W7163753311"
+    ]
+   }
+  },
+  {
+   "id": "Marie‐Odile Krebs",
+   "openalex": [
+    "A5001938153"
+   ],
+   "h_index": 69,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Alexandre Gaston-Bellegarde": [
+     "W4404340181"
+    ],
+    "Eric Orriols": [
+     "W2336166682",
+     "W4412703273"
+    ],
+    "Marco Sperduti": [
+     "W2075119580",
+     "W2083483351",
+     "W2039619739"
+    ],
+    "Pascale Piolino": [
+     "W2088676565",
+     "W2075119580",
+     "W2083483351",
+     "W2039619739",
+     "W2298772632",
+     "W2336166682",
+     "W4404340181",
+     "W4412703273"
+    ]
+   }
+  },
+  {
+   "id": "Marion Leboyer",
+   "openalex": [
+    "A5043863759"
+   ],
+   "h_index": 139,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Klara Kovarski": [
+     "W2968277812"
+    ],
+    "Marco Sperduti": [
+     "W2021110142",
+     "W2297159331"
+    ],
+    "Sylvie Chokron": [
+     "W3180226356"
+    ],
+    "Tiziana Zalla": [
+     "W2070226212",
+     "W2003264071",
+     "W2015320899",
+     "W1971082758",
+     "W2034453108",
+     "W2096983396",
+     "W2106973621",
+     "W2252456668",
+     "W2160021758",
+     "W2021110142",
+     "W2045263131",
+     "W1990555826",
+     "W1994697712",
+     "W2020479066",
+     "W2082896878",
+     "W2139791689",
+     "W2151239618",
+     "W2297159331",
+     "W2344140441",
+     "W2496414836",
+     "W2556222590",
+     "W2561556267",
+     "W2757827777",
+     "W2769656211",
+     "W2968277812",
+     "W3180226356",
+     "W3214650032",
+     "W4320351576"
+    ]
+   }
+  },
+  {
+   "id": "Martial Mermillod",
+   "openalex": [
+    "A5006491133"
+   ],
+   "h_index": 33,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Grenoble",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Florent Caetta": [
+     "W3085680676"
+    ],
+    "Klara Kovarski": [
+     "W3085680676",
+     "W3211217727",
+     "W4220730846",
+     "W4391227814",
+     "W4401268277",
+     "W3165313867"
+    ],
+    "Sylvie Chokron": [
+     "W2131840501",
+     "W3085680676",
+     "W3211217727",
+     "W3165313867"
+    ],
+    "Tiziana Zalla": [
+     "W3085680676"
+    ]
+   }
+  },
+  {
+   "id": "Peter Lush",
+   "openalex": [
+    "A5023020342"
+   ],
+   "h_index": 20,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Giulia Cabbai": [
+     "W4392185378"
+    ],
+    "Jamie Ward": [
+     "W3088646063"
+    ],
+    "Julia Simner": [
+     "W4392185378"
+    ],
+    "Sophie Forster": [
+     "W4392185378"
+    ]
+   }
+  },
+  {
+   "id": "Philippe Fossati",
+   "openalex": [
+    "A5067431617"
+   ],
+   "h_index": 55,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Bruno Roméo": [
+     "W1877280491",
+     "W2317398469",
+     "W2517120835",
+     "W2781174833"
+    ],
+    "Marco Sperduti": [
+     "W2085632971",
+     "W2155794026",
+     "W2016881270"
+    ],
+    "Pascale Piolino": [
+     "W2028332048",
+     "W2087923137",
+     "W2007337561"
+    ],
+    "Tiziana Zalla": [
+     "W104275661"
+    ]
+   }
+  },
+  {
+   "id": "Rebecca Smees",
+   "openalex": [
+    "A5056914913"
+   ],
+   "h_index": 20,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Jamie Ward": [
+     "W4226108907",
+     "W4403989428",
+     "W4414866733"
+    ],
+    "Julia Simner": [
+     "W2755520316",
+     "W2895595078",
+     "W2980881656",
+     "W2964922771",
+     "W2979980115",
+     "W3003960231",
+     "W3007612481",
+     "W3092129060",
+     "W4226108907",
+     "W4283747320",
+     "W4311041632",
+     "W4393309132",
+     "W4395115524",
+     "W4403989428",
+     "W4406230674",
+     "W4414866733"
+    ],
+    "Louisa J. Rinaldi": [
+     "W2964922771",
+     "W2979980115",
+     "W3003960231",
+     "W3007612481",
+     "W3092129060",
+     "W4226108907",
+     "W4283747320",
+     "W4311041632",
+     "W4393309132",
+     "W4395115524",
+     "W4406230674"
+    ],
+    "Romarua Agbude": [
+     "W4414866733"
+    ]
+   }
+  },
+  {
+   "id": "Richard Delorme",
+   "openalex": [
+    "A5020448299"
+   ],
+   "h_index": 74,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Florent Caetta": [
+     "W3085680676"
+    ],
+    "Klara Kovarski": [
+     "W3085680676",
+     "W4413772131"
+    ],
+    "Sylvie Chokron": [
+     "W2566927390",
+     "W3085680676",
+     "W3127752314"
+    ],
+    "Tiziana Zalla": [
+     "W2045263131",
+     "W2151239618",
+     "W2344140441",
+     "W2757827777",
+     "W3085680676",
+     "W3214650032",
+     "W4320351576"
+    ]
+   }
+  },
+  {
+   "id": "Richard Oliver de Visser",
+   "openalex": [
+    "A5011756654"
+   ],
+   "h_index": 60,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Andy P. Field": [
+     "W2241930424",
+     "W2785157748",
+     "W2901106139",
+     "W4403646943"
+    ],
+    "Kathryn Greenwood": [
+     "W2241930424",
+     "W2785157748",
+     "W2901106139",
+     "W4366987017",
+     "W4403646943"
+    ],
+    "Pablo Romero Sanchiz": [
+     "W4415239094"
+    ],
+    "Raquel Nogueira-Arjona": [
+     "W4415239094"
+    ]
+   }
+  },
+  {
+   "id": "Romain Hacquet",
+   "openalex": [
+    "A5049310595"
+   ],
+   "h_index": 3,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Toulouse",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Baptiste Fauvel": [
+     "W7125529536",
+     "W7163753311"
+    ],
+    "Bruno Roméo": [
+     "W7125529536",
+     "W7163753311"
+    ],
+    "Ewen Kervadec": [
+     "W7125529536",
+     "W7163753311"
+    ],
+    "Pascale Piolino": [
+     "W7125529536",
+     "W7163753311"
+    ]
+   }
+  },
+  {
+   "id": "Rosa Baños",
+   "openalex": [
+    "A5036171155"
+   ],
+   "h_index": 79,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Valencia",
+     "country": "ES",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Giuseppe Riva": [
+     "W2003366213",
+     "W2072484934",
+     "W1995332658",
+     "W2004802063",
+     "W893973037",
+     "W2341756679",
+     "W2525627827",
+     "W2582084852",
+     "W2805118124",
+     "W2901127193",
+     "W2983912827",
+     "W3006260688",
+     "W3093900012",
+     "W4404724221"
+    ],
+    "Pablo Romero Sanchiz": [
+     "W2119295496",
+     "W2511053126",
+     "W2593362540"
+    ],
+    "Raquel Nogueira-Arjona": [
+     "W2119295496",
+     "W2511053126",
+     "W2593362540",
+     "W2751422158"
+    ],
+    "Silvia Serino": [
+     "W893973037",
+     "W2901127193",
+     "W2957714527"
+    ]
+   }
+  },
+  {
+   "id": "Samy Chikhi",
+   "openalex": [
+    "A5054200901"
+   ],
+   "h_index": 5,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Alexandre Gaston-Bellegarde": [
+     "W4409147766"
+    ],
+    "Eric Orriols": [
+     "W4409147766"
+    ],
+    "Pascale Piolino": [
+     "W4409147766"
+    ],
+    "Sophie Blanchet": [
+     "W2902801134",
+     "W4220781804",
+     "W4321202279",
+     "W4402825086",
+     "W4409147766"
+    ]
+   }
+  },
+  {
+   "id": "Stephen A. Bremner",
+   "openalex": [
+    "A5025606537"
+   ],
+   "h_index": 45,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Elizabeth Ford": [
+     "W2763319531",
+     "W2795312495",
+     "W2992179715",
+     "W3010140860",
+     "W3010555372",
+     "W7240230143"
+    ],
+    "Harm van Marwijk": [
+     "W3010555372",
+     "W4366401135"
+    ],
+    "Julia Simner": [
+     "W4293860144",
+     "W4320731077",
+     "W4402225631"
+    ],
+    "Kathryn Greenwood": [
+     "W3014541695",
+     "W3194107902",
+     "W3210909066",
+     "W4386776896",
+     "W7201868490"
+    ]
+   }
+  },
+  {
+   "id": "Ursula Debarnot",
+   "openalex": [
+    "A5063889827"
+   ],
+   "h_index": 25,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Geneva",
+     "country": "CH",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Eric Orriols": [
+     "W1867182047"
+    ],
+    "Marco Sperduti": [
+     "W2171883083",
+     "W2008160036"
+    ],
+    "Maria Abram": [
+     "W1867182047"
+    ],
+    "Pascale Piolino": [
+     "W2121134890",
+     "W1867182047",
+     "W2008160036"
+    ]
+   }
+  },
+  {
+   "id": "Valérie Gyselinck",
+   "openalex": [
+    "A5011042420"
+   ],
+   "h_index": 29,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Paris",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Eric Orriols": [
+     "W2027493713",
+     "W3087131448",
+     "W3092963839",
+     "W2042395147",
+     "W3016389123",
+     "W2777088612",
+     "W3109705501",
+     "W1991953585"
+    ],
+    "Léo Dutriaux": [
+     "W2470850348",
+     "W2550371011",
+     "W2808630654",
+     "W2898429325",
+     "W2997905667",
+     "W3148806669",
+     "W4231998151",
+     "W4386960396",
+     "W4391449635"
+    ],
+    "Pascale Piolino": [
+     "W2097430982",
+     "W2093017485",
+     "W1900132448",
+     "W2027493713",
+     "W2075179624",
+     "W2784009927",
+     "W3091813767",
+     "W3093349612",
+     "W3096739521",
+     "W1546187675",
+     "W2042395147",
+     "W2199449347",
+     "W7213646941",
+     "W2794406258",
+     "W3085674199",
+     "W4206048699",
+     "W4403590553"
+    ],
+    "Serge Nicolas": [
+     "W2061485640",
+     "W2097430982",
+     "W2093017485",
+     "W2075179624",
+     "W1546187675",
+     "W2199449347",
+     "W7213646941",
+     "W2898429325",
+     "W2997905667",
+     "W3085674199",
+     "W4206048699",
+     "W4391449635"
+    ]
+   }
+  },
+  {
+   "id": "Vincent Verroust",
+   "openalex": [
+    "A5066173608"
+   ],
+   "h_index": 8,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Amiens",
+     "country": "FR",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Baptiste Fauvel": [
+     "W4381469370",
+     "W4388812782",
+     "W4393359395",
+     "W4400334025",
+     "W4407903095",
+     "W4409811758"
+    ],
+    "Bruno Roméo": [
+     "W4381469370",
+     "W4388812782",
+     "W4393359395",
+     "W4400334025",
+     "W4407903095",
+     "W4409811758"
+    ],
+    "Ewen Kervadec": [
+     "W4388812782",
+     "W4393359395",
+     "W4400334025",
+     "W4407903095",
+     "W4409811758"
+    ],
+    "Pascale Piolino": [
+     "W4381469370",
+     "W4388812782",
+     "W4393359395",
+     "W4400334025",
+     "W4407903095",
+     "W4409811758"
+    ]
+   }
+  },
+  {
+   "id": "Will H. Strawson",
+   "openalex": [
+    "A5088716238"
+   ],
+   "h_index": 8,
+   "places_from": "own papers",
+   "places": [
+    {
+     "city": "Brighton",
+     "country": "GB",
+     "papers": null
+    }
+   ],
+   "with": {
+    "Giulia Poerio": [
+     "W3204927435",
+     "W7161056499"
+    ],
+    "Jamie Ward": [
+     "W4392789161"
+    ],
+    "Sian Panton": [
+     "W7161056499"
+    ],
+    "Theodoros Karapanagiotidis": [
+     "W3035968464",
+     "W4389480662"
+    ]
+   }
   }
  ],
  "papers": {
@@ -14087,6 +16529,3676 @@
     "Jamie Ward",
     "Giulia Poerio",
     "Louisa J. Rinaldi"
+   ],
+   "with_root": false
+  },
+  "W2088676565": {
+   "title": "Impairment of autobiographical memory following bilateral maintenance electroconvulsive therapy",
+   "year": 2002,
+   "venue": "European Neuropsychopharmacology",
+   "url": "https://doi.org/10.1016/s0924-977x(02)80757-x",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2298772632": {
+   "title": "Self-reference recollection effect and its relation to theory of mind: An investigation in healthy controls and schizophrenia",
+   "year": 2016,
+   "venue": "Consciousness and Cognition",
+   "url": "https://doi.org/10.1016/j.concog.2016.03.004",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2121166196": {
+   "title": "Brain networks of spatial awareness: evidence from diffusion tensor imaging tractography",
+   "year": 2007,
+   "venue": "Journal of Neurology, Neurosurgery & Psychiatry",
+   "url": "https://doi.org/10.1136/jnnp.2007.126276",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W2131840501": {
+   "title": "Effect of temporal constraints on hemispheric asymmetries during spatial frequency processing",
+   "year": 2006,
+   "venue": "Brain and Cognition",
+   "url": "https://doi.org/10.1016/j.bandc.2006.05.005",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W4220730846": {
+   "title": "The Predictive Role of Low Spatial Frequencies in Automatic Face Processing: A Visual Mismatch Negativity Investigation",
+   "year": 2022,
+   "venue": "Frontiers in Human Neuroscience",
+   "url": "https://doi.org/10.3389/fnhum.2022.838454",
+   "authors": [
+    "Klara Kovarski"
+   ],
+   "with_root": false
+  },
+  "W4391227814": {
+   "title": "Sex modulation of faces prediction error in the autistic brain",
+   "year": 2024,
+   "venue": "Communications Biology",
+   "url": "https://doi.org/10.1038/s42003-024-05807-4",
+   "authors": [
+    "Klara Kovarski"
+   ],
+   "with_root": false
+  },
+  "W4401268277": {
+   "title": "Reduced spatial frequency differentiation and sex‐related specificities in fearful face detection in autism: Insights from EEG and the predictive brain model",
+   "year": 2024,
+   "venue": "Autism Research",
+   "url": "https://doi.org/10.1002/aur.3209",
+   "authors": [
+    "Klara Kovarski"
+   ],
+   "with_root": false
+  },
+  "W3101420358": {
+   "title": "Virtual Reality for Assessment of Episodic Memory in Normal and Pathological Aging",
+   "year": 2017,
+   "venue": "Oxford University Press eBooks",
+   "url": "https://doi.org/10.1093/oso/9780190234737.003.0015",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2794406258": {
+   "title": "The Integration of Realistic Episodic Memories Relies on Different Working Memory Processes: Evidence from Virtual Navigation",
+   "year": 2018,
+   "venue": "Frontiers in Psychology",
+   "url": "https://doi.org/10.3389/fpsyg.2018.00047",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W3023621019": {
+   "title": "Using More Ecological Paradigms to Investigate Working Memory: Strengths, Limitations and Recommendations",
+   "year": 2020,
+   "venue": "Frontiers in Human Neuroscience",
+   "url": "https://doi.org/10.3389/fnhum.2020.00148",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W3084372837": {
+   "title": "To the self and beyond: Arousal and functional connectivity of the temporo-parietal junction contributes to spontaneous sensations perception",
+   "year": 2020,
+   "venue": "Behavioural Brain Research",
+   "url": "https://doi.org/10.1016/j.bbr.2020.112880",
+   "authors": [
+    "Sara Salgues"
+   ],
+   "with_root": false
+  },
+  "W3175534166": {
+   "title": "Visuospatial working memory abilities and spontaneous sensations perception",
+   "year": 2021,
+   "venue": "Somatosensory & Motor Research",
+   "url": "https://doi.org/10.1080/08990220.2021.1914018",
+   "authors": [
+    "Sara Salgues"
+   ],
+   "with_root": false
+  },
+  "W4281629055": {
+   "title": "Cues to body-related distortions and hallucinations? Spontaneous sensations correlate with EEG oscillatory activity recorded at rest in the somatosensory cortices",
+   "year": 2022,
+   "venue": "Psychiatry Research: Neuroimaging",
+   "url": "https://doi.org/10.1016/j.pscychresns.2022.111506",
+   "authors": [
+    "Sara Salgues"
+   ],
+   "with_root": false
+  },
+  "W4391708155": {
+   "title": "Is it really on your hand? Spontaneous sensations are not peripheral sensations – Evidence from able-bodied individuals and a phantom limb syndrome patient",
+   "year": 2024,
+   "venue": "Brain and Cognition",
+   "url": "https://doi.org/10.1016/j.bandc.2024.106138",
+   "authors": [
+    "Sara Salgues"
+   ],
+   "with_root": false
+  },
+  "W4384926960": {
+   "title": "Attention and body awareness: The role of inhibition and the management of cognitive resources in the perception of spontaneous sensations.",
+   "year": 2025,
+   "venue": "Psychology of Consciousness: Theory, Research, and Practice",
+   "url": "https://doi.org/10.1037/cns0000355",
+   "authors": [
+    "Sara Salgues"
+   ],
+   "with_root": false
+  },
+  "W1614388682": {
+   "title": "From blindsight to sight: Cognitive rehabilitation of visual field defects",
+   "year": 2008,
+   "venue": "Restorative Neurology and Neuroscience",
+   "url": "https://doi.org/10.3233/rnn-2008-00444",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W1992543941": {
+   "title": "Specific impairments in visual processing following lesion side in hemianopic patients",
+   "year": 2009,
+   "venue": "Cortex",
+   "url": "https://doi.org/10.1016/j.cortex.2009.08.013",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W2115778091": {
+   "title": "Plasticité des aires visuelles corticales après une lésion rétrochiasmatique : approche en neuro-imagerie",
+   "year": 2009,
+   "venue": "Revue de neuropsychologie",
+   "url": "https://doi.org/10.1684/nrp.2009.0036",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W2618941070": {
+   "title": "Plasticité des aires visuelles corticales : effets de la latéralisation de la lésion et du type de tâche",
+   "year": 2009,
+   "venue": "HAL",
+   "url": "https://openalex.org/W2618941070",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W2046813818": {
+   "title": "Visual demand and visual field presentation influence natural scene processing",
+   "year": 2010,
+   "venue": "Graefe's Archive for Clinical and Experimental Ophthalmology",
+   "url": "https://doi.org/10.1007/s00417-010-1451-5",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W2043999196": {
+   "title": "Effects of Age and Cardiovascular Disease on Selective Attention",
+   "year": 2013,
+   "venue": "Cardiovascular Psychiatry and Neurology",
+   "url": "https://doi.org/10.1155/2013/185385",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W2093294789": {
+   "title": "Rehabilitation of homonymous hemianopia: insight into blindsight",
+   "year": 2014,
+   "venue": "Frontiers in Integrative Neuroscience",
+   "url": "https://doi.org/10.3389/fnint.2014.00082",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W1499070420": {
+   "title": "Hemisphere-dependent ipsilesional deficits in hemianopia: Sightblindness in the ‘intact’ visual field",
+   "year": 2015,
+   "venue": "Cortex",
+   "url": "https://doi.org/10.1016/j.cortex.2015.05.010",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W2461966313": {
+   "title": "Behavioral Consequences and Cortical Reorganization in Homonymous Hemianopia",
+   "year": 2016,
+   "venue": "Frontiers in Systems Neuroscience",
+   "url": "https://doi.org/10.3389/fnsys.2016.00057",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W2981430313": {
+   "title": "Existe-t-il un trouble de l’attention sélective dans le champ ‘sain’ des patients avec négligence spatiale unilatérale gauche ou hémianopsie latérale homonyme gauche ?",
+   "year": 2017,
+   "venue": "HAL",
+   "url": "https://openalex.org/W2981430313",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W4297486981": {
+   "title": "Visual processing dysfunctions in hemianopia",
+   "year": 2017,
+   "venue": "HAL",
+   "url": "https://openalex.org/W4297486981",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W7124421106": {
+   "title": "Troubles neurocognitifs vasculaires et post-AVC",
+   "year": 2017,
+   "venue": "De Boeck Supérieur eBooks",
+   "url": "https://doi.org/10.3917/dbu.rouss.2017.01.0229",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W2792148539": {
+   "title": "Ipsilesional deficit of selective attention in left homonymous hemianopia and left unilateral spatial neglect",
+   "year": 2018,
+   "venue": "Neuropsychologia",
+   "url": "https://doi.org/10.1016/j.neuropsychologia.2018.03.013",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W2895933541": {
+   "title": "Apport de l’IRM fonctionnelle à l’étude du système visuel et de sa réorganisation à la suite d’une lésion",
+   "year": 2018,
+   "venue": "Elsevier eBooks",
+   "url": "https://doi.org/10.1016/b978-2-294-75446-3.00010-7",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W2999933440": {
+   "title": "Dissociations between perception and awareness in hemianopia",
+   "year": 2020,
+   "venue": "Restorative Neurology and Neuroscience",
+   "url": "https://doi.org/10.3233/rnn-190951",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W4318567248": {
+   "title": "Articulation de la thérapie d’acceptation et d’engagement à la psychothérapie assistée par psychédéliques en addictologie",
+   "year": 2023,
+   "venue": "L'Évolution Psychiatrique",
+   "url": "https://doi.org/10.1016/j.evopsy.2023.01.003",
+   "authors": [
+    "Baptiste Fauvel"
+   ],
+   "with_root": false
+  },
+  "W4381887933": {
+   "title": "Acceptance and Commitment Therapy Approach for Problematic Chemsex Among Men Who Have Sex With Men",
+   "year": 2023,
+   "venue": "Cognitive and Behavioral Practice",
+   "url": "https://doi.org/10.1016/j.cbpra.2023.05.002",
+   "authors": [
+    "Baptiste Fauvel"
+   ],
+   "with_root": false
+  },
+  "W4387879962": {
+   "title": "Case study: Acceptance and commitment therapy plus psychedelics in treating sexual and cannabis addiction.",
+   "year": 2024,
+   "venue": "Practice Innovations",
+   "url": "https://doi.org/10.1037/pri0000227",
+   "authors": [
+    "Baptiste Fauvel"
+   ],
+   "with_root": false
+  },
+  "W4404043457": {
+   "title": "Does the Perception of Risk Associated with Psychedelics Use Differ in Physicians According to Their Belief of Effectiveness?",
+   "year": 2024,
+   "venue": "Journal of Psychoactive Drugs",
+   "url": "https://doi.org/10.1080/02791072.2024.2424263",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W2061485640": {
+   "title": "French Descriptions of Wundt's Laboratory in Leipzig in 1886",
+   "year": 2002,
+   "venue": "Psychological Research",
+   "url": "https://doi.org/10.1007/s00426-002-0087-4",
+   "authors": [
+    "Serge Nicolas"
+   ],
+   "with_root": false
+  },
+  "W1900132448": {
+   "title": "Effect of aging on real route memorization: the role of working memory and episodic memory",
+   "year": 2012,
+   "venue": "Gériatrie et Psychologie Neuropsychiatrie du Viellissement",
+   "url": "https://doi.org/10.1684/pnv.2012.0370",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2784009927": {
+   "title": "Effect of aging on spatial representation",
+   "year": 2012,
+   "venue": "HAL",
+   "url": "https://openalex.org/W2784009927",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W3087131448": {
+   "title": "Learning to indicate directions: Cognitive and linguistic factors in children’s spatial representations of virtual itineraries",
+   "year": 2012,
+   "venue": "HAL",
+   "url": "https://openalex.org/W3087131448",
+   "authors": [
+    "Eric Orriols"
+   ],
+   "with_root": false
+  },
+  "W3091813767": {
+   "title": "Visual and verbal information in spatial models: modes of intake and types of output",
+   "year": 2012,
+   "venue": "HAL",
+   "url": "https://openalex.org/W3091813767",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W3092963839": {
+   "title": "Which direction to take? Cognitive and linguistic factors in children’s spatial representations of virtual itineraries",
+   "year": 2012,
+   "venue": "HAL",
+   "url": "https://openalex.org/W3092963839",
+   "authors": [
+    "Eric Orriols"
+   ],
+   "with_root": false
+  },
+  "W3093349612": {
+   "title": "The effect of aging on route memorization.",
+   "year": 2012,
+   "venue": "HAL",
+   "url": "https://openalex.org/W3093349612",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W3096739521": {
+   "title": "Influence des différences individuelles sur l'utilisation des composantes verbales et spatiales de la mémoire de travail lors de l'encodage d'itinéraires virtuels",
+   "year": 2012,
+   "venue": "HAL",
+   "url": "https://openalex.org/W3096739521",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W3016389123": {
+   "title": "Les enfants utilisent-ils les repères dans les itinéraires virtuels ?",
+   "year": 2013,
+   "venue": "HAL",
+   "url": "https://openalex.org/W3016389123",
+   "authors": [
+    "Eric Orriols"
+   ],
+   "with_root": false
+  },
+  "W2777088612": {
+   "title": "Le rôle de la mémoire de travail verbale et visuo-spatiale dans la représentation d’itinéraires virtuels chez l’enfant",
+   "year": 2014,
+   "venue": "HAL",
+   "url": "https://openalex.org/W2777088612",
+   "authors": [
+    "Eric Orriols"
+   ],
+   "with_root": false
+  },
+  "W3109705501": {
+   "title": "Children’s spatial representation of virtual itineraries: The role of working memory",
+   "year": 2014,
+   "venue": "HAL",
+   "url": "https://openalex.org/W3109705501",
+   "authors": [
+    "Eric Orriols"
+   ],
+   "with_root": false
+  },
+  "W1991953585": {
+   "title": "Landmark and route knowledge in children’s spatial representation of a virtual environment",
+   "year": 2015,
+   "venue": "Frontiers in Psychology",
+   "url": "https://doi.org/10.3389/fpsyg.2014.01522",
+   "authors": [
+    "Eric Orriols"
+   ],
+   "with_root": false
+  },
+  "W2470850348": {
+   "title": "Learning Is Better with the Hands Free: The Role of Posture in the Memory of Manipulable Objects",
+   "year": 2016,
+   "venue": "PLoS ONE",
+   "url": "https://doi.org/10.1371/journal.pone.0159108",
+   "authors": [
+    "Léo Dutriaux"
+   ],
+   "with_root": false
+  },
+  "W2550371011": {
+   "title": "Cognition incarnée : un point de vue sur les représentations spatiales",
+   "year": 2016,
+   "venue": "L’Année psychologique",
+   "url": "https://doi.org/10.3917/anpsy.163.0419",
+   "authors": [
+    "Léo Dutriaux"
+   ],
+   "with_root": false
+  },
+  "W2808630654": {
+   "title": "How to change your memory of an object with a posture and a verb",
+   "year": 2018,
+   "venue": "Quarterly Journal of Experimental Psychology",
+   "url": "https://doi.org/10.1177/1747021818785096",
+   "authors": [
+    "Léo Dutriaux"
+   ],
+   "with_root": false
+  },
+  "W3148806669": {
+   "title": "Crossing hands behind your back reduces recall of manual action sentences and alters brain dynamics",
+   "year": 2021,
+   "venue": "Cortex",
+   "url": "https://doi.org/10.1016/j.cortex.2021.03.016",
+   "authors": [
+    "Léo Dutriaux"
+   ],
+   "with_root": false
+  },
+  "W4231998151": {
+   "title": "The Postural Effect on the Memory of Manipulable Objects: Interference or Facilitation?",
+   "year": 2021,
+   "venue": "Experimental Psychology (formerly Zeitschrift für Experimentelle Psychologie)",
+   "url": "https://doi.org/10.1027/1618-3169/a000537",
+   "authors": [
+    "Léo Dutriaux"
+   ],
+   "with_root": false
+  },
+  "W4386960396": {
+   "title": "Les métamorphoses d’Euclide : une brève histoire des représentations de l’espace en mémoire",
+   "year": 2021,
+   "venue": "Intellectica. Revue de l'Association pour la Recherche Cognitive",
+   "url": "https://doi.org/10.3406/intel.2021.1987",
+   "authors": [
+    "Léo Dutriaux"
+   ],
+   "with_root": false
+  },
+  "W4403590553": {
+   "title": "Mental imagery and memory: Contributions from the embodied cognition paradigm",
+   "year": 2024,
+   "venue": "Bulletin de psychologie",
+   "url": "https://doi.org/10.3917/bupsy.586.0079",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W4366987017": {
+   "title": "Applying the cultural adaption framework to the Early Youth Engagement (EYE ‐2) approach to early intervention in psychosis",
+   "year": 2023,
+   "venue": "British Journal of Clinical Psychology",
+   "url": "https://doi.org/10.1111/bjc.12423",
+   "authors": [
+    "Kathryn Greenwood"
+   ],
+   "with_root": false
+  },
+  "W1977193158": {
+   "title": "Extensive Temporally Graded Retrograde Amnesia for Personal-episodic Facts in Transient Global Amnesia",
+   "year": 2000,
+   "venue": "Neurocase",
+   "url": "https://doi.org/10.1080/13554790008402771",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W1991428714": {
+   "title": "Cognitive processes involved in delayed non-matching-to-sample performance in Parkinson's disease",
+   "year": 2000,
+   "venue": "European Journal of Neurology",
+   "url": "https://doi.org/10.1046/j.1468-1331.2000.t01-1-00107.x",
+   "authors": [
+    "Sophie Blanchet"
+   ],
+   "with_root": false
+  },
+  "W2243094048": {
+   "title": "The assessment of episodic memory: theory and practice",
+   "year": 2000,
+   "venue": "PubMed",
+   "url": "https://openalex.org/W2243094048",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W46162311": {
+   "title": "The assessment of long-term memory and semantic knowledge",
+   "year": 2000,
+   "venue": "PubMed",
+   "url": "https://openalex.org/W46162311",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W1987174580": {
+   "title": "New questions on the hemispheric encoding/retrieval asymmetry (HERA) model assessed by divided visual-field tachistoscopy in normal subjects",
+   "year": 2001,
+   "venue": "Neuropsychologia",
+   "url": "https://doi.org/10.1016/s0028-3932(00)00119-6",
+   "authors": [
+    "Sophie Blanchet"
+   ],
+   "with_root": false
+  },
+  "W2336686173": {
+   "title": "Neuroanatomie fonctionnelle de la mémoire autobiographique",
+   "year": 2001,
+   "venue": "Journal de la Société de Biologie",
+   "url": "https://doi.org/10.1051/jbio/2001195040343",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2418568123": {
+   "title": "Contribution of positron emission tomography to functional neuroimaging in Alzheimer's disease",
+   "year": 2001,
+   "venue": "PubMed",
+   "url": "https://openalex.org/W2418568123",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2140965105": {
+   "title": "Episodic and semantic remote autobiographical memory in ageing",
+   "year": 2002,
+   "venue": "Memory",
+   "url": "https://doi.org/10.1080/09658210143000353",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W1995540441": {
+   "title": "The Hyperpriming Phenomenon in Normal Aging: A Consequence of Cognitive Slowing?",
+   "year": 2003,
+   "venue": "Neuropsychology",
+   "url": "https://doi.org/10.1037/0894-4105.17.4.594",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2012801024": {
+   "title": "Autobiographical memory and autonoetic consciousness: triple dissociation in neurodegenerative diseases",
+   "year": 2003,
+   "venue": "Brain",
+   "url": "https://doi.org/10.1093/brain/awg222",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2111327347": {
+   "title": "Autobiographical Memory and Autoneotic Consciousness in a case of Semantic Dementia",
+   "year": 2003,
+   "venue": "Cognitive Neuropsychology",
+   "url": "https://doi.org/10.1080/02643290242000899",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W1999795217": {
+   "title": "Mémoire autobiographique et identité chez les traumatisés crâniens",
+   "year": 2004,
+   "venue": "Revue Neurologique",
+   "url": "https://doi.org/10.1016/s0035-3787(04)70962-5",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2002796453": {
+   "title": "Amnésie autobiographique dans les démences fronto-temporales",
+   "year": 2004,
+   "venue": "Revue Neurologique",
+   "url": "https://doi.org/10.1016/s0035-3787(04)70954-6",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2091680129": {
+   "title": "Re-experiencing old memories via hippocampus: a PET study of autobiographical memory",
+   "year": 2004,
+   "venue": "NeuroImage",
+   "url": "https://doi.org/10.1016/j.neuroimage.2004.02.025",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2103092643": {
+   "title": "'In the course of time': a PET study of the cerebral substrates of autobiographical amnesia in Alzheimer's disease",
+   "year": 2004,
+   "venue": "Brain",
+   "url": "https://doi.org/10.1093/brain/awh166",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2155121341": {
+   "title": "The dynamic time course of memory recovery in transient global amnesia",
+   "year": 2004,
+   "venue": "Journal of Neurology, Neurosurgery & Psychiatry",
+   "url": "https://doi.org/10.1136/jnnp.2003.024968",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W1964643267": {
+   "title": "Le rôle permanent de l’hippocampe dans les souvenirs autobiographiques épisodiques : étude en IRMf chez des sujets âgés sains évoquant cinq périodes d’encodage",
+   "year": 2005,
+   "venue": "Revue Neurologique",
+   "url": "https://doi.org/10.1016/s0035-3787(05)85297-x",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2007582116": {
+   "title": "Mémoire autobiographique et hypométabolisme cérébral dans la variante frontale de la démence fronto-temporale",
+   "year": 2005,
+   "venue": "Revue Neurologique",
+   "url": "https://doi.org/10.1016/s0035-3787(05)85337-8",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2021185680": {
+   "title": "Mémoire et imagerie fonctionnelle dans la maladie d’Alzheimer et la variante frontale de la démence fronto-temporale (vf-DFT)",
+   "year": 2005,
+   "venue": "NPG. Neurologie, psychiatrie, gériatrie/NPG",
+   "url": "https://doi.org/10.1016/s1627-4830(05)82561-9",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2024259755": {
+   "title": "Right ventral frontal hypometabolism and abnormal sense of self in a case of disproportionate retrograde amnesia",
+   "year": 2005,
+   "venue": "Cognitive Neuropsychology",
+   "url": "https://doi.org/10.1080/02643290442000428",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2044462897": {
+   "title": "Substrats cérébraux des troubles de la conscience autonoétique dans la maladie d’alzheimer (MA)",
+   "year": 2005,
+   "venue": "Revue Neurologique",
+   "url": "https://doi.org/10.1016/s0035-3787(05)85339-1",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2077722909": {
+   "title": "Conscious recollection in autobiographical memory: An investigation in schizophrenia",
+   "year": 2005,
+   "venue": "Consciousness and Cognition",
+   "url": "https://doi.org/10.1016/j.concog.2005.01.005",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2241334296": {
+   "title": "The permanent role of the hippocampus in the retrieval of episodic autobiographical memories: fMRI study in a group of healthy aged subjects over 5 time-periods.",
+   "year": 2005,
+   "venue": "UCL Discovery (University College London)",
+   "url": "https://openalex.org/W2241334296",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W91425022": {
+   "title": "Abnormal subjective sense of self in patients with schizophrenia",
+   "year": 2005,
+   "venue": null,
+   "url": "https://openalex.org/W91425022",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W1501561290": {
+   "title": "Paolo Bartolomeo, Caroline Decaix, Eric Siéroff. The phenomenology of endogenous orienting",
+   "year": 2006,
+   "venue": null,
+   "url": "https://openalex.org/W1501561290",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W17108943": {
+   "title": "Mental time travel into the past and the future: a fMRI study in healthy adults.",
+   "year": 2006,
+   "venue": "UCL Discovery (University College London)",
+   "url": "https://openalex.org/W17108943",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W1975435074": {
+   "title": "Do school-age children remember or know the personal past?",
+   "year": 2006,
+   "venue": "Consciousness and Cognition",
+   "url": "https://doi.org/10.1016/j.concog.2005.09.010",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W1976000856": {
+   "title": "Retrieval mechanisms for autobiographical memories: Insights from the frontal variant of frontotemporal dementia",
+   "year": 2006,
+   "venue": "Neuropsychologia",
+   "url": "https://doi.org/10.1016/j.neuropsychologia.2006.04.031",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W1992251275": {
+   "title": "Autonoetic consciousness in Alzheimer's disease: Neuropsychological and PET findings using an episodic learning and recognition task",
+   "year": 2006,
+   "venue": "Neurobiology of Aging",
+   "url": "https://doi.org/10.1016/j.neurobiolaging.2006.06.005",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2019435785": {
+   "title": "S4–02–04: From neuropsychology to neuroimaging in neurodegenerative diseases",
+   "year": 2006,
+   "venue": "Alzheimer's & Dementia",
+   "url": "https://doi.org/10.1016/j.jalz.2006.05.273",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2065127775": {
+   "title": "Anatomical and functional alterations in semantic dementia: A voxel-based MRI and PET study",
+   "year": 2006,
+   "venue": "Neurobiology of Aging",
+   "url": "https://doi.org/10.1016/j.neurobiolaging.2006.08.006",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2090248524": {
+   "title": "Autobiographical memory, autonoetic consciousness, and self-perspective in aging.",
+   "year": 2006,
+   "venue": "Psychology and Aging",
+   "url": "https://doi.org/10.1037/0882-7974.21.3.510",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2094072581": {
+   "title": "La maladie d’Alzheimer et la mémoire humaine",
+   "year": 2006,
+   "venue": "Revue Neurologique",
+   "url": "https://doi.org/10.1016/s0035-3787(06)75102-5",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2099028436": {
+   "title": "Long-term memory following transient global amnesia: an investigation of episodic and semantic memory",
+   "year": 2006,
+   "venue": "Acta Neurologica Scandinavica",
+   "url": "https://doi.org/10.1111/j.1600-0404.2006.00625.x",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2528621389": {
+   "title": "Permanent involvement of the hippocampus in the recollection of autobiographical memories according to five retention intervals covering the entire lifetime of older subjects: an fMRI study.",
+   "year": 2006,
+   "venue": "UCL Discovery (University College London)",
+   "url": "https://openalex.org/W2528621389",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W3021171544": {
+   "title": "P2–341: Semantic dementia (SD): Autobiographical memory deficits and related cerebral changes",
+   "year": 2006,
+   "venue": "Alzheimer's & Dementia",
+   "url": "https://doi.org/10.1016/j.jalz.2006.05.1181",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W1948417894": {
+   "title": "Multidimensional Self, autobiographical memory and aging",
+   "year": 2007,
+   "venue": "PubMed",
+   "url": "https://openalex.org/W1948417894",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W1969745596": {
+   "title": "Autobiographical Memory, the Sense of Recollection and Executive Functions After Severe Traumatic Brain Injury",
+   "year": 2007,
+   "venue": "Cortex",
+   "url": "https://doi.org/10.1016/s0010-9452(08)70474-x",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W1989860495": {
+   "title": "In search of autobiographical memories: A PET study in the frontal variant of frontotemporal dementia",
+   "year": 2007,
+   "venue": "Neuropsychologia",
+   "url": "https://doi.org/10.1016/j.neuropsychologia.2007.04.013",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2020587315": {
+   "title": "The semantic and episodic subcomponents of famous person knowledge: Dissociation in healthy subjects.",
+   "year": 2007,
+   "venue": "Neuropsychology",
+   "url": "https://doi.org/10.1037/0894-4105.21.1.122",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2106994947": {
+   "title": "Hippocampal Activation for Autobiographical Memories over the Entire Lifetime in Healthy Aged Subjects: An fMRI Study",
+   "year": 2007,
+   "venue": "Cerebral Cortex",
+   "url": "https://doi.org/10.1093/cercor/bhl153",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W327858790": {
+   "title": "Correspondence",
+   "year": 2007,
+   "venue": "Psychological Medicine",
+   "url": "https://doi.org/10.1017/s0033291707001213",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W1220693597": {
+   "title": "Human memory and Alzheimer’disease",
+   "year": 2008,
+   "venue": null,
+   "url": "https://openalex.org/W1220693597",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2064140709": {
+   "title": "Reliving lifelong episodic autobiographical memories via the hippocampus: A correlative resting PET study in healthy middle‐aged subjects",
+   "year": 2008,
+   "venue": "Hippocampus",
+   "url": "https://doi.org/10.1002/hipo.20406",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2086683996": {
+   "title": "Patterns of autobiographical memory impairment according to disease severity in semantic dementia",
+   "year": 2008,
+   "venue": "Cortex",
+   "url": "https://doi.org/10.1016/j.cortex.2007.11.006",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2104332735": {
+   "title": "Psychopathological factors, memory disorders and transient global amnesia",
+   "year": 2008,
+   "venue": "The British Journal of Psychiatry",
+   "url": "https://doi.org/10.1192/bjp.bp.107.045716",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W4312533691": {
+   "title": "Traité de neuropsychologie clinique",
+   "year": 2008,
+   "venue": "Neurosciences & cognition. Série LMD",
+   "url": "https://doi.org/10.3917/dbu.eusta.2008.01.0307",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W1936288272": {
+   "title": "Looking at the self under the microscope of cognitive neurosciences: from self-consciousness to consciousness of others",
+   "year": 2009,
+   "venue": "PubMed",
+   "url": "https://doi.org/10.1684/pnv.2009.0163",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W1973585439": {
+   "title": "Patterns of hippocampal–neocortical interactions in the retrieval of episodic autobiographical memories across the entire life‐span of aged adults",
+   "year": 2009,
+   "venue": "Hippocampus",
+   "url": "https://doi.org/10.1002/hipo.20601",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2020544196": {
+   "title": "Development of autonoetic autobiographical memory in school-age children: Genuine age effect or development of basic cognitive abilities?",
+   "year": 2009,
+   "venue": "Consciousness and Cognition",
+   "url": "https://doi.org/10.1016/j.concog.2009.07.008",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2050457986": {
+   "title": "De la mémoire épisodique à la mémoire autobiographique : approche développementale",
+   "year": 2009,
+   "venue": "L’Année psychologique",
+   "url": "https://doi.org/10.3917/anpsy.092.0197",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2101887423": {
+   "title": "Episodic autobiographical memories over the course of time: Cognitive, neuropsychological and neuroimaging findings",
+   "year": 2009,
+   "venue": "Neuropsychologia",
+   "url": "https://doi.org/10.1016/j.neuropsychologia.2009.01.020",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2005607616": {
+   "title": "Physiopathologie de la mémoire autobiographique dans le vieillissement : distinction épisodique/sémantique, données cliniques et études en neuroimagerie",
+   "year": 2010,
+   "venue": "Biologie Aujourd'hui",
+   "url": "https://doi.org/10.1051/jbio/2010011",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2012682269": {
+   "title": "Age effects on different components of theory of mind",
+   "year": 2010,
+   "venue": "Consciousness and Cognition",
+   "url": "https://doi.org/10.1016/j.concog.2010.10.025",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2060826206": {
+   "title": "Influence of patients’ emotional state on the recovery processes after a transient global amnesia",
+   "year": 2010,
+   "venue": "Cortex",
+   "url": "https://doi.org/10.1016/j.cortex.2010.10.003",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2070236755": {
+   "title": "Mental time travel into the past and the future in healthy aged adults: An fMRI study",
+   "year": 2010,
+   "venue": "Brain and Cognition",
+   "url": "https://doi.org/10.1016/j.bandc.2010.10.009",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W1998729159": {
+   "title": "What happens to personal identity when semantic knowledge degrades? A study of the self and autobiographical memory in semantic dementia",
+   "year": 2011,
+   "venue": "Neuropsychologia",
+   "url": "https://doi.org/10.1016/j.neuropsychologia.2011.11.019",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2140724579": {
+   "title": "La théorie de l'esprit : aspects conceptuels, évaluation et effets de l'âge",
+   "year": 2011,
+   "venue": "Revue de neuropsychologie",
+   "url": "https://doi.org/10.1684/nrp.2011.0168",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W1975215580": {
+   "title": "Factors affecting medial temporal lobe engagement for past and future episodic events: An ALE meta-analysis of neuroimaging studies",
+   "year": 2012,
+   "venue": "Brain and Cognition",
+   "url": "https://doi.org/10.1016/j.bandc.2012.05.004",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2098764932": {
+   "title": "How Do the Different Components of Episodic Memory Develop? Role of Executive Functions and Short-Term Feature-Binding Abilities",
+   "year": 2012,
+   "venue": "Child Development",
+   "url": "https://doi.org/10.1111/j.1467-8624.2012.01736.x",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2114790940": {
+   "title": "Theory of mind impairments in patients with semantic dementia",
+   "year": 2012,
+   "venue": "Brain",
+   "url": "https://doi.org/10.1093/brain/awr309",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2018192901": {
+   "title": "Growing Up with Asperger’s Syndrome: Developmental Trajectory of Autobiographical Memory",
+   "year": 2013,
+   "venue": "Frontiers in Psychology",
+   "url": "https://doi.org/10.3389/fpsyg.2012.00605",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2029296247": {
+   "title": "Retrieval of Recent Autobiographical Memories is Associated with Slow-Wave Sleep in Early AD",
+   "year": 2013,
+   "venue": "Frontiers in Behavioral Neuroscience",
+   "url": "https://doi.org/10.3389/fnbeh.2013.00114",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2061958213": {
+   "title": "Autobiographical memory in semantic dementia: New insights from two patients using fMRI",
+   "year": 2013,
+   "venue": "Neuropsychologia",
+   "url": "https://doi.org/10.1016/j.neuropsychologia.2013.08.007",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2166240799": {
+   "title": "Neural implementation of musical expertise and cognitive transfers: could they be promising in the framework of normal cognitive aging?",
+   "year": 2013,
+   "venue": "Frontiers in Human Neuroscience",
+   "url": "https://doi.org/10.3389/fnhum.2013.00693",
+   "authors": [
+    "Baptiste Fauvel"
+   ],
+   "with_root": false
+  },
+  "W1554632080": {
+   "title": "Musical practice and cognitive aging: two cross-sectional studies point to phonemic fluency as a potential candidate for a use-dependent adaptation",
+   "year": 2014,
+   "venue": "Frontiers in Aging Neuroscience",
+   "url": "https://doi.org/10.3389/fnagi.2014.00227",
+   "authors": [
+    "Baptiste Fauvel"
+   ],
+   "with_root": false
+  },
+  "W2012787244": {
+   "title": "Brain Activity and Functional Coupling Changes Associated with Self-Reference Effect during Both Encoding and Retrieval",
+   "year": 2014,
+   "venue": "PLoS ONE",
+   "url": "https://doi.org/10.1371/journal.pone.0090488",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2022519218": {
+   "title": "Episodic Future Thinking in Semantic Dementia: A Cognitive and fMRI Study",
+   "year": 2014,
+   "venue": "PLoS ONE",
+   "url": "https://doi.org/10.1371/journal.pone.0111046",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2067591497": {
+   "title": "Morphological brain plasticity induced by musical expertise is accompanied by modulation of functional connectivity at rest",
+   "year": 2014,
+   "venue": "NeuroImage",
+   "url": "https://doi.org/10.1016/j.neuroimage.2013.12.065",
+   "authors": [
+    "Baptiste Fauvel"
+   ],
+   "with_root": false
+  },
+  "W2125680285": {
+   "title": "Self-reference effect on memory in healthy aging, mild cognitive impairment and Alzheimer's disease: Influence of identity valence",
+   "year": 2015,
+   "venue": "Cortex",
+   "url": "https://doi.org/10.1016/j.cortex.2015.10.017",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2187955440": {
+   "title": "Preservation of Person-Specific Semantic Knowledge in Semantic Dementia: Does Direct Personal Experience Have a Specific Role?",
+   "year": 2015,
+   "venue": "Frontiers in Human Neuroscience",
+   "url": "https://doi.org/10.3389/fnhum.2015.00625",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W302648031": {
+   "title": "Emotional specificities of autobiographical memory after breast cancer diagnosis",
+   "year": 2015,
+   "venue": "Consciousness and Cognition",
+   "url": "https://doi.org/10.1016/j.concog.2015.04.016",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2589203146": {
+   "title": "La mémoire autobiographique dans l’autisme : de l’enfant à l’âge adulte",
+   "year": 2016,
+   "venue": "Revue de neuropsychologie",
+   "url": "https://doi.org/10.1684/nrp.2016.0398",
+   "authors": [
+    "Prany Wantzen"
+   ],
+   "with_root": false
+  },
+  "W2757639342": {
+   "title": "Musical Expertise Increases Top–Down Modulation Over Hippocampal Activation during Familiarity Decisions",
+   "year": 2017,
+   "venue": "Frontiers in Human Neuroscience",
+   "url": "https://doi.org/10.3389/fnhum.2017.00472",
+   "authors": [
+    "Baptiste Fauvel"
+   ],
+   "with_root": false
+  },
+  "W3160135782": {
+   "title": "Chapitre 8. La mémoire autobiographique chez les enfants avec trouble du spectre de l’autisme : développement et pistes de prise en charge",
+   "year": 2018,
+   "venue": null,
+   "url": "https://openalex.org/W3160135782",
+   "authors": [
+    "Prany Wantzen"
+   ],
+   "with_root": false
+  },
+  "W4299054945": {
+   "title": "Neuropsychologie et remédiations des troubles du spectre de l’autisme",
+   "year": 2018,
+   "venue": "De Boeck Supérieur eBooks",
+   "url": "https://doi.org/10.3917/dbu.breti.2018.01.0235",
+   "authors": [
+    "Prany Wantzen"
+   ],
+   "with_root": false
+  },
+  "W4391104246": {
+   "title": "La maladie d’Alzheimer s’accompagne d’un déficit généralisé de la mémoire prospective : une étude en réalité virtuelle",
+   "year": 2018,
+   "venue": "HAL",
+   "url": "https://openalex.org/W4391104246",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2960515038": {
+   "title": "Positive Effect of Visual Cuing in Episodic Memory and Episodic Future Thinking in Adolescents With Autism Spectrum Disorder",
+   "year": 2019,
+   "venue": "Frontiers in Psychology",
+   "url": "https://doi.org/10.3389/fpsyg.2019.01513",
+   "authors": [
+    "Prany Wantzen"
+   ],
+   "with_root": false
+  },
+  "W3084514252": {
+   "title": "Exploring the Event‐Related Potentials' Time Course of Associative Recognition in Autism",
+   "year": 2020,
+   "venue": "Autism Research",
+   "url": "https://doi.org/10.1002/aur.2384",
+   "authors": [
+    "Prany Wantzen"
+   ],
+   "with_root": false
+  },
+  "W3136510628": {
+   "title": "Autobiographical Memory and Social Identity in Autism: Preliminary Results of Social Positioning and Cognitive Intervention",
+   "year": 2021,
+   "venue": "Frontiers in Psychology",
+   "url": "https://doi.org/10.3389/fpsyg.2021.641765",
+   "authors": [
+    "Prany Wantzen"
+   ],
+   "with_root": false
+  },
+  "W4293680923": {
+   "title": "EEG resting-state functional connectivity: evidence for an imbalance of external/internal information integration in autism",
+   "year": 2022,
+   "venue": "Journal of Neurodevelopmental Disorders",
+   "url": "https://doi.org/10.1186/s11689-022-09456-8",
+   "authors": [
+    "Prany Wantzen"
+   ],
+   "with_root": false
+  },
+  "W4307838331": {
+   "title": "Intact memory storage but impaired retrieval in visual memory in autism: New insights from an electrophysiological study",
+   "year": 2022,
+   "venue": "Autism Research",
+   "url": "https://doi.org/10.1002/aur.2838",
+   "authors": [
+    "Prany Wantzen"
+   ],
+   "with_root": false
+  },
+  "W4362603233": {
+   "title": "How scene encoding affects memory discrimination: Analysing eye movements data using data driven methods",
+   "year": 2023,
+   "venue": "Visual Cognition",
+   "url": "https://doi.org/10.1080/13506285.2023.2188335",
+   "authors": [
+    "Prany Wantzen"
+   ],
+   "with_root": false
+  },
+  "W2039003419": {
+   "title": "Prioritization of emotional signals by the human auditory system: evidence from a perceptual hysteresis protocol",
+   "year": 2014,
+   "venue": "Evolution and Human Behavior",
+   "url": "https://doi.org/10.1016/j.evolhumbehav.2014.07.005",
+   "authors": [
+    "Jérôme Dokic"
+   ],
+   "with_root": false
+  },
+  "W2094585455": {
+   "title": "Perceptual hysteresis as a marker of perceptual inflexibility in schizophrenia",
+   "year": 2014,
+   "venue": "Consciousness and Cognition",
+   "url": "https://doi.org/10.1016/j.concog.2014.07.014",
+   "authors": [
+    "Jérôme Dokic"
+   ],
+   "with_root": false
+  },
+  "W2045263131": {
+   "title": "Memory for past events: movement and action chains in high-functioning autism spectrum disorders",
+   "year": 2013,
+   "venue": "Experimental Brain Research",
+   "url": "https://doi.org/10.1007/s00221-013-3436-1",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W2151239618": {
+   "title": "Atypical Social Judgment and Sensitivity to Perceptual Cues in Autism Spectrum Disorders",
+   "year": 2014,
+   "venue": "Journal of Autism and Developmental Disorders",
+   "url": "https://doi.org/10.1007/s10803-014-2208-5",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W2344140441": {
+   "title": "Gaze direction detection in autism spectrum disorder",
+   "year": 2016,
+   "venue": "Autism",
+   "url": "https://doi.org/10.1177/1362361316630880",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W2566927390": {
+   "title": "Melatonin: Pharmacology, Functions and Therapeutic Benefits",
+   "year": 2017,
+   "venue": "Current Neuropharmacology",
+   "url": "https://doi.org/10.2174/1570159x14666161228122115",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W2757827777": {
+   "title": "Social cognition in autism is associated with the neurodevelopment of the posterior superior temporal sulcus",
+   "year": 2017,
+   "venue": "Acta Psychiatrica Scandinavica",
+   "url": "https://doi.org/10.1111/acps.12814",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W3127752314": {
+   "title": "Melatonin: From Pharmacokinetics to Clinical Use in Autism Spectrum Disorder",
+   "year": 2021,
+   "venue": "International Journal of Molecular Sciences",
+   "url": "https://doi.org/10.3390/ijms22031490",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W3214650032": {
+   "title": "Visual attention and inhibitory control in children, teenagers and adults with autism without intellectual disability: results of oculomotor tasks from a 2-year longitudinal follow-up study (InFoR)",
+   "year": 2021,
+   "venue": "Molecular Autism",
+   "url": "https://doi.org/10.1186/s13229-021-00474-2",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W4320351576": {
+   "title": "A mind-reading puzzle: Autistic people are more efficient at a theory-of-mind task",
+   "year": 2023,
+   "venue": "Research in Autism",
+   "url": "https://doi.org/10.1016/j.rasd.2023.102105",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W4413772131": {
+   "title": "Complementary, alternative and integrative medicine for autism: an umbrella review and online platform",
+   "year": 2025,
+   "venue": "Nature Human Behaviour",
+   "url": "https://doi.org/10.1038/s41562-025-02256-9",
+   "authors": [
+    "Klara Kovarski"
+   ],
+   "with_root": false
+  },
+  "W4284899979": {
+   "title": "Cognition Meets Gait: Where and How Mind and Body Weave Each Other in a Computational Psychometrics Approach in Aging",
+   "year": 2022,
+   "venue": "Frontiers in Aging Neuroscience",
+   "url": "https://doi.org/10.3389/fnagi.2022.909029",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W4288447236": {
+   "title": "ObReco-2: Two-step validation of a tool to assess memory deficits using 360° videos",
+   "year": 2022,
+   "venue": "Frontiers in Aging Neuroscience",
+   "url": "https://doi.org/10.3389/fnagi.2022.875748",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W4321377629": {
+   "title": "Psychometric Calibration of a Tool Based on 360 Degree Videos for the Assessment of Executive Functions",
+   "year": 2023,
+   "venue": "Journal of Clinical Medicine",
+   "url": "https://doi.org/10.3390/jcm12041645",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W4378530969": {
+   "title": "Psychometric validation for a brand-new tool for the assessment of executive functions using 360° technology",
+   "year": 2023,
+   "venue": "Scientific Reports",
+   "url": "https://doi.org/10.1038/s41598-023-35530-9",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W7163559337": {
+   "title": "Preserved network structure of quality of life onboard in the presence of workplace bullying: a psychometric network analysis",
+   "year": 2026,
+   "venue": "WMU Journal of Maritime Affairs",
+   "url": "https://doi.org/10.1007/s13437-026-00441-9",
+   "authors": [
+    "Marco Viola"
+   ],
+   "with_root": false
+  },
+  "W2598454591": {
+   "title": "A structural MRI study of brain volume, grey and white matter density in adults with Autistic Spectrum Disorder (high functioning)",
+   "year": 2000,
+   "venue": "The HKU Scholars Hub (University of Hong Kong)",
+   "url": "https://openalex.org/W2598454591",
+   "authors": [
+    "Kathryn Greenwood"
+   ],
+   "with_root": false
+  },
+  "W2100985172": {
+   "title": "The neuropsychological impact of insular cortex lesions",
+   "year": 2010,
+   "venue": "Journal of Neurology, Neurosurgery & Psychiatry",
+   "url": "https://doi.org/10.1136/jnnp.2009.193672",
+   "authors": [
+    "Jamie Ward"
+   ],
+   "with_root": false
+  },
+  "W2078795746": {
+   "title": "Under Pressure: Response Urgency Modulates Striatal and Insula Activity during Decision-Making under Risk",
+   "year": 2011,
+   "venue": "PLoS ONE",
+   "url": "https://doi.org/10.1371/journal.pone.0020942",
+   "authors": [
+    "Jamie Ward"
+   ],
+   "with_root": false
+  },
+  "W2126356992": {
+   "title": "Neural basis of contagious itch and why some people are more prone to it",
+   "year": 2012,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.1216160109",
+   "authors": [
+    "Jamie Ward"
+   ],
+   "with_root": false
+  },
+  "W2043271279": {
+   "title": "Cyberball3D+: A 3D Serious Game for fMRI Investigating Social Exclusion and Empathy",
+   "year": 2014,
+   "venue": "International Conference on Games and Virtual Worlds for Serious Applications",
+   "url": "https://doi.org/10.1109/vs-games.2014.7012032",
+   "authors": [
+    "Jamie Ward"
+   ],
+   "with_root": false
+  },
+  "W1766181174": {
+   "title": "Neuroanatomical substrates for the volitional regulation of heart rate",
+   "year": 2015,
+   "venue": "Frontiers in Psychology",
+   "url": "https://doi.org/10.3389/fpsyg.2015.00300",
+   "authors": [
+    "Jamie Ward"
+   ],
+   "with_root": false
+  },
+  "W2519581311": {
+   "title": "Sensations of skin infestation linked to abnormal frontolimbic brain reactivity and differences in self-representation",
+   "year": 2015,
+   "venue": "Neuropsychologia",
+   "url": "https://doi.org/10.1016/j.neuropsychologia.2015.08.006",
+   "authors": [
+    "Jamie Ward"
+   ],
+   "with_root": false
+  },
+  "W2588031085": {
+   "title": "Deficits in Neurite Density Underlie White Matter Structure Abnormalities in First-Episode Psychosis",
+   "year": 2017,
+   "venue": "Biological Psychiatry",
+   "url": "https://doi.org/10.1016/j.biopsych.2017.02.008",
+   "authors": [
+    "Kathryn Greenwood"
+   ],
+   "with_root": false
+  },
+  "W2729574037": {
+   "title": "Common and distinct neural mechanisms associated with the conscious experience of vicarious pain",
+   "year": 2017,
+   "venue": "Cortex",
+   "url": "https://doi.org/10.1016/j.cortex.2017.06.015",
+   "authors": [
+    "Jamie Ward"
+   ],
+   "with_root": false
+  },
+  "W2765794770": {
+   "title": "Consciously Feeling the Pain of Others Reflects Atypical Functional Connectivity between the Pain Matrix and Frontal-Parietal Regions",
+   "year": 2017,
+   "venue": "Frontiers in Human Neuroscience",
+   "url": "https://doi.org/10.3389/fnhum.2017.00507",
+   "authors": [
+    "Jamie Ward"
+   ],
+   "with_root": false
+  },
+  "W2791517064": {
+   "title": "Impairment of perceptual metacognitive accuracy and reduced prefrontal grey matter volume in first-episode psychosis",
+   "year": 2018,
+   "venue": "Cognitive Neuropsychiatry",
+   "url": "https://doi.org/10.1080/13546805.2018.1444597",
+   "authors": [
+    "Kathryn Greenwood"
+   ],
+   "with_root": false
+  },
+  "W2793557663": {
+   "title": "Atypical susceptibility to the rubber hand illusion linked to sensory-localised vicarious pain perception",
+   "year": 2018,
+   "venue": "Consciousness and Cognition",
+   "url": "https://doi.org/10.1016/j.concog.2018.02.010",
+   "authors": [
+    "Jamie Ward"
+   ],
+   "with_root": false
+  },
+  "W2896261285": {
+   "title": "Subjective embodiment during the rubber hand illusion predicts severity of premonitory sensations and tics in Tourette Syndrome",
+   "year": 2018,
+   "venue": "Consciousness and Cognition",
+   "url": "https://doi.org/10.1016/j.concog.2018.09.011",
+   "authors": [
+    "Jamie Ward"
+   ],
+   "with_root": false
+  },
+  "W2902663784": {
+   "title": "Individual Differences in Vicarious Pain Perception Linked to Heightened Socially Elicited Emotional States",
+   "year": 2018,
+   "venue": "Frontiers in Psychology",
+   "url": "https://doi.org/10.3389/fpsyg.2018.02355",
+   "authors": [
+    "Jamie Ward"
+   ],
+   "with_root": false
+  },
+  "W3140703463": {
+   "title": "Absence of reliable physiological signature of illusory body ownership revealed by fine-grained autonomic measurement during the rubber hand illusion",
+   "year": 2021,
+   "venue": "PLoS ONE",
+   "url": "https://doi.org/10.1371/journal.pone.0237282",
+   "authors": [
+    "Jamie Ward"
+   ],
+   "with_root": false
+  },
+  "W3157639125": {
+   "title": "Different psychophysiological and clinical symptoms are linked to affective versus sensory vicarious pain experiences",
+   "year": 2021,
+   "venue": "Psychophysiology",
+   "url": "https://doi.org/10.1111/psyp.13826",
+   "authors": [
+    "Jamie Ward"
+   ],
+   "with_root": false
+  },
+  "W3163481627": {
+   "title": "Vicarious pain is an outcome of atypical body ownership: Evidence from the rubber hand illusion and enfacement illusion",
+   "year": 2021,
+   "venue": "Quarterly Journal of Experimental Psychology",
+   "url": "https://doi.org/10.1177/17470218211024822",
+   "authors": [
+    "Jamie Ward"
+   ],
+   "with_root": false
+  },
+  "W4392789161": {
+   "title": "Can the neural representation of physical pain predict empathy for pain in others?",
+   "year": 2024,
+   "venue": "Social Cognitive and Affective Neuroscience",
+   "url": "https://doi.org/10.1093/scan/nsae023",
+   "authors": [
+    "Jamie Ward"
+   ],
+   "with_root": false
+  },
+  "W4405357764": {
+   "title": "Individual differences in vicarious pain as a shift in the self–other boundary",
+   "year": 2025,
+   "venue": "Imaging Neuroscience",
+   "url": "https://doi.org/10.1162/imag_a_00422",
+   "authors": [
+    "Jamie Ward"
+   ],
+   "with_root": false
+  },
+  "W4408387096": {
+   "title": "More empathy for others, more hurt for oneself? Empathy for pain is related to poor mental health and negative emotion regulation",
+   "year": 2025,
+   "venue": "BMC Psychology",
+   "url": "https://doi.org/10.1186/s40359-025-02585-4",
+   "authors": [
+    "Jamie Ward"
+   ],
+   "with_root": false
+  },
+  "W4409377750": {
+   "title": "Trait dissociation is associated with dissociative experiences arising from disrupted multisensory integration",
+   "year": 2025,
+   "venue": "Scientific Reports",
+   "url": "https://doi.org/10.1038/s41598-025-97320-9",
+   "authors": [
+    "Kathryn Greenwood"
+   ],
+   "with_root": false
+  },
+  "W7112578132": {
+   "title": "Functional Network Organization Underlying Individual Differences in False Feedback Susceptibility: A Graph Theoretical Analysis",
+   "year": 2026,
+   "venue": "Human Brain Mapping",
+   "url": "https://doi.org/10.1002/hbm.70640",
+   "authors": [
+    "Theodoros Karapanagiotidis"
+   ],
+   "with_root": false
+  },
+  "W4392640577": {
+   "title": "Dissociative experiences arise from disrupted multi-sensory integration",
+   "year": 2024,
+   "venue": "PsyArXiv (OSF Preprints)",
+   "url": "https://doi.org/10.31234/osf.io/e5z74_v1",
+   "authors": [
+    "Kathryn Greenwood"
+   ],
+   "with_root": false
+  },
+  "W3088646063": {
+   "title": "Trait phenomenological control predicts experience of mirror synaesthesia and the rubber hand illusion",
+   "year": 2020,
+   "venue": "Nature Communications",
+   "url": "https://doi.org/10.1038/s41467-020-18591-6",
+   "authors": [
+    "Jamie Ward"
+   ],
+   "with_root": false
+  },
+  "W2790755079": {
+   "title": "Meta-analysis and review of dopamine agonists in acute episodes of mood disorder: Efficacy and safety",
+   "year": 2018,
+   "venue": "Journal of Psychopharmacology",
+   "url": "https://doi.org/10.1177/0269881118760661",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W2883107930": {
+   "title": "Kinetics of Cytokine Levels during Antipsychotic Treatment in Schizophrenia: A Meta-Analysis",
+   "year": 2018,
+   "venue": "The International Journal of Neuropsychopharmacology",
+   "url": "https://doi.org/10.1093/ijnp/pyy062",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W2921580587": {
+   "title": "Failure of rechallenge clozapine after agranulocytosis: A case report",
+   "year": 2019,
+   "venue": "L'Encéphale",
+   "url": "https://doi.org/10.1016/j.encep.2019.02.003",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W3010382444": {
+   "title": "Addictive Use of Online Sexual Activities and its Comorbidities: a Systematic Review",
+   "year": 2020,
+   "venue": "Current Addiction Reports",
+   "url": "https://doi.org/10.1007/s40429-020-00301-3",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W3011587007": {
+   "title": "Magnetic resonance spectroscopy studies in subjects with high risk for psychosis: A meta-analysis and review",
+   "year": 2020,
+   "venue": "Journal of Psychiatric Research",
+   "url": "https://doi.org/10.1016/j.jpsychires.2020.03.006",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W3027835371": {
+   "title": "Efficacy of psychedelic treatments on depressive symptoms: A meta-analysis",
+   "year": 2020,
+   "venue": "Journal of Psychopharmacology",
+   "url": "https://doi.org/10.1177/0269881120919957",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W3033672662": {
+   "title": "Chronic smoking and cognition in patients with schizophrenia: A meta-analysis",
+   "year": 2020,
+   "venue": "Schizophrenia Research",
+   "url": "https://doi.org/10.1016/j.schres.2020.03.071",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W3122801194": {
+   "title": "Cytokines changes associated with electroconvulsive therapy in patients with treatment-resistant depression: a Meta-analysis",
+   "year": 2021,
+   "venue": "Psychiatry Research",
+   "url": "https://doi.org/10.1016/j.psychres.2021.113735",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W3126267831": {
+   "title": "First-episode psychosis following vaccination against yellow fever: A case report",
+   "year": 2021,
+   "venue": "L'Encéphale",
+   "url": "https://doi.org/10.1016/j.encep.2020.09.009",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W3134098691": {
+   "title": "Clinical and biological predictors of psychedelic response in the treatment of psychiatric and addictive disorders: A systematic review",
+   "year": 2021,
+   "venue": "Journal of Psychiatric Research",
+   "url": "https://doi.org/10.1016/j.jpsychires.2021.03.002",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W3155064992": {
+   "title": "Efficacité des psychédéliques en psychiatrie, une revue systématique",
+   "year": 2021,
+   "venue": "L'Encéphale",
+   "url": "https://doi.org/10.1016/j.encep.2020.12.002",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W4206507371": {
+   "title": "Cannabis Cessation, Inflammatory Markers and Schizophrenia",
+   "year": 2022,
+   "venue": "Journal of Dual Diagnosis",
+   "url": "https://doi.org/10.1080/15504263.2021.2013697",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W4213118183": {
+   "title": "Prolonged Agranulocytosis Despite a Granulocyte Colony-Stimulating Factor Treatment During Clozapine Treatment: A Case Report",
+   "year": 2022,
+   "venue": "Journal of Clinical Psychopharmacology",
+   "url": "https://doi.org/10.1097/jcp.0000000000001517",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W4283760237": {
+   "title": "Could CRP be a differential biomarker of illness stages in schizophrenia? A systematic review and meta-analysis",
+   "year": 2022,
+   "venue": "Schizophrenia Research",
+   "url": "https://doi.org/10.1016/j.schres.2022.06.026",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W4308995720": {
+   "title": "Impact of cannabis use and its cessation on the dosage and the efficacy of antipsychotic drugs in in- and outpatients with schizophrenia taking medication: A systematic review and meta-analysis",
+   "year": 2022,
+   "venue": "Journal of Psychiatric Research",
+   "url": "https://doi.org/10.1016/j.jpsychires.2022.11.012",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W4319456303": {
+   "title": "Efficacy of 5-HT2A antagonists on negative symptoms in patients with schizophrenia: A meta-analysis",
+   "year": 2023,
+   "venue": "Psychiatry Research",
+   "url": "https://doi.org/10.1016/j.psychres.2023.115104",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W4320920492": {
+   "title": "Caudate gray matter volumes and risk of relapse in Type A alcohol-dependent patients: A 7-year MRI follow-up study",
+   "year": 2023,
+   "venue": "Frontiers in Psychiatry",
+   "url": "https://doi.org/10.3389/fpsyt.2023.1067326",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W4321482687": {
+   "title": "Psilocybin for Treatment-Resistant Depression",
+   "year": 2023,
+   "venue": "New England Journal of Medicine",
+   "url": "https://doi.org/10.1056/nejmc2215459",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W4366751282": {
+   "title": "White blood cells and patients with psychiatric disorders needing seclusion: A retrospective non-interventional study",
+   "year": 2023,
+   "venue": "L'Encéphale",
+   "url": "https://doi.org/10.1016/j.encep.2023.02.001",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W4367319914": {
+   "title": "Increased markers of inflammation after cannabis cessation and their association with psychotic symptoms",
+   "year": 2023,
+   "venue": "Acta Neuropsychiatrica",
+   "url": "https://doi.org/10.1017/neu.2023.24",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W4388525646": {
+   "title": "The Modulated Role of Toxoplasma gondii on Eosinophils in Psychiatric Disorders after Cannabis Cessation",
+   "year": 2023,
+   "venue": "Pathogens",
+   "url": "https://doi.org/10.3390/pathogens12111333",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W4412677442": {
+   "title": "Troubles bipolaires et comorbidités addictives",
+   "year": 2023,
+   "venue": "Elsevier eBooks",
+   "url": "https://doi.org/10.1016/b978-2-294-77180-4.00032-9",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W4412017354": {
+   "title": "What factors are associated with seclusion in patients with psychosis?",
+   "year": 2025,
+   "venue": "L'Encéphale",
+   "url": "https://doi.org/10.1016/j.encep.2025.03.004",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W4412597845": {
+   "title": "Impact of legislative amendment on the use of seclusion and restraint in psychiatry: a French mirror-image study",
+   "year": 2025,
+   "venue": "International Journal of Psychiatry in Clinical Practice",
+   "url": "https://doi.org/10.1080/13651501.2025.2537661",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W7131263285": {
+   "title": "Could peripheral immunological markers discriminate schizophrenia and schizoaffective disorders from bipolar disorder?",
+   "year": 2026,
+   "venue": "Journal of Psychiatric Research",
+   "url": "https://doi.org/10.1016/j.jpsychires.2026.02.041",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W7222826570": {
+   "title": "Toxoplasma serology: Breaking the diagnostic boundary of schizoaffective disorder? Insights from a comparative peripheral immune marker analysis",
+   "year": 2026,
+   "venue": "Schizophrenia Research",
+   "url": "https://doi.org/10.1016/j.schres.2026.10.006",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W2763319531": {
+   "title": "Protocol: Are primary care consultations for insomnia associated with dementia in later life?",
+   "year": 2017,
+   "venue": "Sussex Research Online (University of Sussex)",
+   "url": "https://openalex.org/W2763319531",
+   "authors": [
+    "Elizabeth Ford"
+   ],
+   "with_root": false
+  },
+  "W2795312495": {
+   "title": "Predicting dementia from primary care records: A systematic review and meta-analysis",
+   "year": 2018,
+   "venue": "PLoS ONE",
+   "url": "https://doi.org/10.1371/journal.pone.0194735",
+   "authors": [
+    "Elizabeth Ford"
+   ],
+   "with_root": false
+  },
+  "W2992179715": {
+   "title": "Are symptoms of insomnia in primary care associated with subsequent onset of dementia? A matched retrospective case-control study",
+   "year": 2019,
+   "venue": "Aging & Mental Health",
+   "url": "https://doi.org/10.1080/13607863.2019.1695737",
+   "authors": [
+    "Elizabeth Ford"
+   ],
+   "with_root": false
+  },
+  "W3010140860": {
+   "title": "Can the Use of Bayesian Analysis Methods Correct for Incompleteness in Electronic Health Records Diagnosis Data? Development of a Novel Method Using Simulated and Real-Life Clinical Data",
+   "year": 2020,
+   "venue": "Frontiers in Public Health",
+   "url": "https://doi.org/10.3389/fpubh.2020.00054",
+   "authors": [
+    "Elizabeth Ford"
+   ],
+   "with_root": false
+  },
+  "W3014541695": {
+   "title": "Increasing access to CBT for psychosis patients: a feasibility, randomised controlled trial evaluating brief, targeted CBT for distressing voices delivered by assistant psychologists (GiVE2)",
+   "year": 2020,
+   "venue": "Trials",
+   "url": "https://doi.org/10.1186/s13063-020-4181-y",
+   "authors": [
+    "Kathryn Greenwood"
+   ],
+   "with_root": false
+  },
+  "W3194107902": {
+   "title": "Increasing access to cognitive–behavioural therapy for patients with psychosis by evaluating the feasibility of a randomised controlled trial of brief, targeted cognitive–behavioural therapy for distressing voices delivered by assistant psychologists: the GiVE2 trial",
+   "year": 2021,
+   "venue": "BJPsych Open",
+   "url": "https://doi.org/10.1192/bjo.2021.983",
+   "authors": [
+    "Kathryn Greenwood"
+   ],
+   "with_root": false
+  },
+  "W3210909066": {
+   "title": "Statistical analysis plan for the Early Youth Engagement in first episode psychosis (EYE-2) study: a pragmatic cluster randomised controlled trial of implementation, effectiveness and cost-effectiveness of a team-based motivational engagement intervention to improve engagement",
+   "year": 2021,
+   "venue": "Trials",
+   "url": "https://doi.org/10.1186/s13063-021-05670-2",
+   "authors": [
+    "Kathryn Greenwood"
+   ],
+   "with_root": false
+  },
+  "W4293860144": {
+   "title": "Effectiveness of a Web-Based Intervention to Prevent Anxiety in the Children of Parents With Anxiety: Protocol for a Randomized Controlled Trial",
+   "year": 2022,
+   "venue": "JMIR Research Protocols",
+   "url": "https://doi.org/10.2196/40707",
+   "authors": [
+    "Julia Simner"
+   ],
+   "with_root": false
+  },
+  "W4320731077": {
+   "title": "Investigating the effect of providing monetary incentives to participants on completion rates of referred co-respondents: An embedded randomized controlled trial. Study within a trial (SWAT) protocol",
+   "year": 2023,
+   "venue": "Contemporary Clinical Trials Communications",
+   "url": "https://doi.org/10.1016/j.conctc.2023.101090",
+   "authors": [
+    "Julia Simner"
+   ],
+   "with_root": false
+  },
+  "W4366401135": {
+   "title": "A systematic literature review on the clinical efficacy of low dose naltrexone and its effect on putative pathophysiological mechanisms among patients diagnosed with fibromyalgia",
+   "year": 2023,
+   "venue": "Heliyon",
+   "url": "https://doi.org/10.1016/j.heliyon.2023.e15638",
+   "authors": [
+    "Harm van Marwijk"
+   ],
+   "with_root": false
+  },
+  "W4386776896": {
+   "title": "Increasing access to CBT for psychosis patients: study protocol for a randomised controlled trial evaluating brief, targeted CBT for distressing voices delivered by assistant psychologists (GiVE3)",
+   "year": 2023,
+   "venue": "Trials",
+   "url": "https://doi.org/10.1186/s13063-023-07611-7",
+   "authors": [
+    "Kathryn Greenwood"
+   ],
+   "with_root": false
+  },
+  "W4402225631": {
+   "title": "Effectiveness of an unguided modular online intervention for highly anxious parents in preventing anxiety in their children: a parallel group randomised controlled trial",
+   "year": 2024,
+   "venue": "The Lancet Regional Health - Europe",
+   "url": "https://doi.org/10.1016/j.lanepe.2024.101038",
+   "authors": [
+    "Julia Simner"
+   ],
+   "with_root": false
+  },
+  "W7201868490": {
+   "title": "Increasing Access to CBT for Psychosis Patients: A Randomised Controlled Trial Evaluating a Brief, Targeted CBT-Informed Intervention for Distressing Voices Delivered by Assistant Psychologists (the GiVE3 Study)",
+   "year": 2026,
+   "venue": "Psychotherapy and Psychosomatics",
+   "url": "https://doi.org/10.1159/000553617",
+   "authors": [
+    "Kathryn Greenwood"
+   ],
+   "with_root": false
+  },
+  "W7240230143": {
+   "title": "Migration status, ethnicity and emergency referral into secondary mental health care among women: an analysis of routinely collected clinical registry data",
+   "year": 2026,
+   "venue": "Social Psychiatry and Psychiatric Epidemiology",
+   "url": "https://doi.org/10.1007/s00127-026-03259-1",
+   "authors": [
+    "Elizabeth Ford"
+   ],
+   "with_root": false
+  },
+  "W7128492034": {
+   "title": "fMRI biomarkers of length of working week: A UK Biobank study",
+   "year": 2026,
+   "venue": "PsyArXiv (OSF Preprints)",
+   "url": "https://doi.org/10.31234/osf.io/aek6g_v1",
+   "authors": [
+    "Theodoros Karapanagiotidis"
+   ],
+   "with_root": false
+  },
+  "W2130751949": {
+   "title": "Hemispheric specialization for spatial frequency processing in the analysis of natural scenes",
+   "year": 2003,
+   "venue": "Brain and Cognition",
+   "url": "https://doi.org/10.1016/s0278-2626(03)00126-x",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W1970006415": {
+   "title": "Neural correlates of spatial frequency processing: A neuropsychological approach",
+   "year": 2006,
+   "venue": "Brain Research",
+   "url": "https://doi.org/10.1016/j.brainres.2005.12.051",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W2045555029": {
+   "title": "Absence of behavioural recovery because of absence of cortical reorganization? An fMRI investigation of a left hemianopic patient",
+   "year": 2010,
+   "venue": "Journal of Vision",
+   "url": "https://doi.org/10.1167/9.8.769",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W2191701183": {
+   "title": "Parvocellular pathway impairment in age-related macular degeneration: Evidence from high- and low-pass filtered scene categorization",
+   "year": 2010,
+   "venue": "Perception",
+   "url": "https://openalex.org/W2191701183",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W1969548688": {
+   "title": "Detection and categorization abilities following peripheral or cerebral visual impairment",
+   "year": 2011,
+   "venue": "Journal of Vision",
+   "url": "https://doi.org/10.1167/11.11.1123",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W1995125129": {
+   "title": "Residual abilities in age-related macular degeneration to process spatial frequencies during natural scene categorization",
+   "year": 2011,
+   "venue": "Visual Neuroscience",
+   "url": "https://doi.org/10.1017/s0952523811000435",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W1997676542": {
+   "title": "Is Coarse-to-Fine Strategy Sensitive to Normal Aging?",
+   "year": 2012,
+   "venue": "PLoS ONE",
+   "url": "https://doi.org/10.1371/journal.pone.0038493",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W2046155915": {
+   "title": "Retinotopic and Lateralized Processing of Spatial Frequencies in Human Visual Cortex during Scene Categorization",
+   "year": 2013,
+   "venue": "Journal of Cognitive Neuroscience",
+   "url": "https://doi.org/10.1162/jocn_a_00397",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W2558203984": {
+   "title": "Scene perception in age-related macular degeneration: Effect of spatial frequencies and contrast in residual vision",
+   "year": 2016,
+   "venue": "Vision Research",
+   "url": "https://doi.org/10.1016/j.visres.2016.11.004",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W2793710289": {
+   "title": "Age-related macular degeneration changes the processing of visual scenes in the brain",
+   "year": 2018,
+   "venue": "Visual Neuroscience",
+   "url": "https://doi.org/10.1017/s0952523817000372",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W1950340648": {
+   "title": "Hope-inspiring therapeutic relationships, professional expectations and social inclusion for young people with psychosis",
+   "year": 2015,
+   "venue": "Schizophrenia Research",
+   "url": "https://doi.org/10.1016/j.schres.2015.07.032",
+   "authors": [
+    "Kathryn Greenwood"
+   ],
+   "with_root": false
+  },
+  "W2277955389": {
+   "title": "The relevance of professionals’ attachment style, expectations and job attitudes for therapeutic relationships with young people who experience psychosis",
+   "year": 2016,
+   "venue": "European Psychiatry",
+   "url": "https://doi.org/10.1016/j.eurpsy.2016.01.002",
+   "authors": [
+    "Kathryn Greenwood"
+   ],
+   "with_root": false
+  },
+  "W2733472237": {
+   "title": "Direct and indirect associations between dysfunctional attitudes, self-stigma, hopefulness and social inclusion in young people experiencing psychosis",
+   "year": 2017,
+   "venue": "Schizophrenia Research",
+   "url": "https://doi.org/10.1016/j.schres.2017.06.037",
+   "authors": [
+    "Kathryn Greenwood"
+   ],
+   "with_root": false
+  },
+  "W2734440427": {
+   "title": "Prevention and treatment of long-term social disability amongst young people with emerging severe mental illness with social recovery therapy (The PRODIGY Trial): study protocol for a randomised controlled trial",
+   "year": 2017,
+   "venue": "Trials",
+   "url": "https://doi.org/10.1186/s13063-017-2062-9",
+   "authors": [
+    "Kathryn Greenwood"
+   ],
+   "with_root": false
+  },
+  "W2754124457": {
+   "title": "Beliefs in social inclusion: Invariance in associations among hope, dysfunctional attitudes, and social inclusion across adolescence and young adulthood",
+   "year": 2017,
+   "venue": "Development and Psychopathology",
+   "url": "https://doi.org/10.1017/s0954579417001195",
+   "authors": [
+    "Kathryn Greenwood"
+   ],
+   "with_root": false
+  },
+  "W2801390820": {
+   "title": "Understanding the Barriers to Accessing Symptom-Specific Cognitive Behavior Therapy (CBT) for Distressing Voices: Reflecting on and Extending the Lessons Learnt From the CBT for Psychosis Literature",
+   "year": 2018,
+   "venue": "Frontiers in Psychology",
+   "url": "https://doi.org/10.3389/fpsyg.2018.00727",
+   "authors": [
+    "Kathryn Greenwood"
+   ],
+   "with_root": false
+  },
+  "W3215038576": {
+   "title": "Adverse event definitions",
+   "year": 2021,
+   "venue": null,
+   "url": "https://openalex.org/W3215038576",
+   "authors": [
+    "Kathryn Greenwood"
+   ],
+   "with_root": false
+  },
+  "W3215578493": {
+   "title": "Social recovery therapy for young people with emerging severe mental illness: the Prodigy RCT",
+   "year": 2021,
+   "venue": "Health Technology Assessment",
+   "url": "https://doi.org/10.3310/hta25700",
+   "authors": [
+    "Kathryn Greenwood"
+   ],
+   "with_root": false
+  },
+  "W3215805789": {
+   "title": "Health economic findings",
+   "year": 2021,
+   "venue": null,
+   "url": "https://openalex.org/W3215805789",
+   "authors": [
+    "Kathryn Greenwood"
+   ],
+   "with_root": false
+  },
+  "W4210361151": {
+   "title": "Clinical and cost-effectiveness of social recovery therapy for the prevention and treatment of long-term social disability among young people with emerging severe mental illness (PRODIGY): randomised controlled trial",
+   "year": 2022,
+   "venue": "The British Journal of Psychiatry",
+   "url": "https://doi.org/10.1192/bjp.2021.206",
+   "authors": [
+    "Kathryn Greenwood"
+   ],
+   "with_root": false
+  },
+  "W4311279639": {
+   "title": "A qualitative process evaluation of social recovery therapy for enhancement of social recovery in first-episode psychosis (SUPEREDEN3)",
+   "year": 2022,
+   "venue": "Behavioural and Cognitive Psychotherapy",
+   "url": "https://doi.org/10.1017/s135246582200056x",
+   "authors": [
+    "Kathryn Greenwood"
+   ],
+   "with_root": false
+  },
+  "W4381325724": {
+   "title": "Patients' perspectives of barriers and facilitators to accessing support through primary care for common mental health problems in England: A systematic review",
+   "year": 2023,
+   "venue": "Journal of Affective Disorders",
+   "url": "https://doi.org/10.1016/j.jad.2023.06.035",
+   "authors": [
+    "Elizabeth Ford"
+   ],
+   "with_root": false
+  },
+  "W4409599581": {
+   "title": "A community-based participatory research approach to co-designing youth mental health service improvements: A case study from Southern England",
+   "year": 2025,
+   "venue": "Health Education Journal",
+   "url": "https://doi.org/10.1177/00178969251330277",
+   "authors": [
+    "Harm van Marwijk"
+   ],
+   "with_root": false
+  },
+  "W4416094773": {
+   "title": "Healthcare professionals’ prioritisation of barriers to accessing evidence-based psychological therapy for perinatal obsessive-compulsive disorder",
+   "year": 2025,
+   "venue": "Behavioural and Cognitive Psychotherapy",
+   "url": "https://doi.org/10.1017/s1352465825101136",
+   "authors": [
+    "Elizabeth Ford"
+   ],
+   "with_root": false
+  },
+  "W7161819840": {
+   "title": "Youth Mental Health in Vulnerable Communities: Barriers, Facilitators, and Place-Based Solutions—A Situational Analysis from England’s Southeast Coast",
+   "year": 2026,
+   "venue": "Journal of Prevention",
+   "url": "https://doi.org/10.1007/s10935-026-00918-6",
+   "authors": [
+    "Harm van Marwijk"
+   ],
+   "with_root": false
+  },
+  "W2003366213": {
+   "title": "The VEPSY Updated Project: Virtual Reality in Clinical Psychology",
+   "year": 2001,
+   "venue": "CyberPsychology & Behavior",
+   "url": "https://doi.org/10.1089/109493101750527006",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W2072484934": {
+   "title": "Virtual reality exposure in the treatment of panic disorder and agoraphobia: A controlled study",
+   "year": 2007,
+   "venue": "Clinical Psychology & Psychotherapy",
+   "url": "https://doi.org/10.1002/cpp.524",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W1995332658": {
+   "title": "Positive Technology: Using Interactive Technologies to Promote Positive Functioning",
+   "year": 2011,
+   "venue": "Cyberpsychology Behavior and Social Networking",
+   "url": "https://doi.org/10.1089/cyber.2011.0139",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W2004802063": {
+   "title": "The Present and Future of Positive Technologies",
+   "year": 2011,
+   "venue": "Cyberpsychology Behavior and Social Networking",
+   "url": "https://doi.org/10.1089/cyber.2011.0140",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W2341756679": {
+   "title": "Maximizing the Impact of e-Therapy and Serious Gaming: Time for a Paradigm Shift",
+   "year": 2016,
+   "venue": "Frontiers in Psychiatry",
+   "url": "https://doi.org/10.3389/fpsyt.2016.00065",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W2525627827": {
+   "title": "Transforming Experience: The Potential of Augmented Reality and Virtual Reality for Enhancing Personal and Clinical Change",
+   "year": 2016,
+   "venue": "Frontiers in Psychiatry",
+   "url": "https://doi.org/10.3389/fpsyt.2016.00164",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W2582084852": {
+   "title": "Online Positive Interventions to Promote Well-being and Resilience in the Adolescent Population: A Narrative Review",
+   "year": 2017,
+   "venue": "Frontiers in Psychiatry",
+   "url": "https://doi.org/10.3389/fpsyt.2017.00010",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W2751422158": {
+   "title": "Adherence predictors in an Internet-based Intervention program for depression",
+   "year": 2017,
+   "venue": "Cognitive Behaviour Therapy",
+   "url": "https://doi.org/10.1080/16506073.2017.1366546",
+   "authors": [
+    "Raquel Nogueira-Arjona"
+   ],
+   "with_root": false
+  },
+  "W2805118124": {
+   "title": "Clients’ Experiences With Internet-Based Psychological Treatments for Mental Disorders: Protocol for a Metasynthesis of Qualitative Studies",
+   "year": 2018,
+   "venue": "JMIR Research Protocols",
+   "url": "https://doi.org/10.2196/resprot.9722",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W2957714527": {
+   "title": "Editorial: Positive Technology: Designing E-experiences for Positive Change",
+   "year": 2019,
+   "venue": "Frontiers in Psychology",
+   "url": "https://doi.org/10.3389/fpsyg.2019.01571",
+   "authors": [
+    "Silvia Serino"
+   ],
+   "with_root": false
+  },
+  "W2983912827": {
+   "title": "Immersive Versus Non-immersive Experience: Exploring the Feasibility of Memory Assessment Through 360° Technology",
+   "year": 2019,
+   "venue": "Frontiers in Psychology",
+   "url": "https://doi.org/10.3389/fpsyg.2019.02509",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W3006260688": {
+   "title": "Memory Evaluation Through 360° Technologies: Preliminary Study with Spanish Population",
+   "year": 2019,
+   "venue": "International Conference on Virtual Rehabilitation",
+   "url": "https://doi.org/10.1109/icvr46560.2019.8994665",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W3093900012": {
+   "title": "How Does It Feel to Be a Woman Victim of Sexual Harassment? The Effect of 360°-Video-Based Virtual Reality on Empathy and Related Variables",
+   "year": 2021,
+   "venue": "Cyberpsychology Behavior and Social Networking",
+   "url": "https://doi.org/10.1089/cyber.2020.0209",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W4404724221": {
+   "title": "Empathy Through Immersion: The Impact of 360-Degree Virtual Reality on Fostering Perspective-Taking and Sense of Oneness in the Embodiment of a Sexual Harassment Victim",
+   "year": 2025,
+   "venue": "Cyberpsychology Behavior and Social Networking",
+   "url": "https://doi.org/10.1089/cyber.2024.0238",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W7133214771": {
+   "title": "Santé mentale et psychédéliques : révolution ou promesse utopique ?",
+   "year": 2025,
+   "venue": "Perspectives Psy",
+   "url": "https://doi.org/10.1051/ppsy/2025055",
+   "authors": [
+    "Baptiste Fauvel"
+   ],
+   "with_root": false
+  },
+  "W4409690390": {
+   "title": "Resting-state functional connectivity and fast spindle temporal organization contribute to episodic memory consolidation in healthy aging",
+   "year": 2025,
+   "venue": "SLEEP",
+   "url": "https://doi.org/10.1093/sleep/zsaf105",
+   "authors": [
+    "Anaïs Hamel"
+   ],
+   "with_root": false
+  },
+  "W7154722481": {
+   "title": "Night‐to‐night rapid eye movement sleep variability: A relevant marker of early amyloid‐β deposition",
+   "year": 2026,
+   "venue": "Alzheimer's & Dementia",
+   "url": "https://doi.org/10.1002/alz.71376",
+   "authors": [
+    "Anaïs Hamel"
+   ],
+   "with_root": false
+  },
+  "W4200311882": {
+   "title": "In search of a naturalistic neuroimaging approach: Exploration of general feasibility through the case of VR-fMRI and application in the domain of episodic memory",
+   "year": 2021,
+   "venue": "Neuroscience & Biobehavioral Reviews",
+   "url": "https://doi.org/10.1016/j.neubiorev.2021.12.022",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W1910760138": {
+   "title": "False memories and aging: age effects on predictive inferences",
+   "year": 2008,
+   "venue": "PubMed",
+   "url": "https://openalex.org/W1910760138",
+   "authors": [
+    "Serge Nicolas"
+   ],
+   "with_root": false
+  },
+  "W1979151812": {
+   "title": "Alfred Binet et le laboratoire de Psychologie de la Sorbonne",
+   "year": 2011,
+   "venue": "L’Année psychologique",
+   "url": "https://doi.org/10.3917/anpsy.112.0291",
+   "authors": [
+    "Serge Nicolas"
+   ],
+   "with_root": false
+  },
+  "W2952400439": {
+   "title": "Are working memory capacity differences due to long-term memory differences? The long-term working memory point of view & the answer of data",
+   "year": 2011,
+   "venue": "HAL",
+   "url": "https://openalex.org/W2952400439",
+   "authors": [
+    "Serge Nicolas"
+   ],
+   "with_root": false
+  },
+  "W2127823705": {
+   "title": "Predictive Inference Activation: Interest of a Stroop-Like Task",
+   "year": 2012,
+   "venue": "Swiss Journal of Psychology",
+   "url": "https://doi.org/10.1024/1421-0185/a000081",
+   "authors": [
+    "Serge Nicolas"
+   ],
+   "with_root": false
+  },
+  "W1964695685": {
+   "title": "The effect of long-term working memory through personalization applied to free recall: Uncurbing the primacy-effect enthusiasm",
+   "year": 2013,
+   "venue": "Memory & Cognition",
+   "url": "https://doi.org/10.3758/s13421-012-0284-3",
+   "authors": [
+    "Serge Nicolas"
+   ],
+   "with_root": false
+  },
+  "W2556222590": {
+   "title": "Saccadic eye movements in adults with high-functioning autism spectrum disorder",
+   "year": 2016,
+   "venue": "Autism",
+   "url": "https://doi.org/10.1177/1362361316667057",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W3118258483": {
+   "title": "Verbal mismatch in French Right-Node Raising: Speeded grammaticality judgments",
+   "year": 2020,
+   "venue": "HAL",
+   "url": "https://openalex.org/W3118258483",
+   "authors": [
+    "Joanna Dos Reis"
+   ],
+   "with_root": false
+  },
+  "W2070226212": {
+   "title": "Executive dysfunctions as potential markers of familial vulnerability to bipolar disorder and schizophrenia",
+   "year": 2003,
+   "venue": "Psychiatry Research",
+   "url": "https://doi.org/10.1016/s0165-1781(03)00252-x",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W2003264071": {
+   "title": "Faux Pas Detection and Intentional Action in Asperger Syndrome. A Replication on a French Sample",
+   "year": 2008,
+   "venue": "Journal of Autism and Developmental Disorders",
+   "url": "https://doi.org/10.1007/s10803-008-0634-y",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W2015320899": {
+   "title": "Stimulus-reward association and reversal learning in individuals with Asperger Syndrome",
+   "year": 2009,
+   "venue": "Research in Autism",
+   "url": "https://doi.org/10.1016/j.rasd.2009.03.004",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W1971082758": {
+   "title": "Memory for Self-Performed Actions in Individuals with Asperger Syndrome",
+   "year": 2010,
+   "venue": "PLoS ONE",
+   "url": "https://doi.org/10.1371/journal.pone.0013370",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W2034453108": {
+   "title": "Promoting social behavior with oxytocin in high-functioning autism spectrum disorders",
+   "year": 2010,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.0910249107",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W2096983396": {
+   "title": "Moral judgment in adults with autism spectrum disorders",
+   "year": 2011,
+   "venue": "Cognition",
+   "url": "https://doi.org/10.1016/j.cognition.2011.06.004",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W2106973621": {
+   "title": "Judgment of Intentionality and Moral Evaluation in Individuals with High Functioning Autism",
+   "year": 2011,
+   "venue": "Review of Philosophy and Psychology",
+   "url": "https://doi.org/10.1007/s13164-011-0048-1",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W2252456668": {
+   "title": "Do stereotypes cue comprehension of speaker's ironic intent in autism and schizophrenia?",
+   "year": 2011,
+   "venue": "UNICA IRIS Institutional Research Information System (University of Cagliari)",
+   "url": "https://openalex.org/W2252456668",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W2160021758": {
+   "title": "The Role of Causal and Intentional Judgments in Moral Reasoning in Individuals with High Functioning Autism",
+   "year": 2012,
+   "venue": "Journal of Autism and Developmental Disorders",
+   "url": "https://doi.org/10.1007/s10803-012-1588-7",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W1990555826": {
+   "title": "Metacognition of agency and theory of mind in adults with high functioning autism",
+   "year": 2014,
+   "venue": "Consciousness and Cognition",
+   "url": "https://doi.org/10.1016/j.concog.2014.11.001",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W1994697712": {
+   "title": "A specific impairment in cognitive control in individuals with high-functioning autism",
+   "year": 2014,
+   "venue": "Journal of Psychiatric Research",
+   "url": "https://doi.org/10.1016/j.jpsychires.2014.07.013",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W2020479066": {
+   "title": "Feelings of regret and disappointment in adults with high-functioning autism",
+   "year": 2014,
+   "venue": "Cortex",
+   "url": "https://doi.org/10.1016/j.cortex.2014.05.008",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W2082896878": {
+   "title": "Individuals with Autism Spectrum Disorders Do Not Use Social Stereotypes in Irony Comprehension",
+   "year": 2014,
+   "venue": "PLoS ONE",
+   "url": "https://doi.org/10.1371/journal.pone.0095568",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W2139791689": {
+   "title": "Accelerated time course of saccadic inhibition of return in individuals with autism spectrum disorders",
+   "year": 2014,
+   "venue": "Experimental Brain Research",
+   "url": "https://doi.org/10.1007/s00221-014-4152-1",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W2496414836": {
+   "title": "Reduced saccadic inhibition of return to moving eyes in autism spectrum disorders",
+   "year": 2016,
+   "venue": "Vision Research",
+   "url": "https://doi.org/10.1016/j.visres.2016.07.008",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W2561556267": {
+   "title": "Reduced sensitivity to social priors during action prediction in adults with autism spectrum disorders",
+   "year": 2016,
+   "venue": "Cognition",
+   "url": "https://doi.org/10.1016/j.cognition.2016.12.005",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W2769656211": {
+   "title": "The influence of prior reputation and reciprocity on dynamic trust-building in adults with and without autism spectrum disorder",
+   "year": 2017,
+   "venue": "Cognition",
+   "url": "https://doi.org/10.1016/j.cognition.2017.11.007",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W2017679757": {
+   "title": "Involvement of the inferior cerebellum in working memory: an fMRI-guided TMS study",
+   "year": 2015,
+   "venue": "Brain stimulation",
+   "url": "https://doi.org/10.1016/j.brs.2015.01.204",
+   "authors": [
+    "S. H. Annabel Chen"
+   ],
+   "with_root": false
+  },
+  "W2762396878": {
+   "title": "The role of regional heterogeneity in age-related differences in functional hemispheric asymmetry: an fMRI study",
+   "year": 2017,
+   "venue": "Aging Neuropsychology and Cognition",
+   "url": "https://doi.org/10.1080/13825585.2017.1385721",
+   "authors": [
+    "S. H. Annabel Chen"
+   ],
+   "with_root": false
+  },
+  "W4221099252": {
+   "title": "Cerebellar Transcranial Magnetic Stimulation (TMS) Impairs Visual Working Memory",
+   "year": 2022,
+   "venue": "The Cerebellum",
+   "url": "https://doi.org/10.1007/s12311-022-01396-2",
+   "authors": [
+    "S. H. Annabel Chen"
+   ],
+   "with_root": false
+  },
+  "W4399851994": {
+   "title": "Understanding music and aging through the lens of Bayesian inference",
+   "year": 2024,
+   "venue": "Neuroscience & Biobehavioral Reviews",
+   "url": "https://doi.org/10.1016/j.neubiorev.2024.105768",
+   "authors": [
+    "S. H. Annabel Chen"
+   ],
+   "with_root": false
+  },
+  "W4200483907": {
+   "title": "Effects of familiarity with musical style on music-evoked emotions: An EEG study",
+   "year": 2021,
+   "venue": "PsyArXiv (OSF Preprints)",
+   "url": "https://doi.org/10.31234/osf.io/vzny2",
+   "authors": [
+    "S. H. Annabel Chen"
+   ],
+   "with_root": false
+  },
+  "W4408081267": {
+   "title": "The interplay of music perceptual abilities and experiences with episodic musical memory",
+   "year": 2025,
+   "venue": "SSRN Electronic Journal",
+   "url": "https://doi.org/10.2139/ssrn.5735304",
+   "authors": [
+    "S. H. Annabel Chen"
+   ],
+   "with_root": false
+  },
+  "W2521436624": {
+   "title": "Impact of Cerebral Visual Impairments on Motor Skills: Implications for Developmental Coordination Disorders",
+   "year": 2016,
+   "venue": "Frontiers in Psychology",
+   "url": "https://doi.org/10.3389/fpsyg.2016.01471",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W2944134435": {
+   "title": "Profiling Children With Cerebral Visual Impairment Using Multiple Methods of Assessment to Aid in Differential Diagnosis",
+   "year": 2019,
+   "venue": "Seminars in Pediatric Neurology",
+   "url": "https://doi.org/10.1016/j.spen.2019.05.003",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W4312093867": {
+   "title": "From vision to cognition: potential contributions of cerebral visual impairment to neurodevelopmental disorders",
+   "year": 2022,
+   "venue": "Journal of Neural Transmission",
+   "url": "https://doi.org/10.1007/s00702-022-02572-8",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W4385496684": {
+   "title": "Commentary: Profiling Children With Cerebral Visual Impairment (CVI) Using Multiple Methods of Assessment to Aid in Differential Diagnosis",
+   "year": 2023,
+   "venue": "Seminars in Pediatric Neurology",
+   "url": "https://doi.org/10.1016/j.spen.2023.101070",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W7220389106": {
+   "title": "Early detection of cerebral visual impairment in young children: A preliminary investigation",
+   "year": 2026,
+   "venue": "Early Human Development",
+   "url": "https://doi.org/10.1016/j.earlhumdev.2026.106681",
+   "authors": [
+    "Sylvie Chokron"
+   ],
+   "with_root": false
+  },
+  "W2902801134": {
+   "title": "The benefits of physical activities on cognitive and mental health in healthy and pathological aging",
+   "year": 2018,
+   "venue": "Gériatrie et Psychologie Neuropsychiatrie du Viellissement",
+   "url": "https://doi.org/10.1684/pnv.2018.0734",
+   "authors": [
+    "Sophie Blanchet"
+   ],
+   "with_root": false
+  },
+  "W4220781804": {
+   "title": "EEG power spectral measures of cognitive workload: A meta‐analysis",
+   "year": 2022,
+   "venue": "Psychophysiology",
+   "url": "https://doi.org/10.1111/psyp.14009",
+   "authors": [
+    "Sophie Blanchet"
+   ],
+   "with_root": false
+  },
+  "W4321202279": {
+   "title": "Mental strategies and resting state EEG: Effect on high alpha amplitude modulation by neurofeedback in healthy young adults",
+   "year": 2023,
+   "venue": "Biological Psychology",
+   "url": "https://doi.org/10.1016/j.biopsycho.2023.108521",
+   "authors": [
+    "Sophie Blanchet"
+   ],
+   "with_root": false
+  },
+  "W4402825086": {
+   "title": "Effects of one session of theta or high alpha neurofeedback on EEG activity and working memory",
+   "year": 2024,
+   "venue": "Cognitive, Affective, & Behavioral Neuroscience",
+   "url": "https://doi.org/10.3758/s13415-024-01218-4",
+   "authors": [
+    "Sophie Blanchet"
+   ],
+   "with_root": false
+  },
+  "W2755520316": {
+   "title": "Does synaesthesia age? Changes in the quality and consistency of synaesthetic associations",
+   "year": 2017,
+   "venue": "Neuropsychologia",
+   "url": "https://doi.org/10.1016/j.neuropsychologia.2017.09.013",
+   "authors": [
+    "Julia Simner"
+   ],
+   "with_root": false
+  },
+  "W2895595078": {
+   "title": "Is there a burden attached to synaesthesia? Health screening of synaesthetes in the general population",
+   "year": 2018,
+   "venue": "British Journal of Psychology",
+   "url": "https://doi.org/10.1111/bjop.12354",
+   "authors": [
+    "Julia Simner"
+   ],
+   "with_root": false
+  },
+  "W2980881656": {
+   "title": "Learning in colour: children with grapheme-colour synaesthesia show cognitive benefits in vocabulary and self-evaluated reading",
+   "year": 2019,
+   "venue": "Philosophical Transactions of the Royal Society B: Biological Sciences",
+   "url": "https://doi.org/10.1098/rstb.2018.0348",
+   "authors": [
+    "Julia Simner"
+   ],
+   "with_root": false
+  },
+  "W2410784348": {
+   "title": "The VEPSY UPDATED Project: Technical and Clinical Rationale",
+   "year": 2002,
+   "venue": "Studies in health technology and informatics",
+   "url": "https://doi.org/10.3233/978-1-60750-929-5-395",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W1995474267": {
+   "title": "Affective Interactions Using Virtual Reality: The Link between Presence and Emotions",
+   "year": 2007,
+   "venue": "CyberPsychology & Behavior",
+   "url": "https://doi.org/10.1089/cpb.2006.9993",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W2972970928": {
+   "title": "AFFECTECH: Personal Technologies for Affective Health",
+   "year": 2017,
+   "venue": "Lancaster EPrints (Lancaster University)",
+   "url": "https://openalex.org/W2972970928",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W2895671660": {
+   "title": "La regulación emocional como factor transdiagnóstico en psicoterapia: Luces y sombras de un campo en desarrollo",
+   "year": 2018,
+   "venue": "Revista de Psicoterapia",
+   "url": "https://doi.org/10.33898/rdp.v29i110.245",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W2896784841": {
+   "title": "Reading Between the Lines: A Computational Bibliometric Analysis on Emotion Regulation",
+   "year": 2018,
+   "venue": "Lecture Notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering",
+   "url": "https://doi.org/10.1007/978-3-030-01093-5_16",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W3044898792": {
+   "title": "Current state and future directions of technology-based ecological momentary assessments and interventions for major depressive disorder: protocol for a systematic review",
+   "year": 2018,
+   "venue": "Systematic Reviews",
+   "url": "https://doi.org/10.1186/s13643-018-0899-y",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W3092337931": {
+   "title": "An Overview Of Factors Associated With Adherence And Dropout To Ecological Momentary Assessments In Depression",
+   "year": 2018,
+   "venue": "Repositori UJI (Universitat Jaume I)",
+   "url": "https://doi.org/10.5281/zenodo.1400399",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W2953007205": {
+   "title": "New Technologies for the Understanding, Assessment, and Intervention of Emotion Regulation",
+   "year": 2019,
+   "venue": "Frontiers in Psychology",
+   "url": "https://doi.org/10.3389/fpsyg.2019.01261",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W2956811774": {
+   "title": "Exploring Affect Recall Bias and the Impact of Mild Depressive Symptoms: An Ecological Momentary Study",
+   "year": 2019,
+   "venue": "Lecture Notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering",
+   "url": "https://doi.org/10.1007/978-3-030-25872-6_17",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W2957464360": {
+   "title": "Virtual Reality for Anxiety and Stress-Related Disorders: A SWOT Analysis",
+   "year": 2019,
+   "venue": "Lecture Notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering",
+   "url": "https://doi.org/10.1007/978-3-030-25872-6_4",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W2988735385": {
+   "title": "The need for change: Understanding emotion regulation antecedents and consequences using ecological momentary assessment.",
+   "year": 2020,
+   "venue": "Emotion",
+   "url": "https://doi.org/10.1037/emo0000671",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W3034207811": {
+   "title": "Affect Recall Bias: Being Resilient by Distorting Reality",
+   "year": 2020,
+   "venue": "Cognitive Therapy and Research",
+   "url": "https://doi.org/10.1007/s10608-020-10122-3",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W3034560777": {
+   "title": "Biased Affective Forecasting: A Potential Mechanism That Enhances Resilience and Well-Being",
+   "year": 2020,
+   "venue": "Frontiers in Psychology",
+   "url": "https://doi.org/10.3389/fpsyg.2020.01333",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W3175089079": {
+   "title": "Technological Interventions for Emotion Regulation",
+   "year": 2020,
+   "venue": "Elsevier eBooks",
+   "url": "https://doi.org/10.1016/b978-0-12-818697-8.00033-9",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W4210984666": {
+   "title": "Technology-Based Ecological Momentary Assessment in Clinical Psychology",
+   "year": 2020,
+   "venue": "Elsevier eBooks",
+   "url": "https://doi.org/10.1016/b978-0-12-818697-8.00003-0",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W3196762366": {
+   "title": "Publication Preview Source Mental Time Travel: The role of Positive Rumination",
+   "year": 2021,
+   "venue": "Repositori UJI (Universitat Jaume I)",
+   "url": "https://doi.org/10.5281/zenodo.4762114",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W4311825934": {
+   "title": "Reporting the early stage clinical evaluation of virtual-reality-based intervention trials: RATE-VR",
+   "year": 2022,
+   "venue": "Nature Medicine",
+   "url": "https://doi.org/10.1038/s41591-022-02085-7",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W4404840478": {
+   "title": "Reporting Guidelines for the Early-Phase Clinical Evaluation of Applications Using Extended Reality: RATE-XR Qualitative Study Guideline",
+   "year": 2024,
+   "venue": "Journal of Medical Internet Research",
+   "url": "https://doi.org/10.2196/56790",
+   "authors": [
+    "Giuseppe Riva"
+   ],
+   "with_root": false
+  },
+  "W2226003067": {
+   "title": "Source unreliability decreases but does not cancel the impact of social information on metacognitive evaluations",
+   "year": 2015,
+   "venue": "Frontiers in Psychology",
+   "url": "https://doi.org/10.3389/fpsyg.2015.01385",
+   "authors": [
+    "Amélie Jacquot"
+   ],
+   "with_root": false
+  },
+  "W2300454061": {
+   "title": "Social Influence on Metacognitive Evaluations: The Power of Nonverbal Cues",
+   "year": 2016,
+   "venue": "Quarterly Journal of Experimental Psychology",
+   "url": "https://doi.org/10.1080/17470218.2015.1115111",
+   "authors": [
+    "Amélie Jacquot"
+   ],
+   "with_root": false
+  },
+  "W4401235520": {
+   "title": "Spontaneous instrumental approach-avoidance learning in social contexts in autism",
+   "year": 2024,
+   "venue": "Molecular Autism",
+   "url": "https://doi.org/10.1186/s13229-024-00610-8",
+   "authors": [
+    "Klara Kovarski"
+   ],
+   "with_root": false
+  },
+  "W4409455924": {
+   "title": "Collective effervescence mediates the effect of individual emotion on spectators’ enjoyment of theatrical performances.",
+   "year": 2026,
+   "venue": "Psychology of Aesthetics, Creativity, and the Arts",
+   "url": "https://doi.org/10.1037/aca0000765",
+   "authors": [
+    "Jérôme Pelletier"
+   ],
+   "with_root": false
+  },
+  "W2121134890": {
+   "title": "Mental Rotation: Effects of Gender, Training and Sleep Consolidation",
+   "year": 2013,
+   "venue": "PLoS ONE",
+   "url": "https://doi.org/10.1371/journal.pone.0060296",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2171883083": {
+   "title": "Experts bodies, experts minds: How physical and mental training shape the brain",
+   "year": 2014,
+   "venue": "Frontiers in Human Neuroscience",
+   "url": "https://doi.org/10.3389/fnhum.2014.00280",
+   "authors": [
+    "Marco Sperduti"
+   ],
+   "with_root": false
+  },
+  "W7223153951": {
+   "title": "Global organization of structural covariance networks derived from parcellated cortical surface area in atypical populations",
+   "year": 2026,
+   "venue": "Cerebral Cortex",
+   "url": "https://doi.org/10.1093/cercor/bhag109",
+   "authors": [
+    "Jamie Ward"
+   ],
+   "with_root": false
+  },
+  "W2028332048": {
+   "title": "Episodic autobiographical memory in depression: Specificity, autonoetic consciousness, and self-perspective",
+   "year": 2005,
+   "venue": "Consciousness and Cognition",
+   "url": "https://doi.org/10.1016/j.concog.2005.07.005",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W104275661": {
+   "title": "Cédric Lemogne, Pascale Piolino, Stéphanie Friszer, Astrid Claret, Nathalie Girault, Roland Jouvent, Jean-François",
+   "year": 2006,
+   "venue": null,
+   "url": "https://openalex.org/W104275661",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W2087923137": {
+   "title": "Mémoire autobiographique épisodique et dépression",
+   "year": 2006,
+   "venue": "L'Encéphale",
+   "url": "https://doi.org/10.1016/s0013-7006(06)76231-5",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2007337561": {
+   "title": "Cognitive avoidance of intrusive memories and autobiographical memory: Specificity, autonoetic consciousness, and self-perspective",
+   "year": 2008,
+   "venue": "Memory",
+   "url": "https://doi.org/10.1080/09658210802438466",
+   "authors": [
+    "Pascale Piolino"
+   ],
+   "with_root": false
+  },
+  "W2085632971": {
+   "title": "Different brain structures related to self- and external-agency attribution: a brief review and meta-analysis",
+   "year": 2011,
+   "venue": "Brain Structure and Function",
+   "url": "https://doi.org/10.1007/s00429-010-0298-1",
+   "authors": [
+    "Marco Sperduti"
+   ],
+   "with_root": false
+  },
+  "W2155794026": {
+   "title": "Reciprocal Imitation: Toward a Neural Basis of Social Interaction",
+   "year": 2011,
+   "venue": "Cerebral Cortex",
+   "url": "https://doi.org/10.1093/cercor/bhr177",
+   "authors": [
+    "Marco Sperduti"
+   ],
+   "with_root": false
+  },
+  "W2016881270": {
+   "title": "Mirror Neuron System and Mentalizing System connect during online social interaction",
+   "year": 2014,
+   "venue": "Cognitive Processing",
+   "url": "https://doi.org/10.1007/s10339-014-0600-x",
+   "authors": [
+    "Marco Sperduti"
+   ],
+   "with_root": false
+  },
+  "W1877280491": {
+   "title": "Meta-analysis of short- and mid-term efficacy of ketamine in unipolar and bipolar depression",
+   "year": 2015,
+   "venue": "Psychiatry Research",
+   "url": "https://doi.org/10.1016/j.psychres.2015.10.032",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W2317398469": {
+   "title": "Time-Course of Depression Improvement With Ketamine Adjunction in Electroconvulsive Therapy",
+   "year": 2016,
+   "venue": "Journal of Ect",
+   "url": "https://doi.org/10.1097/yct.0000000000000293",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W2517120835": {
+   "title": "Facteurs prédictifs de la réponse antidépressive à la kétamine dans les épisodes dépressifs majeurs résistants : revue de la littérature",
+   "year": 2016,
+   "venue": "L'Encéphale",
+   "url": "https://doi.org/10.1016/j.encep.2016.06.005",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W2781174833": {
+   "title": "Meta-analysis of central and peripheral γ-aminobutyric acid levels in patients with unipolar and bipolar depression",
+   "year": 2017,
+   "venue": "Journal of Psychiatry and Neuroscience",
+   "url": "https://doi.org/10.1503/jpn.160228",
+   "authors": [
+    "Bruno Roméo"
+   ],
+   "with_root": false
+  },
+  "W1983058671": {
+   "title": "Pratique musicale et plasticité cérébrale : l'expertise musicale permet-elle de se préserver du vieillissement neurocognitif ?",
+   "year": 2012,
+   "venue": "Revue de neuropsychologie",
+   "url": "https://doi.org/10.1684/nrp.2012.0211",
+   "authors": [
+    "Baptiste Fauvel"
+   ],
+   "with_root": false
+  },
+  "W3127010054": {
+   "title": "What is the relationship between Aphantasia, Synaesthesia and Autism?",
+   "year": 2021,
+   "venue": "Consciousness and Cognition",
+   "url": "https://doi.org/10.1016/j.concog.2021.103087",
+   "authors": [
+    "Julia Simner"
+   ],
+   "with_root": false
+  },
+  "W4200352128": {
+   "title": "The prevalence of aphantasia (imagery weakness) in the general population",
+   "year": 2021,
+   "venue": "Consciousness and Cognition",
+   "url": "https://doi.org/10.1016/j.concog.2021.103243",
+   "authors": [
+    "Julia Simner"
+   ],
+   "with_root": false
+  },
+  "W4229078710": {
+   "title": "Dysikonesia or aphantasia? Understanding the impact and history of names. A reply to Monzel et al. (2022)",
+   "year": 2022,
+   "venue": "Cortex",
+   "url": "https://doi.org/10.1016/j.cortex.2022.04.013",
+   "authors": [
+    "Julia Simner"
+   ],
+   "with_root": false
+  },
+  "W4385075969": {
+   "title": "The role of visual imagery in face recognition and the construction of facial composites. Evidence from Aphantasia",
+   "year": 2023,
+   "venue": "Cortex",
+   "url": "https://doi.org/10.1016/j.cortex.2023.06.015",
+   "authors": [
+    "Julia Simner"
+   ],
+   "with_root": false
+  },
+  "W4386693951": {
+   "title": "Aphantasia within the framework of neurodivergence: Some preliminary data and the curse of the confidence gap",
+   "year": 2023,
+   "venue": "Consciousness and Cognition",
+   "url": "https://doi.org/10.1016/j.concog.2023.103567",
+   "authors": [
+    "Julia Simner"
+   ],
+   "with_root": false
+  },
+  "W4413191802": {
+   "title": "The role of mental imagery in worry: Insights from aphantasia",
+   "year": 2025,
+   "venue": "Behaviour Research and Therapy",
+   "url": "https://doi.org/10.1016/j.brat.2025.104838",
+   "authors": [
+    "Julia Simner"
+   ],
+   "with_root": false
+  },
+  "W3035968464": {
+   "title": "The relationship between individual variation in macroscale functional gradients and distinct aspects of ongoing thought",
+   "year": 2020,
+   "venue": "NeuroImage",
+   "url": "https://doi.org/10.1016/j.neuroimage.2020.117072",
+   "authors": [
+    "Theodoros Karapanagiotidis"
+   ],
+   "with_root": false
+  },
+  "W3204927435": {
+   "title": "The impact of social isolation and changes in work patterns on ongoing thought during the first COVID-19 lockdown in the United Kingdom",
+   "year": 2021,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.2102565118",
+   "authors": [
+    "Giulia Poerio"
+   ],
+   "with_root": false
+  },
+  "W4389480662": {
+   "title": "Experience sampling reveals the role that covert goal states play in task-relevant behavior",
+   "year": 2023,
+   "venue": "Scientific Reports",
+   "url": "https://doi.org/10.1038/s41598-023-48857-0",
+   "authors": [
+    "Theodoros Karapanagiotidis"
+   ],
+   "with_root": false
+  },
+  "W2006903968": {
+   "title": "Selective Impairments in Managerial Knowledge Following Pre-Frontal Cortex Damage",
+   "year": 1995,
+   "venue": "Cortex",
+   "url": "https://doi.org/10.1016/s0010-9452(13)80364-4",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W2038754830": {
+   "title": "Planning and Script Analysis following Prefrontal Lobe Lesionsa",
+   "year": 1995,
+   "venue": "Annals of the New York Academy of Sciences",
+   "url": "https://doi.org/10.1111/j.1749-6632.1995.tb38145.x",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W2085035399": {
+   "title": "Encoding of Sequence and Boundaries of Scripts Following Prefrontal Lesions",
+   "year": 1996,
+   "venue": "Cortex",
+   "url": "https://doi.org/10.1016/s0010-9452(96)80052-9",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W1988724596": {
+   "title": "Deficit in Evaluating Pre-Determinated Sequences of Script Events in Patients with Parkinson's Disease",
+   "year": 1998,
+   "venue": "Cortex",
+   "url": "https://doi.org/10.1016/s0010-9452(08)70519-7",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W1970913660": {
+   "title": "How Patients with Parkinson's Disease Retrieve and Manage Cognitive Event Knowledge",
+   "year": 2000,
+   "venue": "Cortex",
+   "url": "https://doi.org/10.1016/s0010-9452(08)70522-7",
+   "authors": [
+    "Tiziana Zalla"
+   ],
+   "with_root": false
+  },
+  "W2215837664": {
+   "title": "For a Cognitive Model of Subjective Memory Awareness",
+   "year": 2015,
+   "venue": "Journal of Alzheimer's Disease",
+   "url": "https://doi.org/10.3233/jad-150141",
+   "authors": [
+    "Valentina La Corte"
+   ],
+   "with_root": false
+  },
+  "W2535110982": {
+   "title": "P1‐235: The Memory Binding Test (MBT) in Subjects with Subjective Memory Decline (SMD)",
+   "year": 2016,
+   "venue": "Alzheimer's & Dementia",
+   "url": "https://doi.org/10.1016/j.jalz.2016.06.984",
+   "authors": [
+    "Valentina La Corte"
+   ],
+   "with_root": false
+  },
+  "W2752886695": {
+   "title": "Loss of brain inter-frequency hubs in Alzheimer's disease",
+   "year": 2017,
+   "venue": "Scientific Reports",
+   "url": "https://doi.org/10.1038/s41598-017-07846-w",
+   "authors": [
+    "Valentina La Corte"
+   ],
+   "with_root": false
+  },
+  "W2897667513": {
+   "title": "P2‐504: DIFFERENCES IN SENSITIVITY TO AMYLOIDOSIS FOR STANDARD NEUROPSYCHOLOGICAL MEMORY TESTS",
+   "year": 2018,
+   "venue": "Alzheimer's & Dementia",
+   "url": "https://doi.org/10.1016/j.jalz.2018.06.1198",
+   "authors": [
+    "Valentina La Corte"
+   ],
+   "with_root": false
+  },
+  "W2902143031": {
+   "title": "Disrupted core-periphery structure of multimodal brain networks in Alzheimer’s disease",
+   "year": 2019,
+   "venue": "Network Neuroscience",
+   "url": "https://doi.org/10.1162/netn_a_00087",
+   "authors": [
+    "Valentina La Corte"
+   ],
+   "with_root": false
+  },
+  "W2954604890": {
+   "title": "Which Episodic Memory Performance is Associated with Alzheimer’s Disease Biomarkers in Elderly Cognitive Complainers? Evidence from a Longitudinal Observational Study with Four Episodic Memory Tests (Insight-PreAD)",
+   "year": 2019,
+   "venue": "Journal of Alzheimer's Disease",
+   "url": "https://doi.org/10.3233/jad-180966",
+   "authors": [
+    "Valentina La Corte"
+   ],
+   "with_root": false
+  },
+  "W2981118203": {
+   "title": "P1‐234: THE A/T/N BIOMARKERS SCHEME ASSESSED IN EARLY‐ONSET ALZHEIMER'S DISEASE SPECTRUM",
+   "year": 2019,
+   "venue": "Alzheimer's & Dementia",
+   "url": "https://doi.org/10.1016/j.jalz.2019.06.789",
+   "authors": [
+    "Valentina La Corte"
+   ],
+   "with_root": false
+  },
+  "W4392111168": {
+   "title": "The Memory Binding Test Detects Early Subtle Episodic Memory Decline in Preclinical Alzheimer’s Disease: A Longitudinal Study",
+   "year": 2024,
+   "venue": "Journal of Alzheimer's Disease",
+   "url": "https://doi.org/10.3233/jad-230921",
+   "authors": [
+    "Valentina La Corte"
+   ],
+   "with_root": false
+  },
+  "W4401422188": {
+   "title": "The memory binding test can anticipate Alzheimer’s disease diagnosis at an early preclinical stage: a longitudinal study in the INSIGHTpreAD cohort",
+   "year": 2024,
+   "venue": "Frontiers in Aging Neuroscience",
+   "url": "https://doi.org/10.3389/fnagi.2024.1414419",
+   "authors": [
+    "Valentina La Corte"
+   ],
+   "with_root": false
+  },
+  "W4405445951": {
+   "title": "Recognition memory decline is associated with the progression to prodromal Alzheimer’s disease in asymptomatic at-risk individuals",
+   "year": 2024,
+   "venue": "Journal of Neurology",
+   "url": "https://doi.org/10.1007/s00415-024-12834-y",
+   "authors": [
+    "Valentina La Corte"
+   ],
+   "with_root": false
+  },
+  "W7126202850": {
+   "title": "Cognitive mechanisms of confabulations in Alzheimer’s Disease",
+   "year": 2026,
+   "venue": "medRxiv",
+   "url": "https://doi.org/10.64898/2026.01.30.26345197",
+   "authors": [
+    "Valentina La Corte"
+   ],
+   "with_root": false
+  },
+  "W7169538797": {
+   "title": "Episodic memory ERPs reflect preclinical Alzheimer’s disease progression",
+   "year": 2026,
+   "venue": "SSRN Electronic Journal",
+   "url": "https://doi.org/10.2139/ssrn.7267359",
+   "authors": [
+    "Valentina La Corte"
+   ],
+   "with_root": false
+  },
+  "W7242550385": {
+   "title": "Establishing French Norms for the Memory Binding Test: Cross-Sectional Norms and Longitudinal Practice Effects in the INSIGHT-preAD Cohort",
+   "year": 2026,
+   "venue": "PsyArXiv (OSF Preprints)",
+   "url": "https://doi.org/10.31234/osf.io/exsby_v1",
+   "authors": [
+    "Valentina La Corte"
    ],
    "with_root": false
   }

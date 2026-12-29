@@ -16,7 +16,7 @@ Two sources, for two different questions:
     co-authors wrote together WITHOUT Dominique. It also says where each of them was
     working, which gives the dots their colour, and their h-index. And it finds the
     second circle: people who never wrote with Dominique, but did with several of the
-    co-authors. They are kept apart, and the page can hide them.
+    co-authors. They are kept apart, and drawn as rings.
 
 Co-authors are matched to OpenAlex author ids through the papers they share with
 Dominique, not by searching for their name, so a namesake is not picked up. An
@@ -58,25 +58,33 @@ ROOT_OPENALEX = "A5070809891"  # https://orcid.org/0000-0001-5375-9967
 
 # OpenAlex ids to add by hand, as {"First Last": ["A123"]}, for a co-author the
 # script reports as having none. Check that person's papers first: searching
-# OpenAlex by name can return a namesake.
-OPENALEX_IDS = {}
+# OpenAlex by name can return a namesake. The same goes for somebody whose h-index is far
+# too low, because OpenAlex has split their papers over several ids.
+OPENALEX_IDS = {
+    "Louise Kirsch": ["A5009035757"],  # at Paris Cité, as on the paper with Dominique
+    "Magdalena Pfaff": ["A5039282412"],  # confirmed by Dominique
+}
 
 # Co-authors whose OpenAlex record is mixed up with that of a namesake: a biologist in
 # Korea, an engineer in Capua. Their h-index and their own papers are not used.
 NAMESAKES = {"Hyojun Lee", "Marco Marini"}
 
 # Where somebody was, as {"First Last": ("City", "country code")}, when OpenAlex is
-# wrong or does not know.
+# wrong or does not know. According to Dominique, unless noted.
 PLACES = {
+    "Clara Wakonigg Alonso": ("Brighton", "GB"),
     "Etienne Bacher": ("Luxembourg", "LU"),  # on doi.org/10.21105/joss.04684; since at UCL
-    "Giulia Cabbai": ("London", "GB"),  # at UCL, according to Dominique
-    "Lucie Daudé": ("Paris", "FR"),  # according to Dominique
-    "Marco Marini": ("Rome", "IT"),
+    "Giulia Cabbai": ("London", "GB"),  # UCL
+    "Hyojun Lee": ("Paris", "FR"),
+    "Joy Zogheib": ("Paris", "FR"),
+    "Lucie Daudé": ("Paris", "FR"),
+    "Marco Marini": ("Rome", "IT"),  # as on their psychology papers in OpenAlex
 }
 
 # Places that count as one: the Paris laboratory is in Boulogne-Billancourt.
 PART_OF = {
-    "Boulogne-Billancourt": "Paris", "Gif-sur-Yvette": "Paris", "Palaiseau": "Paris",
+    "Boulogne-Billancourt": "Paris", "Champs-sur-Marne": "Paris", "Créteil": "Paris",
+    "Gif-sur-Yvette": "Paris", "Palaiseau": "Paris",
     "Saint-Denis": "Paris", "Villejuif": "Paris", "Jurong West": "Singapore",
 }
 

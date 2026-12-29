@@ -100,8 +100,7 @@ th, td { padding: 5px 10px 5px 0; border-bottom: 1px solid var(--line); text-ali
   <input type="search" id="search" list="names" placeholder="Find a co-author" aria-label="Find a co-author">
   <datalist id="names"></datalist>
   <label><input type="checkbox" id="others" checked> Include papers they wrote without Dominique</label>
-  <label id="second-label"><input type="checkbox" id="second" checked> Show their other co-authors</label>
-  <label id="size-label">Dot size <select id="size"><option value="papers">papers with Dominique</option><option value="h_index">h-index</option></select></label>
+  <label>Dot size <select id="size"><option value="h_index">h-index</option><option value="papers">papers with Dominique</option></select></label>
   <div class="legend" id="legend"></div>
 </div>
 <div class="layout">
@@ -119,7 +118,7 @@ th, td { padding: 5px 10px 5px 0; border-bottom: 1px solid var(--line); text-ali
 <details>
   <summary>All co-authors as a table</summary>
   <table>
-    <thead><tr><th>Co-author</th><th>Affiliation</th><th class="num">Papers with Dominique</th><th class="num">h-index</th><th class="num">First year</th><th class="num">Linked co-authors</th></tr></thead>
+    <thead><tr><th>Co-author</th><th>Affiliation</th><th class="num">Papers with Dominique</th><th class="num" id="h-head">h-index</th><th class="num">First year</th><th class="num">Linked co-authors</th></tr></thead>
     <tbody id="rows"></tbody>
   </table>
 </details>
@@ -195,26 +194,28 @@ links.forEach((l) => { l.isRoot = l.a.isRoot || l.b.isRoot })
 // What the size of a dot stands for. Its area follows the number, not its width.
 const SIZES = {
   papers: { radius: (n) => (n.isRoot ? 20 : n.second ? 5 : 4 + 2.4 * Math.sqrt(n.papers)), means: "Larger dots mean more papers with Dominique." },
-  h_index: { radius: (n) => 4 + 1.4 * Math.sqrt(n.h_index || 0), means: "Larger dots mean a higher h-index, as counted by OpenAlex." },
+  h_index: { radius: (n) => 4 + 1.15 * Math.sqrt(n.h_index || 0), means: "Larger dots mean a higher h-index, as counted by OpenAlex." },
 }
-nodes.forEach((n) => {
-  n.shares = shares(n)
-  n.links = links.filter((l) => l.a === n || l.b === n)
-  n.r = Math.max(...Object.values(SIZES).map((s) => s.radius(n))) // the layout has room for either
-})
-
-let withOthers = true, withSecond = true, sizeBy = "papers"
+const withH = nodes.some((n) => n.h_index != null) // false when built without OpenAlex
+let withOthers = true, sizeBy = withH ? "h_index" : "papers"
 const setSizes = () => nodes.forEach((n) => { n.fullR = SIZES[sizeBy].radius(n) })
-const visible = (n) => !n.second || (withSecond && withOthers)
+const visible = (n) => !n.second || withOthers // all their links are papers without Dominique
 const weight = (l) => (withOthers ? l.weight : l.weight_with_root)
 const shown = (l) => weight(l) > 0 && visible(l.a) && visible(l.b)
 const other = (l, n) => (l.a === n ? l.b : l.a)
 // Links to other co-authors, leaving out Dominique and the second circle.
 const peerLinks = (n) => n.links.filter((l) => !l.isRoot && !other(l, n).second && shown(l))
+const connections = (n) => (n.second ? n.links : peerLinks(n)).length
 const byDate = (p, q) => q.with_root - p.with_root || (q.year || 9999) - (p.year || 9999)
 // Papers with Dominique first, then newest first.
 const papersOf = (...some) => [...new Set(some.flatMap((l) => l.papers))].map((id) => data.papers[id])
   .filter((p) => withOthers || p.with_root).sort(byDate)
+
+nodes.forEach((n) => {
+  n.shares = shares(n)
+  n.links = links.filter((l) => l.a === n || l.b === n)
+  n.r = Math.max(...Object.values(SIZES).map((s) => s.radius(n))) // the layout has room for each
+})
 
 // ---- layout: a small force simulation, run once and identical every time ----
 function layout() {
@@ -274,7 +275,7 @@ function layoutSecond() {
         if (q === n) continue
         const dx = n.x - q.x || 0.01, dy = n.y - q.y || 0.01, d = Math.hypot(dx, dy), gap = n.r + q.r + 3
         n.vx += (dx / d) * 260 / (d * d); n.vy += (dy / d) * 260 / (d * d)
-        if (d < gap) { n.x += (dx / d) * (gap - d) * 0.6; n.y += (dy / d) * (gap - d) * 0.6 } // no overlap
+        if (d < gap) { n.x += (dx / d) * (gap - d) * 0.6; n.y += (dy / d) * (gap - d) * 0.6 }
       }
       for (const { b } of n.links) {
         const dx = b.x - n.x, dy = b.y - n.y, d = Math.hypot(dx, dy) || 0.01, pull = ((d - 70) / d) * 0.03 / n.links.length
@@ -283,6 +284,15 @@ function layoutSecond() {
       n.x = Math.max(x0, Math.min(x1, n.x + Math.max(-8, Math.min(8, n.vx)) * heat))
       n.y = Math.max(y0, Math.min(y1, n.y + Math.max(-8, Math.min(8, n.vy)) * heat))
       n.vx *= 0.6; n.vy *= 0.6
+    }
+  }
+  // A ring still wedged between other dots goes to the nearest free spot, along a spiral.
+  const touches = (n) => nodes.some((q) => q !== n && Math.hypot(n.x - q.x, n.y - q.y) < n.r + q.r + 1)
+  for (const n of second) {
+    const { x, y } = n
+    for (let i = 1; i < 5000 && touches(n); i++) {
+      n.x = Math.max(x0, Math.min(x1, x + 2 * Math.sqrt(i) * Math.cos(i * 2.4)))
+      n.y = Math.max(y0, Math.min(y1, y + 2 * Math.sqrt(i) * Math.sin(i * 2.4)))
     }
   }
 }
@@ -355,14 +365,17 @@ function draw() {
   drawLabels()
 }
 
-// Names go in from the largest dot to the smallest, in letters that follow its size, each
-// on whichever side is free; one with no room waits for a closer zoom. The largest dots
-// and focused names always get the least crowded side.
-const ALWAYS_NAMED = 14 // dots
+// Names go in one by one, each on whichever side is free; one with no room waits for a
+// closer zoom. The co-authors come before the second circle, then the larger dots before
+// the smaller ones. The first few and the focused names always get the least crowded side.
+// The letters follow the size of the dot.
+const ALWAYS_NAMED = 14 // co-authors
 function drawLabels() {
   const inFocus = (n) => Boolean(focus && focusedNodes.has(n))
-  const drawn = nodes.filter(visible).sort((p, q) => inFocus(q) - inFocus(p) || q.isRoot - p.isRoot || q.fullR - p.fullR)
-  const largest = new Set([...drawn].sort((p, q) => q.isRoot - p.isRoot || q.fullR - p.fullR).slice(0, ALWAYS_NAMED + 1))
+  const rank = (p, q) => q.isRoot - p.isRoot || Boolean(p.second) - Boolean(q.second) || q.fullR - p.fullR
+  const ranked = nodes.filter(visible).sort(rank)
+  const first = new Set(ranked.slice(0, ALWAYS_NAMED + 1)) // and Dominique
+  const drawn = [...ranked].sort((p, q) => inFocus(q) - inFocus(p)) // keeps the rank otherwise
   const taken = drawn.map((n) => [n.sx - n.r, n.sy - n.r, n.sx + n.r, n.sy + n.r, n])
   taken.push([stage.clientWidth - 142, stage.clientHeight - 46, stage.clientWidth, stage.clientHeight]) // the zoom buttons
   // Running off the side counts as crowding too, or names would be cut there.
@@ -381,7 +394,7 @@ function drawLabels() {
     ]
     if (focus && !inFocus(n)) continue
     const crowding = spots.map((s) => overlap(s[3], n)), least = Math.min(...crowding)
-    const insist = n.isRoot || (largest.has(n) && size > 0.8) || (inFocus(n) && focusedNodes.size < 12)
+    const insist = n.isRoot || (first.has(n) && size > 0.8) || (inFocus(n) && focusedNodes.size < 12)
     if (least > 0 && !insist) continue
     const spot = spots[crowding.indexOf(least)]
     taken.push([...spot[3], n])
@@ -434,7 +447,7 @@ function nodeTip(n) {
   if (n.isRoot) return [el("strong", {}, n.id), el("p", {}, `${plural(n.papers, "paper")}, ${plural(people.length - 1, "co-author")}`), ...h]
   if (n.second) return [el("strong", {}, n.id), el("p", {}, affiliation(n)), ...h,
     el("p", {}, `No paper with Dominique, but ${plural(papersOf(...n.links).length, "paper")} with ${n.links.length} of the co-authors`)]
-  const peers = peerLinks(n).length
+  const peers = connections(n)
   return [el("strong", {}, n.id), el("p", {}, affiliation(n)), ...h, el("p", {}, `${plural(n.papers, "paper")} with Dominique, linked to ${plural(peers, "other co-author")}`)]
 }
 
@@ -532,19 +545,19 @@ function refresh() {
 }
 $("others").addEventListener("change", (e) => {
   withOthers = e.target.checked
-  $("second").disabled = !withOthers // all their links are papers without Dominique
   refresh()
 })
-$("second").addEventListener("change", (e) => { withSecond = e.target.checked; refresh() })
 $("size").addEventListener("change", (e) => { sizeBy = e.target.value; refresh() })
-$("second-label").hidden = !second.length
-$("size-label").hidden = !nodes.some((n) => n.h_index != null) // built without OpenAlex
+if (!withH) $("size").firstElementChild.remove()
+$("size").value = sizeBy // some browsers keep the last choice when the page is reloaded
+$("others").checked = withOthers
+$("h-head").hidden = !withH
 
 function renderLists() {
   const listed = nodes.filter((n) => !n.isRoot && visible(n))
   const number = (x) => el("td", { class: "num" }, String(x))
-  $("rows").replaceChildren(...listed.map((n) => el("tr", {}, el("td", {}, n.id), el("td", {}, affiliation(n)), number(n.papers), number(n.h_index ?? "unknown"),
-    number(n.second ? "none" : n.first_year || "not yet published"), number(n.second ? n.links.length : peerLinks(n).length))))
+  $("rows").replaceChildren(...listed.map((n) => el("tr", {}, el("td", {}, n.id), el("td", {}, affiliation(n)), number(n.papers), ...(withH ? [number(n.h_index ?? "unknown")] : []),
+    number(n.second ? "none" : n.first_year || "not yet published"), number(connections(n)))))
   $("names").replaceChildren(...[root, ...listed].map((n) => el("option", { value: n.id })))
   $("legend").replaceChildren(...GROUPS.filter((g) => listed.some((n) => n.shares.some((s) => s.group === g)))
     .map((g) => el("span", { style: `--c: ${g.color}` }, g.label)))

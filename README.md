@@ -31,11 +31,10 @@ Past that, the script says OpenAlex is not answering and writes nothing.
 papers under review.
 
 **The second circle.** The rings are people who have not written with me but have with
-several of my co-authors: at least 2 papers, with at least 4 of them. Untick "Show their
-other co-authors" to hide them. Papers with more than 20 authors do not count. That is 49 people in December
-2026. Everybody would be about 8,300, and asking for 3 co-authors instead of 4 would give
-168, mostly the colleagues of a few large laboratories. The three limits are at the top of
-`make_coauthors.py`.
+several of my co-authors: at least 2 papers, with at least 4 of them. Papers with more
+than 20 authors do not count. That is 49 people in December 2026. Everybody would be about
+8,300, and asking for 3 co-authors instead of 4 would give 168, mostly the colleagues of a
+few large laboratories. The three limits are at the top of `make_coauthors.py`.
 
 **Links.** The papers two people wrote together. Those with me come from the `.bib`.
 Those without me come from [OpenAlex](https://openalex.org), and are used only to link
@@ -56,9 +55,11 @@ and list the person in `NAMESAKES` if their whole OpenAlex record is mixed up. T
 circle is placed the same way, by the papers written with my co-authors.
 An empty dot means unknown. The colours themselves are in `GROUPS`, in `template.html`.
 
-**Sizes.** The dots show the papers written with me, or the h-index from OpenAlex. Expect
-the latter to differ from Google Scholar, which counts more citations. The larger the dot,
-the larger the name and the sooner it is shown.
+**Sizes.** The dots show the h-index from OpenAlex or, from the menu, the papers written
+with me. Expect the h-index to differ from Google Scholar, which counts more citations.
+Somebody without one gets the smallest dot. The larger the dot, the larger the name. Where
+there is no room for all the names, those of my co-authors come before those of the second
+circle, then larger dots before smaller ones. Zoom in to see the rest.
 
 ## Files
 
